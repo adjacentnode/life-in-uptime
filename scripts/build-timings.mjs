@@ -1,10 +1,15 @@
-// Matches each transcript paragraph to the moment it is said, using YouTube's
-// caption file for the same episode (the video and the audio run the same length).
+// Matches each transcript paragraph to the moment it is said, using word times
+// for the same episode. Two kinds of file work, side by side in one folder:
+//
+//   <dir>/021.words.json          a list of { text, start } in seconds, from any
+//                                 transcriber run on the episode's own MP3
+//   <dir>/<video id>.en.json3     YouTube's caption file (the video and the audio
+//                                 run the same length)
 //
 //   yt-dlp --skip-download --write-auto-subs --sub-langs en --sub-format json3 -o '<dir>/%(id)s' <video>
 //   node scripts/build-timings.mjs <dir>
 //
-// Episodes with no caption file keep the timings they already have.
+// Episodes with no file keep the timings they already have.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { transcripts } from "../lib/transcripts.ts";
 import { parseTranscript, timeTurns } from "../lib/transcript-parse.ts";
@@ -17,6 +22,12 @@ const norm = (word) => word.toLowerCase().replace(/[^a-z0-9]/g, "");
 
 function captionWords(file) {
   const words = [];
+  if (file.endsWith(".words.json")) {
+    for (const { text, start } of JSON.parse(readFileSync(file, "utf8"))) {
+      for (const piece of text.split(/\s+/)) if (norm(piece)) words.push({ w: norm(piece), at: start });
+    }
+    return words;
+  }
   for (const event of JSON.parse(readFileSync(file, "utf8")).events ?? []) {
     for (const seg of event.segs ?? []) {
       const at = (event.tStartMs + (seg.tOffsetMs ?? 0)) / 1000;
@@ -61,8 +72,8 @@ function anchors(a, b) {
 
 for (const episode of transcripts) {
   const id = episode.youtubeUrl.match(/(?:youtu\.be\/|v=)([\w-]{11})/)?.[1];
-  const file = `${dir}/${id}.en.json3`;
-  if (!id || !existsSync(file)) continue;
+  const file = [`${dir}/${episode.episodeNumber}.words.json`, `${dir}/${id}.en.json3`].find(existsSync);
+  if (!file) continue;
   const paragraphs = parseTranscript(episode.transcript, episode.guest).flatMap((turn) => turn.paragraphs);
   const spoken = [];
   const starts = paragraphs.map((text) => {

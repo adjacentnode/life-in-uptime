@@ -54,6 +54,9 @@ yt-dlp --skip-download --write-auto-subs --sub-langs en --sub-format json3 -o 'c
 node scripts/build-timings.mjs captions
 ```
 
+If YouTube refuses the captions, run any transcriber that gives word times on the episode's MP3 and save the result as
+`captions/<episode number>.words.json`, a list of `{ "text", "start" }` with `start` in seconds.
+
 That writes `data/timings.json`. Run it again if you edit a transcript, or `npm run check:data` will tell you to.
 
 **Quotes and picks** live in `data/moments.ts`. `npm run check:data` fails if a quote isn't word for word in its transcript.
