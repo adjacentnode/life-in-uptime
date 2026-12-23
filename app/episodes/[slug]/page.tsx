@@ -1,224 +1,149 @@
-import Link from "next/link";
 import type { Metadata } from "next";
-import { transcripts } from "@/lib/transcripts";
-import { notFound } from "next/navigation";
+import Link from "next/link";
+import { notFound, permanentRedirect } from "next/navigation";
+import { cache } from "react";
+import PageTop from "@/components/PageTop";
+import PlayButton from "@/components/PlayButton";
+import TranscriptSync from "@/components/TranscriptSync";
+import { SITUATIONS } from "@/data/moments";
+import { formatDate, formatLength, getEpisodes, getTurns, type Episode } from "@/lib/episodes";
+import { episodeLd, JsonLd } from "@/lib/json-ld";
+import { toTrack } from "@/lib/track";
+import { toClock } from "@/lib/transcript-parse";
 
-type Props = {
-  params: Promise<{ slug: string }>;
-};
+type Props = { params: Promise<{ slug: string }> };
+
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
-  return transcripts.map((ep) => ({ slug: ep.slug }));
+  return (await getEpisodes()).map(({ slug }) => ({ slug }));
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { slug } = await params;
-  const ep = transcripts.find((e) => e.slug === slug);
-  if (!ep) return { title: "Episode Not Found | Life in Uptime" };
+const find = cache(async (slug: string) => {
+  const episodes = await getEpisodes();
+  const number = /^ep-(\d{3,})(?:-|$)/.exec(slug)?.[1];
+  const index = episodes.findIndex((entry) => entry.number === number);
+  if (index < 0) return null;
+  return { episodes, episode: episodes[index], newer: episodes[index - 1], older: episodes[index + 1] };
+});
 
-  const guestPart = ep.guest ? ` with ${ep.guest}` : "";
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const found = await find((await params).slug);
+  if (!found) return { title: "Episode not found" };
+  const { episode } = found;
+  const title = episode.guest && !episode.title.includes(episode.guest) ? `${episode.title}, with ${episode.guest}` : episode.title;
+  const cut = episode.description.lastIndexOf(" ", 158);
+  const description = episode.description.length > 160 ? `${episode.description.slice(0, cut)}…` : episode.description;
   return {
-    title: `${ep.title} | Life in Uptime`,
-    description: ep.description.slice(0, 160),
-    openGraph: {
-      title: `${ep.title}${guestPart}`,
-      description: ep.description.slice(0, 200),
-      type: "article",
-    },
+    title,
+    description,
+    alternates: { canonical: `/episodes/${episode.slug}` },
+    openGraph: { title, description, type: "article", publishedTime: episode.date, url: `/episodes/${episode.slug}` },
   };
 }
 
-/** Parse a transcript line and render with bold speaker name and subtle timestamp */
-function TranscriptLine({ line }: { line: string }) {
-  // Standard format: "Speaker Name (0:04 - 0:15) Text..."
-  // Also handle bracket format: "[Kevin]" or "[Alexis]"
-  
-  // Match "Name Name (timestamp) text"
-  const speakerTimestampMatch = line.match(
-    /^([A-Z][a-zA-ZÀ-ÿ\s'.-]+?)\s+(\(\d+:\d+(?:\s*-\s*\d+:\d+)?\))\s+([\s\S]*)$/
-  );
-  if (speakerTimestampMatch) {
-    const [, speaker, timestamp, content] = speakerTimestampMatch;
-    return (
-      <p className="mb-3 leading-relaxed">
-        <span className="font-bold text-navy">{speaker}</span>{" "}
-        <span className="text-xs text-navy/40 font-mono">{timestamp}</span>{" "}
-        <span className="text-navy/80">{content}</span>
-      </p>
-    );
-  }
-
-  // Match bracket speaker: "[Kevin]" or "[Alexis]" on its own line
-  const bracketSpeakerMatch = line.match(/^\[([^\]]+)\]$/);
-  if (bracketSpeakerMatch) {
-    return (
-      <p className="mt-4 mb-1">
-        <span className="font-bold text-navy">{bracketSpeakerMatch[1]}</span>
-      </p>
-    );
-  }
-
-  // Empty line
-  if (!line.trim()) return <></>;
-
-  // Regular text
-  return <p className="mb-3 leading-relaxed text-navy/80">{line}</p>;
+/** Episodes that suit the same listener as this one. */
+function related(episode: Episode, episodes: Episode[], skip: (Episode | undefined)[]): Episode[] {
+  const numbers = SITUATIONS.filter((s) => s.picks.some((pick) => pick.number === episode.number)).flatMap((s) => s.picks.map((pick) => pick.number));
+  return episodes.filter((e) => numbers.includes(e.number) && e.number !== episode.number && !skip.some((s) => s?.number === e.number)).slice(0, 3);
 }
 
-function Transcript({ text }: { text: string }) {
-  if (!text.trim()) {
-    return (
-      <p className="text-navy/40 italic">
-        Transcript not yet available for this episode.
-      </p>
-    );
-  }
-
-  const lines = text.split("\n");
+function EpisodeLink({ episode, children }: { episode: Episode; children?: React.ReactNode }) {
   return (
-    <div className="font-serif text-[15px] leading-7">
-      {lines.map((line, i) => (
-        <TranscriptLine key={i} line={line} />
-      ))}
-    </div>
+    <li>
+      {children}
+      <Link href={`/episodes/${episode.slug}`} className="text-lg font-semibold hover:underline">{episode.title}</Link>
+      <p className="text-slate">{formatLength(episode.seconds)}</p>
+    </li>
   );
 }
 
 export default async function EpisodePage({ params }: Props) {
   const { slug } = await params;
-  const ep = transcripts.find((e) => e.slug === slug);
-  if (!ep) notFound();
+  const found = await find(slug);
+  if (!found) notFound();
+  const { episode, episodes, newer, older } = found;
+  // An episode gets its page from the feed first, and its final address when the
+  // transcript is added. Old addresses keep working.
+  if (slug !== episode.slug) permanentRedirect(`/episodes/${episode.slug}`);
+
+  const track = toTrack(episode);
+  const turns = getTurns(episode.number, episode.seconds);
+  const timed = Boolean(track.src) && turns.some((turn) => turn.paragraphs.some((p) => p.at !== null));
+  const more = related(episode, episodes, [newer, older]);
 
   return (
-    <div className="min-h-screen" style={{ background: "#f0f4f8" }}>
-      <div className="max-w-3xl mx-auto px-6 py-12">
-        {/* Back link */}
-        <div className="mb-8">
-          <Link
-            href="/episodes"
-            className="text-sm font-semibold text-sky-500 hover:underline flex items-center gap-1"
-            style={{ color: "var(--sky-blue-mid)" }}
-          >
-            ← All Episodes
-          </Link>
+    <>
+      <JsonLd data={episodeLd(episode)} />
+      <PageTop title={episode.title} wide>
+        <p className="mt-5 text-xl">
+          {formatDate(episode.date)}{episode.seconds > 0 && `, ${formatLength(episode.seconds)}`}
+        </p>
+        <div className="mt-7 flex flex-wrap gap-3">
+          <PlayButton track={track} label="Play this episode" event={`episode_play_${episode.number}`} />
+          {episode.youtubeId && (
+            <a href={`https://youtu.be/${episode.youtubeId}`} target="_blank" rel="noopener noreferrer" className="btn btn-plain" data-track-event={`episode_youtube_${episode.number}`}>Watch on YouTube</a>
+          )}
+          {episode.packetPushersUrl && (
+            <a href={episode.packetPushersUrl} target="_blank" rel="noopener noreferrer" className="btn btn-plain" data-track-event={`episode_pp_${episode.number}`}>Show notes on Packet Pushers</a>
+          )}
         </div>
+      </PageTop>
 
-        {/* Episode header card */}
-        <div className="bg-white rounded-2xl p-8 border border-sky-200/50 shadow-sm mb-8">
-          {/* Badge row */}
-          <div className="flex flex-wrap items-center gap-3 mb-4">
-            <span
-              className="inline-flex items-center justify-center w-10 h-10 rounded-xl text-sm font-black text-white flex-shrink-0"
-              style={{ background: "var(--sky-blue-mid, #7ec8e3)" }}
-            >
-              {ep.episodeNumber}
-            </span>
-            {ep.airDate && (
-              <span className="text-sm text-navy/50">{ep.airDate}</span>
-            )}
-          </div>
+      <div className="mx-auto grid max-w-[1240px] gap-x-16 gap-y-12 px-5 py-12 sm:px-8 sm:py-16 lg:grid-cols-[minmax(0,1fr)_20rem]">
+        <div className="min-w-0">
+          <p className="max-w-[62ch] text-xl leading-relaxed">{episode.description}</p>
 
-          {/* Title */}
-          <h1
-            className="text-3xl font-black leading-tight mb-4"
-            style={{ color: "#1a2b4a" }}
-          >
-            {ep.title}
-          </h1>
-
-          {/* Guest info */}
-          {ep.guest && (
-            <div className="mb-4 flex flex-col gap-1">
-              <div className="flex flex-wrap items-baseline gap-2">
-                <span className="font-bold text-lg" style={{ color: "#1a2b4a" }}>
-                  {ep.guest}
-                </span>
-                {ep.guestLinkedIn && (
-                  <a
-                    href={ep.guestLinkedIn}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-xs font-semibold px-2 py-0.5 rounded-full border transition-colors"
-                    style={{
-                      color: "var(--sky-blue-mid, #7ec8e3)",
-                      borderColor: "var(--sky-blue-mid, #7ec8e3)",
-                    }}
-                  >
-                    LinkedIn ↗
-                  </a>
-                )}
-              </div>
-              {(ep.guestTitle || ep.guestCompany) && (
-                <p className="text-sm text-navy/60">
-                  {[ep.guestTitle, ep.guestCompany].filter(Boolean).join(" · ")}
+          <section aria-labelledby="transcript" className="mt-14">
+            <h2 id="transcript" className="title-lg">Transcript</h2>
+            {turns.length > 0 ? (
+              <>
+                <p className="mt-2 max-w-[62ch] text-slate">
+                  {timed && "Tap a time to play from there. "}
+                  This was typed up by software, so a few words may be off.
                 </p>
+                <TranscriptSync track={track}>
+                  {turns.map((turn) => (
+                    <div key={turn.paragraphs[0].index} className={`turn turn-${turn.role} mt-7`}>
+                      {turn.speaker && <h3 className={`turn-name text-lg ${timed ? "pl-[4.95rem]" : ""}`}>{turn.speaker}</h3>}
+                      {turn.paragraphs.map((p) => (
+                        <div key={p.index} id={`p${p.index}`} data-at={p.at ?? undefined} className={`para ${timed ? "" : "!block"}`}>
+                          {timed && p.at !== null && (
+                            <a href={`#p${p.index}`} className="stamp" aria-label={`Play from ${toClock(p.at)}`}>{toClock(p.at)}</a>
+                          )}
+                          <p className="spoken col-start-2 max-w-[66ch] leading-[1.65]">{p.text}</p>
+                        </div>
+                      ))}
+                    </div>
+                  ))}
+                </TranscriptSync>
+              </>
+            ) : (
+              <p className="mt-3 text-slate">There isn&apos;t a transcript for this one yet.</p>
+            )}
+          </section>
+        </div>
+
+        <aside className="space-y-10 lg:pt-1">
+          {episode.guest && (
+            <section>
+              <h2 className="title-md">{episode.guest}</h2>
+              {episode.guestRole && <p className="mt-1">{episode.guestRole}</p>}
+              {episode.guestLinkedIn && (
+                <a href={episode.guestLinkedIn} target="_blank" rel="noopener noreferrer" className="link mt-2 inline-block">Connect on LinkedIn</a>
               )}
-            </div>
+            </section>
           )}
-
-          {/* Description */}
-          {ep.description && (
-            <p
-              className="text-base leading-relaxed mb-6"
-              style={{ color: "#1a2b4a", opacity: 0.75 }}
-            >
-              {ep.description}
-            </p>
-          )}
-
-          {/* Listen / Watch buttons */}
-          <div className="flex flex-wrap gap-3">
-            {ep.packetPushersUrl && (
-              <a
-                href={ep.packetPushersUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm text-white transition-opacity hover:opacity-90"
-                style={{ background: "var(--sky-blue-mid, #7ec8e3)" }}
-              >
-                🎧 Listen on Packet Pushers
-              </a>
-            )}
-            {ep.youtubeUrl && (
-              <a
-                href={ep.youtubeUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm transition-colors"
-                style={{
-                  background: "#fff",
-                  color: "#1a2b4a",
-                  border: "1.5px solid #e5e7eb",
-                }}
-              >
-                ▶ Watch on YouTube
-              </a>
-            )}
-          </div>
-        </div>
-
-        {/* Transcript */}
-        <div className="bg-white rounded-2xl p-8 border border-sky-200/50 shadow-sm">
-          <h2
-            className="text-xl font-black mb-6"
-            style={{ color: "#1a2b4a" }}
-          >
-            Transcript
-          </h2>
-          <Transcript text={ep.transcript} />
-        </div>
-
-        {/* Bottom back link */}
-        <div className="mt-10 text-center">
-          <Link
-            href="/episodes"
-            className="text-sm font-semibold hover:underline"
-            style={{ color: "var(--sky-blue-mid, #7ec8e3)" }}
-          >
-            ← Back to all episodes
-          </Link>
-        </div>
+          <nav aria-label="More episodes">
+            <h2 className="title-md mb-3">Keep listening</h2>
+            <ul className="space-y-5">
+              {newer && <EpisodeLink episode={newer}><p className="text-slate">Next episode</p></EpisodeLink>}
+              {older && <EpisodeLink episode={older}><p className="text-slate">Previous episode</p></EpisodeLink>}
+              {more.map((e, i) => <EpisodeLink key={e.number} episode={e}>{i === 0 && <p className="text-slate">You might also like</p>}</EpisodeLink>)}
+            </ul>
+          </nav>
+        </aside>
       </div>
-    </div>
+    </>
   );
 }

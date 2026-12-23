@@ -271,7 +271,7 @@ Alexis Bertholf (1:01:52 - 1:02:14) Beautiful. Well, I'll link it in the comment
     guestCompany: "HashiCorp",
     guestLinkedIn: "https://www.linkedin.com/in/chriswms/",
     description: "Your background and experiences outside of tech can become a significant factor in your tech career. Guest Chris Williams is a good example; he talks about how his undergraduate and graduate studies in psychology influenced his work as a Developer Relations Manger at Hashicorp. Hosts Alexis Bertholf and Kevin Nanns chat with him about how he pivoted from psychology to tech, and how the work he was doing in the evening earned him the nickname of \"The Cloud Therapist\" and led to the job he has today.",
-    airDate: "October 30, 2024",
+    airDate: "October 30, 2025",
     packetPushersUrl: "https://packetpushers.net/podcasts/life-in-uptime/liu003-a-chat-with-the-cloud-therapist",
     youtubeUrl: "https://youtu.be/bIoeBlJEvtk",
     transcript: `Kevin Nanns (0:04 - 0:42) Welcome to Life in Uptime, the podcast where we talk with the people behind the technology that keeps our world connected. I'm Kevin, joined by my co-host Alexis, and every episode we sit down with engineers, leaders, and builders in tech to uncover the stories behind their career, how they started, what they've learned, and where they're headed next. Our goal is to help you see how far tech can take you, no matter where you start from. Our guest today is Chris Williams. I'm super excited by this guest because he calls himself the Cloud Therapist. Chris, I know there's a story behind that.
@@ -388,7 +388,7 @@ Alexis Bertholf (43:46 - 44:09) Well, that is it for this episode of Life In Upt
     description: "Think you need a degree or a ton of certificates to succeed in tech? Think again. Matthew Oborne joins our hosts Alexis Bertholf and Kevin Nanns to discuss how he went from working fast food to leading operations at an ISP. Your starting point doesn’t define your ceiling; resilience, adaptability, and a willingness to learn can take you further than you think. Matthew shares his career journey and emphasizes the value of building personal and business relationships.",
     airDate: "November 13, 2025",
     packetPushersUrl: "https://packetpushers.net/podcasts/life-in-uptime/liu004-from-fast-food-to-leading-operations-at-an-isp",
-    youtubeUrl: "",
+    youtubeUrl: "https://youtu.be/ggh-bChM5P0",
     transcript: `[Kevin Nanns]
 Welcome to Life in Uptime, the podcast where we talk with the people behind the technology that keep our world connected. I'm Kevin, joined with my co-host Alexis. In every episode, we sit down with engineers, leaders, and builders in tech to uncover the stories behind their careers, how they started, what they've learned, and where they're headed next.
 Our goal is simple, to help you see how far tech can take you no matter where you start from.
@@ -827,7 +827,7 @@ If you enjoyed this conversation, be sure to follow the show so that you never m
     description: "AJ Murray joins Kevin and Alexis to share his unique journey into tech, pivoting away from aviation maintenance into networking. Together they explore the importance of person-to-person networking and building a community in order to be successful. They also talk about the reality of burnout, which ultimately led AJ to step away from his podcast. AJ also shares the steps he's taken to recover from that burnout.",
     airDate: "December 11, 2025",
     packetPushersUrl: "https://packetpushers.net/podcasts/life-in-uptime/liu005-the-importance-of-community-in-a-networking-career",
-    youtubeUrl: "",
+    youtubeUrl: "https://youtu.be/T7hUXyuadHA",
     transcript: `[Kevin]
 Welcome to Life in Uptime, the show where we talk with the people behind the network that keeps our world connected. I'm Kevin, joined by Alexis, and every week we sit down with engineers, leaders, and builders in tech to uncover the stories behind their career, how they started, what they've learned, and where they're headed next. Our goal is simple, to help you see how far tech can take you, no matter where you start from.
 [Alexis]
@@ -1593,7 +1593,7 @@ And if Matt's story today gave you something to think about, feel free to share 
     guestCompany: "Amazon Web Services (AWS)",
     guestLinkedIn: "https://www.linkedin.com/in/ifeanyi-otuonye/",
     description: "Ifeanyi Otuonye was a decorated track and field athlete at Kansas State and even competed professionally. Then he made the leap to a Technical Account Manager role at Amazon Web Services. Alexis and Kevin sit down with Ifeanyi to discuss the difficulties of that career change. Ifeanyi explains why he chose cloud engineering, what he was able to use from his athletic history in his new career, and how his presence on the internet got him his first job in the industry.",
-    airDate: "January 29, 2025",
+    airDate: "January 29, 2026",
     packetPushersUrl: "https://packetpushers.net/podcasts/life-in-uptime/liu007-from-track-to-tech-navigating-career-change-with-resilience",
     youtubeUrl: "https://youtu.be/wCvyCbnuJmM",
     transcript: `[Kevin]
@@ -2432,7 +2432,7 @@ If you enjoyed this conversation, be sure to follow the show so that you never m
     slug: "ep-009-navigating-cybersecurity-careers",
     title: "LIU009: Navigating Cybersecurity Careers",
     guest: "Mike Miller",
-    guestTitle: "Virtual CISCO",
+    guestTitle: "Virtual CISO",
     guestCompany: "Appalachia Technologies, LLC",
     guestLinkedIn: "https://www.linkedin.com/in/mikesportfolio/",
     description: "Alexis and Kevin sit down with Mike Miller to discuss what brought him from the back of a garbage truck to his current position as a Virtual Chief Information Security Officer (VCISO). He breaks down how a VCISO differs from a CISO, and discusses the two types of clients looking for VCISO services: those looking to have a proactive security position and those looking for a “compliance box check”. Mike also advocates for allowing curiosity to drive a tech career rather than a rigid five year plan, and stresses the necessity of foundational technical knowledge and people skills.",
@@ -6576,36 +6576,36 @@ Start your free trial at statseeker.com slash uptimestories.
 [Kevin]
 Welcome to Life in Uptime, the show where we talk with the people behind the networks that keep our world connected. I'm Kevin, joined by Alexis, and every week we sit down with engineers, leaders, and builders in tech to uncover the stories behind their careers, how they started, what they've learned, and where they're headed next. Our goal is simple, to help you see how far tech can take you no matter where you start from.
 [Alexis]
-Alexis All right, guys, today we're here with Chris. Chris Every time Kevin does it, it gets better. Chris If you guys don't listen with video, every single time he does that, I have to like, look away because I can't watch him do the voice.
+All right, guys, today we're here with Chris. Every time Kevin does it, it gets better. If you guys don't listen with video, every single time he does that, I have to like, look away because I can't watch him do the voice.
 Oh my god.
 [Kevin]
-Chris I'm gonna just audition for some game shows over here.
+I'm gonna just audition for some game shows over here.
 [Alexis]
-Alexis We've got a really great episode for y'all today. So Chris Lapp describes himself as an Emmy award-winning network engineer, focused on AI and media and entertainment. But the part that I want to get into today is that in his field, everyone knows Chris as the guy.
+We've got a really great episode for y'all today. So Chris Lapp describes himself as an Emmy award-winning network engineer, focused on AI and media and entertainment. But the part that I want to get into today is that in his field, everyone knows Chris as the guy.
 And you might not have ever heard of him before. He's not the loudest person online. He's not posting every single day, but he is the person that people call when the problem is weird, when it's high stakes, when it's real time, and it's sitting between broadcast networking and media.
 So this episode is about how that happens, how Chris became the guy, what it costs, how he built that trust and how other engineers can learn from his career that was built on being useful when the room gets complicated. So Chris, welcome to Life In Uptime.
 [Chris]
-Chris Great to be here. Thanks, Alexis. Thanks, Kevin.
+Great to be here. Thanks, Alexis. Thanks, Kevin.
 [Kevin]
-Kevin What I think is so cool is that I didn't even know you had a freaking Emmy until like 10 minutes ago, dude. That's how prolific you are, though, that the Emmy is not even the thing you're known for, you know?
+What I think is so cool is that I didn't even know you had a freaking Emmy until like 10 minutes ago, dude. That's how prolific you are, though, that the Emmy is not even the thing you're known for, you know?
 [Alexis]
-Alexis You might be the only network engineer that has an Emmy.
+You might be the only network engineer that has an Emmy.
 [Chris]
-Chris Well, I do know a couple others, but there certainly isn't many. And the only other ones I know work at broadcast stations, you know, responsible for like the actual television section of broadcast. So I'm kind of probably the only one that doesn't work at one of those stations currently.
+Well, I do know a couple others, but there certainly isn't many. And the only other ones I know work at broadcast stations, you know, responsible for like the actual television section of broadcast. So I'm kind of probably the only one that doesn't work at one of those stations currently.
 But there are a few of us, I would say.
 [Alexis]
-Alexis I feel like you guys got to get together and have dinner. So how did you win that? Or not win, you earned it.
+I feel like you guys got to get together and have dinner. So how did you win that? Or not win, you earned it.
 [Chris]
-Chris Yeah, so this one in particular is for the Paris Olympics. So for the Paris Olympics, there's a few, you know, there's a few Emmy categories. There's Emmys for acting and all that stuff, which I'm not ever going to get one of those.
+Yeah, so this one in particular is for the Paris Olympics. So for the Paris Olympics, there's a few, you know, there's a few Emmy categories. There's Emmys for acting and all that stuff, which I'm not ever going to get one of those.
 There's group Emmys and technical Emmys and then there's group technical Emmys. There's also subcategories for like sports and things like that. So this one specifically is under the subcategory of sports for large group events.
 And my Emmy particularly is for designing the network for the Paris Olympics for NBC Universal. So all the stuff that happened for NBC, bringing all the video content across the ocean, all the real time stuff on the other side. And on this side, I was one of the people that designed that with NBC and actually supported it during the Olympics as well.
 [Alexis]
-Alexis That's amazing. Chris That's so cool. Alexis So can you take us back?
+That's amazing. That's so cool. So can you take us back?
 [Alexis]
 I mean, I don't even know where I want to start. We want to start in the beginning. Do we want to start in the middle?
 How? How did you get into all of this?
 [Chris]
-Chris Yeah, so the very, very beginning is when I was like 13 or 14, like this is what I decided I wanted to do. I wanted to be an engineer, specifically in broadcast. I got started out.
+Yeah, so the very, very beginning is when I was like 13 or 14, like this is what I decided I wanted to do. I wanted to be an engineer, specifically in broadcast. I got started out.
 Yeah. So I got started out much like I was listening to your episode with Michael. He's a live sound engineer, you know, doing touring and stuff like that.
 That's exactly how I started my career on like the engineering side of broadcast was I was doing audio for concerts at schools, lighting, stuff like that. I had worked at a like a live theater for a long time. And then I turned 18, I got my pyrotechnics license.
 So I'm also a very, you know, high level pyrotechnician as well, blowing stuff up on stage. All of that all of that was essentially to pay for my actual schooling. And I ended up going to two different programs.
@@ -7598,7 +7598,7 @@ Yeah, yeah, yeah.`,
     description: `Jason Gooley is a longtime member of the Cisco community and author of the latest edition of the CCNA book. Jason joins the show to share his unconventional path from a challenging childhood to technical evangelist and author at Cisco. Together they discuss the importance of community, mental health, and resilience in navigating technical career growth. They also discuss the necessity of continuous learning and of retooling skills to stay relevant as AI and new technologies reshape the industry.
 AdSpot Sponsor: Statseeker
 Statseeker gives engineers near real-time performance insights, fast zero-touch deployment, and historical data going back as far as you need; so you can troubleshoot faster and prove what actually happened. Statseeker auto-discovers devices and starts polling every 60 seconds right out of the gate, building a full-fidelity, granular history of your network from the moment it’s deployed. Try it free at statseeker.com/uptimestories.`,
-    airDate: "July 16, 2026",
+    airDate: "July 30, 2026",
     packetPushersUrl: "https://packetpushers.net/podcasts/life-in-uptime/liu019-jason-gooley-the-godfather-of-programmability/",
     youtubeUrl: "https://youtu.be/9B54Oz0j2J0",
     transcript: `[Alexis]
@@ -8178,7 +8178,7 @@ And until next time, keep learning, keep building and keep your uptime high.`,
 Ricki was also a long-time audio editor for multiple Packet Pushers podcasts; his audio fingerprints can be found throughout the catalog.
 AdSpot Sponsor: Meter
 Most IT teams are managing networks stitched together from years of acquisitions and vendor contracts and nobody's accountable when something breaks. Meter delivers the complete network: hardware, software, and services delivered as a predictable subscription. Upgrade credits, a fully managed install and deployment, and 24/7 support make the transition easy. Companies like Lyft, Mr. Beast, and Bridgewater have already made the switch. Go to meter.com/liu to book a demo.`,
-    airDate: "August 12, 2026",
+    airDate: "August 13, 2026",
     packetPushersUrl: "https://packetpushers.net/podcasts/life-in-uptime/liu020-ricki-cook-reaching-the-top-and-walking-away/",
     youtubeUrl: "https://youtu.be/oO_QCZeNYiA",
     transcript: `[Kevin]
@@ -9015,7 +9015,7 @@ And until next time, keep learning, keep building and keep your uptime high.`,
     guest: `Chris Grundemann`,
     guestTitle: `Founder and Principal Advisor at Khadga Consulting`,
     guestCompany: ``,
-    guestLinkedIn: "linkedin.com/in/cgrundemann",
+    guestLinkedIn: "https://linkedin.com/in/cgrundemann",
     description: `Chris Grundemann joins Alexis and Kevin to discuss his career evolution from pulling cable to co-founding the Network Automation Forum. Chris shares insights on the challenges of adopting network automation, the impact of AI on the industry, the importance of professional networking, and strategies for maintaining a healthy work-life balance.
 AdSpot Sponsor: Meter
 Most IT teams are managing networks stitched together from years of acquisitions and vendor contracts and nobody's accountable when something breaks. Meter delivers the complete network: hardware, software, and services delivered as a predictable subscription. Upgrade credits, a fully managed install and deployment, and 24/7 support make the transition easy. Companies like Lyft, Mr. Beast, and Bridgewater have already made the switch. Go to meter.com/liu to book a demo.`,
@@ -10380,5 +10380,4239 @@ Check out lightyear.ai. And if you follow Lightyear on LinkedIn, it's at linkedi
 
 Alexis Bertholf (65:34 - 66:01)
 Amazing. Sweet. Well, that is it for this episode of Life in Uptime. Huge thanks to our guest Dennis for sharing his journey and thanks to you for listening. If you guys enjoyed this conversation today, be sure to follow the show so you never miss an episode. And if Dennis's story gave you something to think about, share it with a friend or a colleague who might need it. And until next time, keep learning, keep building and keep your uptime high.`,
-  }
+  },
+  {
+    episodeNumber: "025",
+    slug: "ep-025-dale-wheeler-what-the-forklift",
+    title: "LIU025: Dale Wheeler: What the Forklift?",
+    guest: "Dale Wheeler",
+    guestTitle: "Network Technician",
+    guestCompany: "Northwest Education Services",
+    guestLinkedIn: "https://www.linkedin.com/in/dalewhlr/",
+    description: "Alexis and Kevin are joined by network technician and content creator Dale Wheeler to explore his career from forklift driver into IT. Together they discuss the pros and cons of traditional college degrees versus certifications, the realities of working IT in the public education sector, and the cultural differences between US and European tech conferences.",
+    airDate: "October 22, 2026",
+    packetPushersUrl: "https://packetpushers.net/podcasts/life-in-uptime/liu025-dale-wheeler-what-the-forklift/",
+    youtubeUrl: "https://youtu.be/b4INI_ylPds",
+    transcript: `[Kevin]
+
+Most IT teams are managing networks stitched together from years of acquisitions and vendor contracts and nobody's accountable when something breaks. Meter delivers the complete network, hardware, software, and services delivered as a predictable subscription. Upgrade credits, a fully managed install and deployment, and 24-7 support make the transition easy.
+
+Companies like Lyft, MrBeast, and Bridgewater have already made the switch. Go to meter.com slash liu to book a demo now. That's m-e-t-e-r dot com slash liu to book a demo.
+
+Welcome to Life in Uptime, the show where we talk with the people behind the networks that keep our world connected. I'm Kevin, joined by Alexis, and every week we sit down with engineers, leaders, and builders in tech to uncover the stories behind their careers, how they started, what they've learned, and where they're headed next. Our goal is simple, to help you see how far tech can take you no matter where you start from.
+
+[Alexis]
+
+All right, guys, today we have a very special guest, the infamous Dale Wheeler. Now, if you didn't know, Dale actually started his career as a forklift driver before he got into tech and became the Dale that we all know and love today. So, Dale, welcome to the show.
+
+[Dale]
+
+Yeah, thanks for having me.
+
+[Alexis]
+
+How are you doing today?
+
+[Dale]
+
+Oh, pretty good. Nice day off, just relaxing.
+
+[Alexis]
+
+I feel like this episode, this crossover episode, has been a long time coming.
+
+[Dale]
+
+Yeah, yeah, it's been a while since, I think we were going to record a little while ago, but yeah, it's been a long time coming.
+
+[Kevin]
+
+Yeah, and it's interesting, I always like interviewing content creators. So, if someone doesn't know who you are, for some reason, if they're not on TikTok or Instagram in the networking space, can you give us a quick breakdown of who you are and the type of content you create and your job title and all that fun stuff?
+
+[Dale]
+
+If you've never heard of me, I'm Dale. I'm a network technician and I make a lot of, I started off like home labbing content on TikTok, but it's kind of branched more strictly into just networking. As far as my job title, it kind of depends on the day, but official job title would be network technician.
+
+[Kevin]
+
+And so you started out, let's reverse back into your origin story, if we will, your superhero origin story. You were driving a forklift in a warehouse environment, that's right? Yep.
+
+Yeah. And do you have a college degree? Yes, I do.
+
+You do have a college degree. And you had that before the forklift driving or is that after? During.
+
+During. Okay. So you're going to school, driving a forklift and you somehow ended up in the position of getting promoted from forklift into your IT department.
+
+Can you kind of run me through your thinking there of your strategy of how you got, like, were you going to interrupt me, Alexis?
+
+[Alexis]
+
+Yeah, I was going to say, like, did you meet someone in the break room, Dale? Like bumped into someone in the parking lot and they were like, hey, actually, we need some help in the IT department.
+
+[Kevin]
+
+You know, that happens all the time, you know, people are in big trench coaches and they're just walking around like, hey, hey, you want some IT? I got some IT right here for you.
+
+[Dale]
+
+Want to take some?
+
+[Kevin]
+
+I got you. I got you.
+
+[Dale]
+
+No, I don't know. I just so I think I was doing college the whole time I was driving forklift. Graduated, I was applying everywhere I could possibly find.
+
+[Alexis]
+
+And what was your degree in?
+
+[Dale]
+
+It was just a general IT degree. It was a bachelor's degree. Yeah, I was kind of getting fed up and I don't know, I was just I think I was having a bad day forklift.
+
+So I ended up emailing our HR and because I always listened to God, what's the other podcast? I can't think of it right now.
+
+[Alexis]
+
+I've never heard of it.
+
+[Dale]
+
+Yep. And I was like, I was like, man, I need to get more like on job experience. I was like this degree like, yeah, it's great on paper.
+
+So, yeah, I just emailed our HR manager and basically just said, hey, has anyone ever just shadowed the department before? And then we ended up scheduling a meeting between the IT manager and HR manager. And yeah, I'm just working out a thing.
+
+I would go up there every single day after work for a couple hours. And yeah, they would show me terminating cables. We'd also dive into like some SQL stuff, pretty much whatever they're working on for the day.
+
+[Kevin]
+
+That's cool. You know, that's so you had to get your your manager's approval. You had to get the IT person's approval and you had to do it outside of your own working hours.
+
+Did I hear that right? Yeah. And I didn't get paid for any of it.
+
+It was all free. But I find that that's like a huge, I don't know, not a problem, but a huge like thing that people don't want to do right now is that, you know, I should get paid for what I'm doing and I don't want to put in the extra hours or unpaid work and my own personal time to do this stuff. And I keep hearing stories over and over again about people having to put in that extra time working for your, you know, for no money.
+
+And, you know, just for that, that intro, that foot in the door. So I know Alexis does not like that. I was waiting for her to cut in and be like, no, you should get paid for what you do.
+
+[Alexis]
+
+You should get paid for what you do. Also, I'm sorry. I'm just I'm listening to all the animal sounds like I was watching my cat.
+
+[Kevin]
+
+You have Noah's Ark over there.
+
+[Alexis]
+
+Yeah, they're really getting after it. Can you hear my dog walking around? Yeah, I can hear your dog.
+
+I hear Perry like scratching his. My brain, I can't.
+
+[Dale]
+
+There's too much, too much. I'm pretty sure of the sound thing.
+
+[Alexis]
+
+I'm a firm believer that you should get paid for what you do or you should be getting paid for what work you put in. I do. I do also fall on the side of the fence where if you're trying to get into a new field, sometimes you need to work a little bit harder.
+
+It's like, you know, your five to nine can set you up for your next nine to five. And I guess that's what I did before I became a technical evangelist at Megaport, like work. Work for the job that you want, not the job that you have.
+
+So I was spending my nine to five at Cisco as an SE and then my five to nine creating content because that's really what I wanted to do until I got the job doing what I wanted to do. And I think that sometimes I mean, even working in tech, Dale, like you said, you were driving a forklift. That's not the job that you wanted.
+
+The job that you did want required a little extra effort on nights and weekends in order for you to get the experience needed to have it. And so that's, you know, the work and the effort that you put in. And here we are, however many years later.
+
+So I do think you shouldn't be getting paid when you're doing labor for companies, but.
+
+[Kevin]
+
+I look at it as an investment in yourself where you may not be getting paid right away, but that investment will pay off eventually with the experience you're getting and the extra time you're putting in. But yeah. Oh, go ahead.
+
+[Dale]
+
+No, go ahead. This is your podcast episode, man. Go ahead.
+
+I want to hear from you. I was going to say, I don't know if I ever mentioned to you that actually wasn't my first IT job that I got offered.
+
+[Alexis]
+
+Oh, really?
+
+[Dale]
+
+No. So after all those long hours and applying, I finally got a job at another factory and that was just a normal IT technician role. And I did that for maybe one, two years.
+
+And that place was kind of going in the hole and my manager quit. So then I was off on my own and then I tried moving into the manager role, but they kept looking for people. And I was ended up on my own for about a year running this IT infrastructure for this factory being a new technician.
+
+And then yeah, not paying off because that company I was volunteering all those hours ended up calling me and offering me a job because they needed someone because someone quit. Interesting.
+
+[Kevin]
+
+Yeah. I had no idea that you had to do a couple of years in a different place. Interesting.
+
+So how did you get that job then? So the current company that you're working at, you had an in there because you were a current employee, you had spent time shadowing and that kind of stuff. But the other company that you applied for, you came in with just a degree and volunteer hours basically at the other job.
+
+Did the volunteer hours count towards experience for that application? Or did they take you based on just your college degree?
+
+[Dale]
+
+It was mainly, it was a kind of mix of both that. And I answered some of the questions correctly because it seemed like every person they interviewed did not know how to terminate Ethernet cables. And I was the only one that could recite it off the top of my head, the order.
+
+[Kevin]
+
+All right. What's standard? Do the B standard right now.
+
+Let's see. Test you.
+
+[Dale]
+
+White, orange, orange, white, green, blue, white, blue, green, white, brown, brown.
+
+[Kevin]
+
+Good job. That was a test. I have no idea if it's right or not.
+
+I forget.
+
+[Dale]
+
+You could have just been like, why are you? And then A is just the oranges and greens. Remember that?
+
+Yeah.
+
+[Alexis]
+
+So deal. Walk me through. Did you know you studied, you said you studied it or like general it in college.
+
+What was that decision? Like, did you have a mentor or you knew someone that was working in tech and you were like, Ooh, that job looks really cool. Like, I know that's what I want to do.
+
+[Dale]
+
+So I, I started college right after high school and did the whole computer science route. And obviously like a lot of people in networking decided computer science sucks. Well, then I got into the factory and yeah, I realized I did not want to do that type of labor for the rest of my life.
+
+So I, I got looking around on some online colleges that offer different tech degrees, degrees, and then realize that you could just get a degree in it and not have to do all the coding. So I ended up doing that and yeah, just stuck through it.
+
+[Alexis]
+
+No coding.
+
+[Dale]
+
+And I just have a, I do it for you.
+
+[Kevin]
+
+So it's all, it's great.
+
+[Alexis]
+
+No, I was just talking to someone and he was like, yeah, my friend's like a senior developer at Meta. And he said that they don't even code anymore. He was like the boss, write the code, do the tasks.
+
+And we just look at reports and make sure nothing broke before we pushed a prod. And I was like, holy, I mean, that sounds good. It's good for me.
+
+I didn't like coding to begin with, but also, damn, it's going to be like, it's going to be like knowing how to write cursive soon.
+
+[Dale]
+
+It's going to be a lost art test to this, that, uh, there's not much coding in the public sector. A hundred percent. No auto.
+
+Do you guys do any automation?
+
+[Kevin]
+
+Um, a little bit of PowerShell scripting, but that's about it. Yeah. Yeah.
+
+Um, so you recently got a new job. So I want, I want to hit on your current, your current career, and then I want to pivot a little bit to your content and talk to you about, you know, learning in public and like all that kind of stuff. But you're, so you're, you got your experience at the, being a, what a general tech, I would say a network IT tech at that manufacturing company.
+
+And then just recently you got a new job, the public sector, my man, my kindred spirit, uh, as a network technician. And can you tell me a little bit about going from what that translation transition was like going from kind of a general tech to kind of more focused on the network? And was there any learning curve there?
+
+[Dale]
+
+Um, honestly, uh, it's about the same, uh, believe it or not, it seems like the public sector actually had a little bit more budget compared to some of the other places. So I actually get more experience with some of the newer stuff. Um, so yeah, definitely learning like, uh, like newer Aruba gear, cause we were still running on the old HP 29 twenties.
+
+Um, and a lot of the new Aruba stuff is very similar to Cisco. So diving deeper into that again. Um, but believe it or not, it was actually way less stressful, but I think working in a public sector.
+
+[Kevin]
+
+Yep. Well, I mean, I guess it depends on, you know, what's going on. It's kind of, what I've found is kind of goes in waves where you have really intense highs and then kind of very long lows of just like, nothing's going on.
+
+Uh, like right now you're the school, the school just started and you work at a school in the school district. So we were just talking before the show about how you're kind of crazy right now with school starting. And then a few weeks from now, it'll kind of dull off.
+
+And, um, that's when you can actually get other work done, not just, not just helping teachers with their emails and printers. My projector's not working.
+
+[Dale]
+
+All that crap. Yep. Oh yeah.
+
+[Alexis]
+
+I feel like I was going to say, Dale, I feel like you need to hire an intern. My projector's not working. It doesn't seem like it should be a job that comes to the IP department.
+
+[Dale]
+
+Well, I do have a guy that's, uh, underneath me, but he also works. Um, he's the director for the, he's the director for our auditorium on all the AV stuff. So I get them a little bit of the time.
+
+I think he's only like 25% IT. Gotcha.
+
+[Kevin]
+
+Are you going to have, uh, be able to have students work underneath you and like kind of shadow a little bit?
+
+[Dale]
+
+Um, I've been asking about it. I guess they used to do interns before and they would kind of give them the grunt work assembling stuff and, uh, fixing Chromebooks.
+
+[Alexis]
+
+Dale, does anyone at your school follow your content? Like, I feel like when I was in high school, if TikTok was a thing when I was in high school and I found out that our local, you know, IT guy that I always went to for help with my computer, if I found out that he had a TikTok, I think he was so cool. Like, has anyone, have any of your students found that?
+
+[Dale]
+
+As far as students, I don't think any of them know, but there is one guy that works for another company, but he does a lot of our door access controls. And he's seen one of the sponsored videos on Facebook. He's like, that looks a lot like Dale.
+
+Oh, wait, that is Dale. But besides that, I mean, between all the places I've worked at, I've never had anyone I've worked with find it. Not yet.
+
+[Kevin]
+
+Keep growing and they will. So I do want to talk to you a little bit about content creation because you know, that's, that's what we do. And what I find really interesting about you is that this is going to sound like a negative.
+
+It's going to sound like I'm, I'm not, I'm not doing you a solid here, but let me finish. Okay. So you don't have, you're not like an expert.
+
+You don't have tons of experience. You don't have a CCIE or any kind of like, you know, really elite accolades or anything like that. You started making social media when you were still learning, when you were still trying to get into the industry and, you know get more information that way.
+
+And so you were learning in public, you were creating content and messing around with stuff and doing some home labbing and just showing people what you're learning. And I found that really cool. And I found that really brave that you were able to go out on a limb and be like, you know, I don't know everything, but here's what, here's what I'm doing.
+
+And can you tell me a little bit why you started creating content and you know, what that was like, like, was it, what, do you have imposter syndrome? Did you have like that? Like, maybe I shouldn't be creating content because I did not, I'm not a CCIE or whatever it is.
+
+[Dale]
+
+Man. I, I mean, I still do. I mean, when I'm learning like right now, CCMP, some of these new concepts, I'm just Googling quite a bit.
+
+Cause I don't want to get that one person in the comments saying, no, that's wrong. But early on. Yeah.
+
+Cause I, a lot of my beginning videos was a lot of like system administrative stuff. I was starting to learn like active directory group policy. And it was pretty much just what I learned that day or what I found interesting at the time.
+
+But yeah, it's definitely stressful and definitely still a lot of imposter syndrome, I would say.
+
+[Kevin]
+
+So would you say you're, it's helped you learn and like, I don't know, we, we, we talk all the time about, especially me being in education. When you teach something, you learn it yourself like 10 times better than if you were just being taught something. Have you found that to be true in your content creation?
+
+[Dale]
+
+Oh yeah. Yeah. I definitely say it, it helps a lot, especially when I was studying for my CCNA, making content about it.
+
+I mean, I can make one or two videos about it and then pretty much recite it afterwards. But yeah, just studying and just reading this stuff. I don't learn that way.
+
+I can't just read something like, yep, I get that.
+
+[Alexis]
+
+That was one of the biggest things for me when I first started making content three years ago, when I was getting into the industry is just that I feel like I remember it better. Like there's, there, there is a study. Um, I forget, I forget the name of it, but when you teach someone something, you learn it more deeply because in your brain, it goes into a different filing cabinet when you know, you're going to be expected to recall it.
+
+So when you're studying something and you know, you're going to be presenting on it, teaching it to someone else, making content, you remember it better than you would if you just read it for yourself.
+
+[Kevin]
+
+So like, have you guys ever probably not? Cause I'm a weirdo. When I was a kid, I used to have a fake cooking show and I would go in the kitchen and like, talk to a camera, a fake camera, which is just the wall or whatever.
+
+And I, yeah, I'd be like, you know, this is how you, this is how you cook the carrots. And you're like, and I'm going to add a little spice because you know, I would talk to the camera. Like I was on a cooking show.
+
+Like I had my own cooking show.
+
+[Alexis]
+
+Um, and I'm not surprised.
+
+[Kevin]
+
+I'm a weirdo. But I was thinking like as a, as a studying tactic, you could do kind of the same thing and not have a recording, not do it for Tik Tok or Instagram or whatever, but like you could just have that fake cooking show, that fake networking show. And as you learn spanning tree, you could kind of like, just talk to the fake camera about, you know, the different types of spanning tree and you know, the difference between the different versions, stuff like that, where it would help you.
+
+Um, like you said, put it in a different part of your brain and without having to take that leap of being on front of cameras and, or even blogging or whatever, you could just talk or even talk to chat, CPT or whatever you want to talk to. Um, but that, that process of saying it out loud and trying to teach something in your own words, I think is a very positive way to learn things. I don't know.
+
+[Dale]
+
+Yeah.
+
+[Dale]
+
+I definitely think, uh, like you said, AI has helped a lot too. I, I usually message it quite a bit, especially Claude and say, like, am I understanding this correctly?
+
+[Kevin]
+
+Have you found that it agrees with you no matter what? Like, Oh, like part of the thing is AI is always so nice. And so like agreeable, it's like, Oh, you're very insightful, but like, or do you find it actually like fights back at you?
+
+I'm like, no, you're an idiot, Dale. That's not how it works.
+
+[Dale]
+
+Um, I mean, at first, yes, it would agree, but now I have it. Um, Oh, what do you include? You can give it a prompt to me.
+
+Yeah. I'm like, just be honest. Like give it to me straight.
+
+[Kevin]
+
+I won't mind become, I won't mind to be like really rude to me. Like you are a dumbass, please stop. I don't know.
+
+I, it feels more real that way. I don't know. Maybe I'm just in a massive, massive case or something.
+
+I just, yeah.
+
+[Dale]
+
+I'd rather just be brutally honest with me. Yeah.
+
+[Alexis]
+
+I think maybe a little bit there, Kevin.
+
+[Kevin]
+
+Please hit me. Oh, sorry. Um, so how, how are you using AI?
+
+You're just talking to it? Like, Hey, um, like agree, like checking your answers or are you using it in other ways as far as studying or yeah. Or like just for, I'm just curious how you're using AI either at your work or through a content creation or studying.
+
+[Dale]
+
+Um, content creation. I use it quite a bit and Alexa's right after some stuff.
+
+[Kevin]
+
+Um, she yelled at me last episode too. Cause he was like, your megaphone thing was all between us girls.
+
+[Alexis]
+
+It's fine boys.
+
+[Dale]
+
+But I'm a, I'm a terrible writer. I've never been good at writing. English was always my worst subject.
+
+So I do, uh, usually if I'm doing like scripting or anything, I will pull up the voice on cloud and let's just like talk to it for a while on what I want to say. And I do get in arguments with this sometimes and say, that's not how I sound.
+
+[Alexis]
+
+I do feel like when you use it too much though, your voice starts to merge into AI. Like if you lean on it too much, I've, I've started trying to do the same thing, Dale, where I'll, I'll write it first and then just be like preserve as much of my natural language as possible. Do not add to this, just reorganize my own thoughts.
+
+And it's been a bit more of a helpful way to write. When it first came out, it was like, damn, you didn't make me a script on anything. This is great.
+
+And how it's like, I don't know if that was a good thing.
+
+[Kevin]
+
+Yeah, no, there's, there's a, definitely a balance there of like fix my errors, but don't take away my voice. Like take away who I actually am. Um, and it's hard to, it's hard to do because the AI will over-correct it over.
+
+It wants to fix everything and like, oh, you don't, that word doesn't really fit there or whatever. And like, nope, that's, that's how I talk.
+
+[Alexis]
+
+I don't talk.
+
+[Kevin]
+
+I don't, I don't talk good all the time, but that's me.
+
+[Alexis]
+
+The other thing to keep in mind is that at least I think, I don't know, part of the reason that my content took off, someone was like, how do you determine like how far to simplify something? And I was like, I don't know. I just break it down until I understand it.
+
+Like my brain is the filter. Someone on the other side of the screen enjoys learning the same way that I learn and interprets information the same way that I interpret information. And you almost have to go through the painful process of deciding like where that line is.
+
+And if you let AI in that process too early, like what is there to relate to? Because you're not doing the thinking anymore.
+
+[Dale]
+
+Yeah. Yeah. 90% of my early on content, I mean, was just all off the top of my head.
+
+I mean, you can kind of tell by watching it, but a lot of the videos I've been doing lately too, just because so busy, I've been trying to do that just off the cuff, make it more natural, just point and shoot real fast. And surprisingly those ones seem to usually do better.
+
+[Kevin]
+
+100%. People can tell the difference between, you know, naturals, like even, even if it's chaos, even if like you're, what you're saying is all over the place. I think people resonate that with that more than perfectly structured script.
+
+And even when I write a script myself, no AI, like I'm, this is a hundred percent me because I'm writing it down and it's more like an essay. It feels weird because it's not conversational anymore. It's more like a blog that I'm just reading.
+
+So it's almost like you have to do bullet points and just kind of meander around it and edit the crappy parts out. Then try to be too structured and too, I don't know, too formal. It's, content creation is hard.
+
+[Alexis]
+
+If you have any questions, let me know. Yeah. I feel like everyone gets in their own, their own take with it.
+
+Have you guys seen, I'm curious, have you seen the guy that's trying to cancel every, every technical creator he considers a LARP?
+
+[Kevin]
+
+LARPer.
+
+[Alexis]
+
+Yeah.
+
+[Kevin]
+
+Which I think he, so my opinion on that is number one, there are, as the kids say, LARPing people on content creation. But there are people who will have no experience and they're kind of like just a mouthpiece of whatever thing is. I think those people are rare, but they do exist.
+
+But the people that he's targeting, he's kind of like punching up to a lot of these creators. And I think he's doing that in a way to get recognition, just to get like spotlight on him, that it's easier to, you know, crap on someone who has a million followers. And then maybe that person will comment and tag and cause conflict.
+
+And it comes this whole thing where he's getting now, yeah, it's rage bait. Thank you. And he's getting attention for it.
+
+[Alexis]
+
+And my whole thing on that, because the thing is in a lot of ways, I've, I've had so many engineers who come over to me at different conferences and they're like, Oh my God, all that's just like, I'd love to start making content, but I'm afraid. What if someone tells me that I'm wrong? Or what if someone doesn't agree with what I say?
+
+Or what if, what if I say something that's wrong? Oh, you made a mistake. I mean, we're all learning.
+
+Like that's, that's the whole thing about putting out content. And I think that what, uh, what this guy's doing, it's a lot of people's biggest fear. Like there's a lot of engineers where being criticized online for saying something wrong, or maybe they're making content to the best of their technical ability, but like Dale, like me, they're still learning.
+
+Right. I mean, I just made a video on, um, RPO and it's remote hang on, uh, recovery point objective. And it's basically about the interval that your data gets stored at and how often you back up your data.
+
+So in the event of a cyber attack, you want your RPO to be as small as possible because when a cyber attack happens, that means you lose less of your data, right? If you're recovering, if you're backing up once every hour versus once every 15 minutes, like there's a big difference in like how much you recover and just all of the, there's a lot of intricacies that goes into backing up data that like I never really thought about or considered. And so I was learning all of these things to write this video, but it's my first time ever learning about it.
+
+And so I'm building the plane as I'm flying it like usual. And there's a lot of people who, if you make content like that and they get criticized because they're learning. And again, creating content is a fantastic way to learn.
+
+Now I can tell everyone what RPO is. Even I just learned just like Dale, right? When you, when you learn something with the intention of teaching it back, you learn it better and you remember it better.
+
+Anyways, there's all of these great things that content can be used for, but people might never try because they're afraid of some guy like this calling them out on the internet for like basically no reason.
+
+[Kevin]
+
+Well, what I've, he, his whole point was that you should be an expert in whatever you're teaching to be a non LARPer. Like it was cybersecurity that he was talking about and he was saying like this guy's not really in the cyber, you know, blah, blah. And that's why he's a LARPer.
+
+[Alexis]
+
+But I just, I don't agree with that though. I don't think you have to be an expert to teach someone something.
+
+[Kevin]
+
+Yeah. No, like that. In fact, there needs to be multiple levels of education.
+
+You need to have that entry level, you know, don't reuse your passwords. This is what MFA is. This is what a VPN is, basic stuff.
+
+And then another content or the same content creator or different kind of creator can create higher tech stuff. And maybe you have someone who's like at that level and he's been as an expert and he can make that expert level content, but that original content is still needed for people to get an intro. It is still providing value to people.
+
+So to say someone is a LARPer because they're teaching entry level stuff, I think is disingenuous to what, like what the LARPing idea is of just basically being a charlatan, a faker.
+
+[Alexis]
+
+I agree.
+
+[Dale]
+
+I mean, if you compare it to normal school teachers, none of them are experts in any of the stuff they're teaching. You're just going off a curriculum and just repeating what it says.
+
+[Kevin]
+
+But then you get into like the professors, right? University professors who do, they're in charge of doing research and tenure and they have to be published authors and all, they have all this strenuous stuff on top of that, the doctorate. And those people are the experts, but you go through, you're, you're not to disparage teachers at all.
+
+I love all teachers out there. I'm sorry, but a teacher in third grade teaching basic math and arithmetic and English and all this stuff doesn't necessarily remember the same stuff as a teacher who's teaching chemistry or AP physics. You know what I mean?
+
+It's a, it's a harder subject and you have to know more. So to say like, is that third grade teacher, not a valid teacher? No, they're still valid.
+
+They're still a teacher, even though they're not teaching as advanced or as, you know, hard to teach subjects. If that makes any sense. Yeah.
+
+I think that's, that's the apples to apples thing that I can relate to.
+
+[Alexis]
+
+A hundred percent. Everyone's at a different level. That's just how it is.
+
+Here's something most IT leaders know, but rarely say out loud. The legacy network model is showing cracks. You've got five vendors with none of them accountable to each other, renewal cycles trapped on spreadsheets and an IT team spending cycles managing infrastructure instead of moving the business forward.
+
+The problem isn't that no one wants to fix it. It's that switching can feel risky and overwhelming.
+
+[Kevin]
+
+Meter was built to solve exactly that. It's a full stack network with hardware they designed themselves. Firmware, software support, all in one.
+
+They support the migration, offer upgrade credits for existing gear, and the financing is flexible. Companies like Lyft, Mr. Beast, and Bridgewater have already made the switch. If your team is ready to stop managing a patchwork network and start enabling the business, go to meter.com slash LIU.
+
+[Alexis]
+
+That's M-E-T-E-R dot com slash L-I-U to book a demo. Okay, Dale. So looking backwards, is there anything in your career that you would do differently to get to the same point you are now?
+
+[Dale]
+
+Yeah. If I had to go back, I don't think I would go to college. I think I would look into certifications 100%.
+
+Yeah, I just apply to places. A lot of places, even if you have the degree, I mean, you still need the experience. And with certifications, I feel like you actually get more hands-on experiences, especially if you're studying for something like the CCNA, because you have to practice memorizing commands, actually inputting commands.
+
+College is a lot of just basic theory, it seems like, which, from my experience, I haven't used a lot of the stuff from my college degree in my job.
+
+[Alexis]
+
+Even though your degree was in IT, that's interesting.
+
+[Dale]
+
+Yep. Yeah, I haven't really used much from my degree, which is kind of crazy.
+
+[Kevin]
+
+I'm the same way. I have a general IT degree. My networking class was literally terminating a cable and talking about star topology and BOSS and that kind of stuff that we don't use at all.
+
+I had a database course.
+
+[Dale]
+
+Yeah, we had Microsoft Access, which I've never touched.
+
+[Alexis]
+
+I kind of assumed if you got a degree in IT, it would at least be relevant to IT. I thought I just didn't use my degree because my degree was in aerospace. Of course, I'm not using a lot of stuff from my degree, but it was different, you know?
+
+[Kevin]
+
+No, and I don't think that's because we have a general IT degree. I mean, if you have a programming degree or something like that, or I mean, what were you going to get a degree in?
+
+[Alexis]
+
+Routers and switches?
+
+[Kevin]
+
+I mean, I didn't know what I wanted, but at Dale, because Dale kind of knew what he wanted to do at the time. But that's where you have WGU or some of these universities that have certifications built into their programs. I find that those might be more valuable than a general run-of-the-mill IT degree.
+
+[Dale]
+
+Now, that is another option. If I did know about WGU, because the fact that it's cheaper, you can progress through it as fast as you want and you do get certifications while you're going. I think if someone were to go for a degree in tech, I would 100% look at that school.
+
+I think it's going to be the biggest benefit, save money, and you're going to get certs.
+
+[Alexis]
+
+Well, Kevin, you're a hiring manager now, aren't you?
+
+[Kevin]
+
+Yep.
+
+[Alexis]
+
+What are you looking for when you're hiring?
+
+[Kevin]
+
+So it's interesting because certain jobs still require a degree or it's like preference, so technically, I'm in the public sector, and the way it works in the public sector, at least for where I work, is that we actually have to grade people based on their resume, and then we interview the people who have the highest grades for their resume. So they get some points for having a degree, some points for having a certification, some points for a certain amount of experience, certain points for the size of the network that they have administrated before that, stuff like that. So you do get points for having a degree, but me personally, I don't ever value a degree.
+
+A degree tells me that you can play the game, that you were privileged enough to go to college, that's cool, but I don't value someone who has a degree over someone who doesn't if everything else is equal. If person A has the same experience, same certification, same everything versus someone who had a college degree, then yeah, that college degree would edge them out, but I don't value that. I don't say that, okay, that person would be much more ahead of the other person because I just don't, my personal, I don't see a lot of value, and I think actual experience trumps everything, and then you have certifications, and at the end, you have a college degree, but that's my own personal bias because of my own personal experience in college.
+
+[Dale]
+
+I mean, one of the smartest people I've met in person and worked with, he had a degree, but it was in like literacy or something like that, had nothing to do with tech, and he was probably one of the smartest programmers I've ever seen. He's the type of person that could read through like a Python book and just memorize it.
+
+[Kevin]
+
+That's because he's an expert in literacy. He can read good.
+
+[Alexis]
+
+I just think it's interesting because, I don't know, I mean, there's so many people, like, I mean, like the three of us on this call, we're like, well, I don't really do anything related to my degree. I still think that college is valuable, but if there's so many people who graduate college, I mean, we're like three for three on this call, and they're like, yeah, I don't really do anything related to my degree. Why hasn't someone come up with a better alternative?
+
+[Kevin]
+
+Well, what's interesting is...
+
+[Alexis]
+
+Why haven't we moved to on-the-job shadowing after high school? We're like, surely you can use it three years better.
+
+[Kevin]
+
+We've gone backwards. We've gone back because I think college is an institution that makes money now.
+
+[Alexis]
+
+Well, yeah.
+
+[Kevin]
+
+Institution.
+
+[Alexis]
+
+Are you kidding? My degree was like $40,000. Yeah, I made a lot of money every time.
+
+[Kevin]
+
+It's a business now, though.
+
+[Alexis]
+
+Like, hello, I did.
+
+[Kevin]
+
+Yeah. But it's, I don't know, it's a business. And I feel like it's progressed into a place where we no longer are taking the time to build people up into entry-level jobs.
+
+We're no longer taking the time to have them shadow to be an intern or that kind of stuff. It's get your degree, get your certifications, and then hope for the best that you can get a networking job or an entry-level position. Whereas before, where you had the trades and that kind of stuff, you can shadow and you can do these things, and those are completely gone now.
+
+And even the entry-level positions with AI and all that kind of stuff, I'm worried that they're going to be gone, that they're going to be reduced as well. So it's what's interesting to me is, so all three of us have college degrees. I have a college degree and I have kids, and I don't value college degrees very much, but I want both of my kids to go to college still.
+
+Even though I feel that I don't have, I don't value college degrees that much because it still gives them more opportunity than not.
+
+[Alexis]
+
+Yeah.
+
+[Kevin]
+
+And you never want to say no to opportunity.
+
+[Dale]
+
+I think it's good discipline to actually stick through with something.
+
+[Kevin]
+
+And studying, learning how to study, learning how to do complex things, and learning how to binge drink, all very important skills to be an adult.
+
+[Alexis]
+
+I have a question, Kevin. I think being an entrepreneur now with content and running your own business outside of work, if one of your kids had a business idea and said, dad, I want the same amount of money that you saved up for college, can you give me a loan for my business? And they had like a solid idea.
+
+Would you give them that money to pursue their business instead of going to college in today's day and age?
+
+[Kevin]
+
+Yes, I would.
+
+[Alexis]
+
+Tell you, put your money where your mouth is.
+
+[Kevin]
+
+Well, my kids aren't like that. Both of my kids don't have no business acumen. Why do I try to say words I don't know how to say?
+
+I have this vocabulary in my head that I just cannot get out of my mouth. Neither have that business acumen, but I would do that because at the end of the day, you can always go back to school. We interview a lot of people about their careers, and a lot of people do that career chain and go back to school and all that stuff.
+
+It's harder. And I also think that you might need to be a little more mature to be successful in college. I don't think every 18-year-old is ready mentally, and just maturity level is ready for college.
+
+You might be better if you wait a couple of years and work or try your hand at entrepreneurship. I can't say words. And go back and go back when you're more mature and you're more interested and have more of a goal and drive to actually complete it.
+
+Where I know I wasn't that kid. I didn't care about school. I only went because my parents made me, basically.
+
+I was afraid my parents would disown me if I didn't go to college and get a degree. Like I had to. But if it was my choice, I probably would not have gone to college.
+
+[Alexis]
+
+Interesting. I do think there's a lot of growing up that happens at school. It's your first time truly being on your own.
+
+[Kevin]
+
+Learning how to do laundry. Fully do laundry. Actually, if you do your dishes and keep up with it, you don't have stacks of dishes in your dishwasher that get disgusting and have bugs all over it.
+
+[Alexis]
+
+I have a stack of dishes in my sink right now. I don't want to talk about it.
+
+[Kevin]
+
+Well, some of us learn those lessons and some don't. But yeah, the biggest things I learned in college had nothing to do with education. It was learning how to navigate relationships and learning how to be on my own and time management and planning stuff out.
+
+Having that control of, I went to that party at two o'clock in the morning and I shouldn't have, and now I have an 8 a.m. class that I'm going to miss, and now I have to have the consequences of that. The next time that happens, maybe I'll leave at 12 o'clock and not be out so late. But I had to run into that.
+
+It's good to run into that when you're in college and not in your career. And now you're going to get fired from your job because you did a no-call, no-show or something like that, where in college, a little more forgiving.
+
+[Alexis]
+
+I like that take. Good take. So Dale, what is next for Dale?
+
+[Alexis]
+
+What is next? What are your goals?
+
+[Dale]
+
+Our goals? Definitely want to be a network engineer at some point. I think I'm going to stick it out at least, I would say, maybe a year or two where I currently am.
+
+Just try to learn everything I possibly can in education, just because it's so broad. Networking, system administration, all of it. Out of all the technician jobs I've had, you really have to be a very broad generalist, and there's a lot to learn.
+
+That and it's convenient because my daughter goes to the same school. That's important though, being able to be around your kid.
+
+[Kevin]
+
+So your current school system, do you have a network engineer that's in charge of the connectivity, or is it just like set it and forget it?
+
+[Dale]
+
+So I technically work for an ISD, and we all get branched out to different school districts that we manage. We do have a network manager that can manage the full network, but I'm at the district level. He kind of lets us do what we want as far as it's on the network, but if we need help, we still have someone to lean on.
+
+[Kevin]
+
+Gotcha. So it's kind of like one person who you could eventually go into that role and be more of a network centric role.
+
+[Dale]
+
+Yeah, yeah, and if I moved into that role, it'd be a pretty massive network that I could take over.
+
+[Dale]
+
+But only one person, that's not much of a easily movable position. No.
+
+[Alexis]
+
+Dale, I love that. I think my favorite thing is that you're going to bring your audience along with you. I feel like you're in the middle of a journey that so many people go down, and you get to take people down it in real time, and you'll have all documented exactly what you did, exactly what you were learning, the steps that you took.
+
+[Dale]
+
+Yeah, I mean, you see a lot of stuff like, how do I know what the word to say, but it makes tech so crazy and exciting. You see a lot of creators that are already further down their career, and personally, I don't see a lot of creators at all making content on lower roles. Like me.
+
+[Kevin]
+
+Especially in the rural area that you're in. I don't know, it's easy to be in a city environment, or even where I am in the suburbs and that kind of stuff, but there's like tons of jobs around. There's over a thousand jobs being listed for a network engineer, if I go to Indeed, type my zip code in.
+
+But for you, it's much harder. There are less positions. It's a different environment.
+
+So me giving advice to someone in a rural area that has the opportunity for two or three network engineer positions in the entire area, very different my advice than your advice would be for someone. So I think you had that representation there for rural America that I would not be able to give advice to other than move to a city.
+
+[Dale]
+
+Yeah, I mean, most of the towns, I mean, the town I live in right now, we might have 1200 people that live here. I mean, it's a small town.
+
+[Alexis]
+
+Pennsylvania.
+
+[Dale]
+
+And I mean, we do have a city that's maybe an hour away. They do have more positions. It would just, I would just have to make the commute every day.
+
+[Kevin]
+
+Yeah, that sounds terrible unless you have a really good audio book or an amazing podcast to listen to.
+
+[Alexis]
+
+So Dale, one last question before we wrap up the show. Um, if you could go back and give yourself one piece of advice when you're first starting out your career, what would that be?
+
+[Dale]
+
+Um, one piece of advice.
+
+[Dale]
+
+Don't wait until you finish college to start applying. Apply right away. It doesn't matter if you're just starting college or just finishing.
+
+I mean, if there's a help desk position, it's very basic stuff that you can learn. They can teach you right on the job.
+
+[Alexis]
+
+Love.
+
+[Dale]
+
+Yeah. Yeah. Cause I waited until I was pretty much done and I probably could have got a job sooner.
+
+[Alexis]
+
+Even if you're working part time on help desk. I love that.
+
+[Kevin]
+
+There's no downside of apply. Like the worst thing that happened is you don't get the job when you're the same where you are now. Like, but the best thing that could happen is you could get a job and get some experience.
+
+So there's no downside of starting to apply. Even if you don't find you're ready. Even if there's a job that it's like your dream job gets posted but you don't think you're qualified or that you don't think you're ready for it.
+
+Apply anyway. Cause nothing bad can happen.
+
+[Alexis]
+
+Or you're just networking. So you get the interview and they're like, you're so cute. You're still in college.
+
+We're looking for someone full time, but we'll save your resume.
+
+[Kevin]
+
+I get that all the time. People say, oh, you're so cute. I'm in my job interview.
+
+[Alexis]
+
+I mean, I feel like anytime I look at someone who's like much younger than me now, like when I, when I meet a kid, that's like 15 year olds. Yeah.
+
+[Alexis]
+
+When they're like 15, I'm like, oh my God. Like you're so little. You're so young.
+
+Like I'm turning 30 this year and I'm like, God, I thought I was so old when I was 18, 19, 20. And here we are.
+
+[Kevin]
+
+What are we doing for your 30th birthday, Alexis?
+
+[Alexis]
+
+I think I'm going to go climb Mount Kilimanjaro.
+
+[Kevin]
+
+Oh, not inviting me then.
+
+[Alexis]
+
+Unless you want to come to Africa. I was going to go to Thailand, but I don't know. I still need to book it.
+
+I'm actually supposed to book flights and figure all of that out today. And I'm dragging my feet.
+
+[Dale]
+
+So sounds like a pretty extreme birthday. I'm not even sure what I did when I turned 30.
+
+[Alexis]
+
+Yeah, that's the thing. I feel like I got to like, I got to cap off the era and it kind of seems like an appropriate way to do it by climbing the tallest mountain in Africa. It would be pretty on brand for my 20s.
+
+[Kevin]
+
+So if you're, if you're capping your 20s, does that mean you're going to settle down and in your 30s, you're going to be, it gets, that era is over. You have a new era.
+
+[Alexis]
+
+I think I'd like to do slow travel a little bit more. Like, I can't really say it's over because after I go to Africa, when I come back, I got a place in Switzerland for ski season again. And then I think I'm going to go out to Sisco Lake in London, probably.
+
+And then back to Switzerland for more skiing. And then I want to go to South by Southwest in March. And then I might stay in Austin.
+
+Maybe I'll be in Austin for like a month and a half or two. Who knows? And then by that time, it'll be June.
+
+Time for Cisco Live Vegas. And then maybe I'll go back out to Europe because I'll miss the mountains again. Although I do really want to go to Portugal next year.
+
+I don't know. We'll see.
+
+[Dale]
+
+How is Cisco Live in Europe compared to the US?
+
+[Alexis]
+
+Different vibe. Very different vibe.
+
+[Kevin]
+
+Is it as crazy? No, it's slower and smaller. It's actually a better experience, I think, if it's your first Cisco Live, other than the fact that you have a, there's a little bit of a language barrier because, you know, it's just not 100% English.
+
+Don't give me that look. There's a little bit of a language barrier.
+
+[Alexis]
+
+Every single person there speaks English.
+
+[Kevin]
+
+Not necessarily well, though. Like, there were a few people I met that it was difficult to always understand where sometimes I had to go, oh, yeah, okay.
+
+[Alexis]
+
+I do that in the US all the time.
+
+[Kevin]
+
+Half the time you talk. You do that with me.
+
+[Alexis]
+
+I'm like, what is he trying to say? Oh, yeah. Hi, Kevin.
+
+[Kevin]
+
+Just, just, yeah, just move on. So it's like talking to me over there.
+
+[Alexis]
+
+Yeah. There's no language barrier. No, don't let him scare you.
+
+[Kevin]
+
+I wasn't saying it's a bad thing.
+
+[Alexis]
+
+Also, I think just Vegas is such a harsh environment. Like Las Vegas in general is just like hard to exist in. And I think being in a different environment played a big role too.
+
+Like I felt that way when we did Cisco Live out in San Diego. It was a much different vibe than Las Vegas, like much calmer. So I think that had something to do with it as well.
+
+[Alexis]
+
+Yeah.
+
+[Dale]
+
+I think the people are nicer though. Like they're less rushed, less hurried.
+
+[Kevin]
+
+So people can actually sit and talk and converse a little better.
+
+[Alexis]
+
+Well, that's just kind of Europe in general. I saw, I saw a video today and it was like the biggest difference between Europe and America is that in Europe people, what was it called? In Europe, people act like pleasure is a part of life.
+
+Like taking your time to drink coffee or going for a vacation or a holiday, like enjoyment is part of life. And in America, people treat like pleasure or enjoyment is a reward for work. If you work hard, then you get to take a vacation.
+
+[Kevin]
+
+Yeah.
+
+[Alexis]
+
+And I was like, man, that's so true. It's so true. And I think that has a lot to do with like, I don't know, just the way that people kind of interact and spend their time there.
+
+Even down to how they behave at conferences.
+
+[Dale]
+
+Yeah. Nice. Kind of rocks my world.
+
+Right. I'm rethinking everything now.
+
+[Alexis]
+
+Yeah.
+
+[Dale]
+
+On that note. All right. Bye.
+
+[Alexis]
+
+All right. Well, Dale, if someone wants to find you, where can they find you after the show?
+
+[Dale]
+
+Pretty much every platform. I'm on Instagram a little bit more nowadays.
+
+[Alexis]
+
+Okay.
+
+[Dale]
+
+Just because it's convenient. I like all the metal stuff kind of just morphs together. What's your username?
+
+I think it's just my first name and then W H L R. Or yeah, it's just Dale W H L R. Or if you just search decrypting Dale, it's like the first one that pops up.
+
+[Alexis]
+
+Perfect. Perfect. Well, that is it for this episode of Life in Uptime.
+
+Huge thanks to Dale for coming on and sharing his journey. And thanks to you for listening. If you enjoyed the conversation today, be sure to follow the show so you never miss an episode.
+
+And if Dale's story gave you something to think about, share it with a friend or colleague who might need it. And until next time, keep learning, keep building, and keep your uptime high.`,
+  },
+  {
+    episodeNumber: "026",
+    slug: "ep-026-girard-kavelines-life-sucks-dealing-with-burnout",
+    title: "LIU026: Girard Kavelines: Life Sucks - Dealing with Burnout",
+    guest: "Girard Kavelines",
+    guestTitle: "Network and Security Engineer",
+    guestCompany: "Aqueduct Technologies",
+    guestLinkedIn: "https://www.linkedin.com/in/girard-kavelines-b022a5100/",
+    description: "Network and security engineer Girard Kavelines joins Alexis and Kevin to discuss his journey in tech, the realities of balancing a demanding career with raising seven children, and his approach to overcoming burnout. Together they discuss the intersection of IT disciplines, the value of career flexibility, and finding motivation through content creation and community engagement.",
+    airDate: "November 5, 2026",
+    packetPushersUrl: "https://packetpushers.net/podcasts/life-in-uptime/liu026-girard-kavelines-life-sucks-dealing-with-burnout/",
+    youtubeUrl: "https://youtu.be/htwk1kKWxow",
+    transcript: `[Ethan]
+
+Before we start today's episode, you should know that Packet Pushers is owned by Meter. Meter doesn't pick our topics, they don't pick our guests, they don't tell us what to say. Even when we're talking about Meter themselves, we remain a separate company with complete editorial independence.
+
+Enjoy the show.
+
+[Kevin]
+
+Welcome to Life in Uptime, the show where we talk with the people behind the networks that keep our world connected. I'm Kevin, joined by Alexis, and every week, we sit down with engineers, leaders, and builders in tech to uncover the stories behind their careers. How they started, what they've learned, and where they're headed next.
+
+Our goal is simple, to help you see how far tech can take you, no matter where you start from. Most IT teams are managing networks stitched together from years of acquisitions and vendor contracts, and nobody's accountable when something breaks. Meter delivers the complete network.
+
+Hardware, software, and services delivered as a predictable subscription. Upgrade credits, a fully managed install and deployment, and 24-7 support make the transition easy. Companies like Lyft, MrBeast, and Bridgewater have already made the switch.
+
+Go to meter.com slash liu to book a demo now. That's M-E-T-E-R dot com slash liu to book a demo.
+
+[Alexis]
+
+All right, guys. Today, we have a very special guest for you. We're welcoming Girard Kavelines to the show.
+
+And Girard, I actually never knew how to pronounce your last name until you told me about five minutes ago. I think in my head, I would just kind of smush all the letters together. And it was like, Girard, you know what?
+
+[Girard]
+
+It's okay. Because even when I was like growing up, neither did my gym teacher. She's called me Gerald.
+
+And I told her one time, I was like, hey, Arnold came out. I was like, does my hair go up to here? It's not eight feet tall.
+
+[Alexis]
+
+It's just it's just the Kavelines bit that was throwing me for a loop. Girard is a network and security engineer and the founder of tech house 570. And also technically my neighbor.
+
+[Girard]
+
+Yes.
+
+[Alexis]
+
+As close as anyone could be my neighbor. Girard and I are neighbors. So Girard, welcome to the show.
+
+[Girard]
+
+Thank you for having me. I'm really looking forward to this. I got to keep it.
+
+I've been like tight lipped because I'm like, I don't tell anybody. I want it to be a surprise. So I'm excited to be here.
+
+I'm going to kick it with you, too, especially when we meet up at Cisco Live. It's just a blast. So I'm super dope to be here.
+
+[Alexis]
+
+My God. And we're talking about a topic that I think is super relevant right now, which is burnout and balancing your career with your family. Of course, we'll get into how you got into tech, but how are like.
+
+I feel like everyone I talk to right now is just like in all of my friends, all of my coworkers, everyone that I've met with professionally and like organizing this this big event right now for work. And I'm like, how are you doing? Everyone's like, oh.
+
+[Girard]
+
+One foot at a time.
+
+[Alexis]
+
+What is it? Is it something in the water right now? Like, I don't know, man.
+
+[Girard]
+
+I don't know what it is either. I feel like I've been drinking. I really haven't.
+
+You know, I kind of been touching go with you guys and with everybody, even online. I've you know, I think I was just telling Kevin, you know, a couple of days ago I was my recording. I kind of put out some whole some family stuff going on, but work especially.
+
+It's just been drinking from the metaphorical fire hose. And for those that don't know, I know you guys know, but I have seven children, right? So I have seven different personalities, all ranging from 12 to five months.
+
+So everybody needs something. And so is life, right? I wouldn't have it any other way.
+
+I was an only child, but I think it's really awesome that we're talking about it today and touching base on it because it's it's key, right? Like right now, my schedule is just packed wall to wall, day to day with meetings, recordings and and this and then 530 hits and you're at practice and I'm coaching this year and it's just nonstop and home and dinner and so it's really trying to find that balance even for years, right? I've had people, you know, ask me, you know, blogs and videos and they're like, how do you do?
+
+And I tell them the same thing. I don't have any secret sauce, right? There's no magic wand.
+
+It's just, I don't, I just, I get up.
+
+[Alexis]
+
+It's going to be my next question.
+
+[Alexis]
+
+Do you have some magic potion? Like I seven kids, I can hardly take care of myself right now. Like literally I've been a little bit sick lately.
+
+Tired airplane job, whatever. Anyways, I don't even think it's jet lag. It's just like perpetual tired from like the past two years and just taking care of myself feels like a full time job.
+
+So I was really hoping you were going to tell me that you had some like secret coffee or potion or like something you were doing in the morning to give you energy to take care of seven humans.
+
+[Girard]
+
+It's in my top cabinet. It's called a, it's called a baker's club. That's the cheap stuff.
+
+No, you know, honestly I have my Trello board, right? And I use that for my professional stuff, right? Like podcast recordings, content creation, all of that work projects.
+
+And then I have the personal stuff and it's really just that and patience. And listen, I tell everybody this, well, sometimes I, I, I dropped the ball or I forget something and that's bound to happen. You know, there's not much you can do.
+
+There's only so many hours in a day. And I think that's why, especially for those that have either one child, two children, you know, no children, it's about pacing. It's about balancing what you're trying to do.
+
+You know, right. Like, like certifications, for example, I'm actively still studying for a cert and I've been on and off with it for about a year. Like that's the honest to God's truth.
+
+Cause there's just not enough hours in the day. So it's really prioritizing, like what matters, making sure you're present for your children, not missing those moments, but also, you know, staying above water and not getting behind the eight ball and just staying in front of it.
+
+[Alexis]
+
+So how do you, how do you decide what's on, like on your priority list? How do you, how do you handle that?
+
+[Girard]
+
+So I write a price. So like I said, I'll write a priority list down. Like, and I think this is one thing to one of my mentors from a while ago, somebody went to school with one of the teachers from around here in the career technology centers, Mr. Sacker, you always like, what you do is write three to four personal things down three to four professional things down, see what you can get to in the day or whatever you don't, you know, like you have to look at the wins, not the losses. So I have to look at, if I have, you know, six to eight different things now that I got six of them accomplished, if I get seven, that's awesome. If I got six things accomplished, I have to take that win.
+
+Right. Cause for a long time I would, I'd be like, damn, I didn't, you know, I didn't get this done or I didn't get that done. Or I told teacher Mary Claire, I'm going to come read you her class.
+
+And I don't, and I think those things, you just have to balance what's important. You have to make time. Plus it helps that my job is super flexible.
+
+So they give me a lot of lead way. And Alexis, I know you know about that. Like you have a lot of flexibility to do the things you do.
+
+So you don't feel constrained where some places allow it, some places don't. And that's really important for me, flexibility. So that's one thing that helps me.
+
+I don't, I don't think it's a secret, but that's one of the things that I'm fortunate to have some leverage in that.
+
+[Alexis]
+
+Yeah. I, I used to, um, when I was at Cisco, I used to keep a to-do list and then it has done list. Like, I think one of the hardest things for me is I can sit down in the morning or on Sunday when I do my like week review and my, my, my cleanup for what I want to focus on and my priorities.
+
+Like I can make the most beautiful to-do list, but by the end of the week, it's what has actually gotten done because there's other things that pop up. There's always a fire drill, something unexpected happens. OMG.
+
+Or like my brain will just recently, my brain just stops working. And I sit there and I'm like, okay. Oh God, it's five o'clock.
+
+What happened? The whole day went by again. And so like really keeping track of like what actually got done, I think sometimes is a better metric because it's really, um, at least for me, it makes me feel really bad when I'm, I look at my to-do list and I'm like, oh my God, I got nothing done today.
+
+I got nothing done on the list. I did a whole lot of other sh**. It just wasn't enough.
+
+[Girard]
+
+You got things done, but did you get what you wanted to do done for the day? I've just, I, listen, and some days you just, I didn't get this done. Nobody's cooperating, you know, and that's, that's the other thing too.
+
+Like I, I said before in the beginning, you know, I have seven different personalities to manage, so nobody wants to cooperate. So guess what? My list just goes out the window.
+
+I'm like, this is what we're going to do. It's like, it's pizza and chill. Let's, that's it.
+
+You know, I'm not going to overdo it. I'm just trying to keep it simple and go with the flow. So pizza and chill.
+
+[Alexis]
+
+I love it.
+
+[Girard]
+
+Pizza and chill. That's it. We're not arguing.
+
+[Alexis]
+
+Since we're neighbors, what's your favorite pizza place?
+
+[Girard]
+
+Well, listen, I'm a, I'm a fan of Moroni's. I've always been a Moroni's fan. So it's over in Westside.
+
+I like my Moroni's and I definitely like my Boana pizza. I got to have the New York style. I just literally, there was just an argument the other night, right?
+
+Like I got pizza. I'm like, guys, I'm gonna eat pizza tonight. And everybody's like, I don't want this.
+
+I don't want that. I don't like sweet sauce. I'm like, guys, this is pizza.
+
+[Alexis]
+
+Including the 10 month old?
+
+[Girard]
+
+Yeah. Well, oh my God. If he has an opinion, then we all got problems.
+
+But my two year old is just built like a unit. He's built like a whole refrigerator. He'll eat anything.
+
+And I'm like. Yeah.
+
+[Kevin]
+
+His, his kids, the stories I hear from him that's supposed to go live about his kids are out of this world. He's got the most personal, like when he says he has seven personalities, he is legit. Like these kids are all over the place and they're all different.
+
+It's insane.
+
+[Alexis]
+
+I'm curious. Have you fed him the potato pizza, the Pagash?
+
+[Girard]
+
+Yes. Yes. He loves that.
+
+He loves Pagash pizza. And it depends too. Some places do it really good.
+
+Other places it's like, I didn't miss, but yeah. He's just built like a unit. But then everybody's like, I don't want sweet sauce.
+
+I don't want this. I don't, I'm like, what am I? So like one time I appeased everybody.
+
+I ordered like five different types of pizza from five different places, but that yellow yellow, like Monday, Tuesday, $200 pizza bill.
+
+[Kevin]
+
+That's not worth it.
+
+[Girard]
+
+I'm like, but this is what I did this week. I'm like, this is where we're getting from. That's it.
+
+Like, I try to keep it simple, but you know, sometimes it works.
+
+[Kevin]
+
+It's choices. Like I just do, I will order pizza for them. Like, this is what's for dinner.
+
+If you don't want this, don't eat. I don't care. Like I'm done trying to like make you happy.
+
+This is what you get. I don't care.
+
+[Girard]
+
+There's a movie it's called a baby's kids. And it's a really funny movie. It was based off a comedian from like the nineties.
+
+And if you haven't seen it, go see baby's kids. And you will definitely, once you watch it, understand like that is my normal day to day. These kids are just bad kids.
+
+They're good kids, but they're bad at times. So yeah.
+
+[Alexis]
+
+Girard for those that don't know you, what is, what is your day job?
+
+[Girard]
+
+So my day job right now, I work for an MSP in a bar, right? I'm their network and security engineer. Obviously it's based on practice.
+
+We have data center collaboration. I do have data center experience. I actually have been in it.
+
+I feel like what, 15, 20 years. I've lost track at this point. I know the white hairs on, I just saw my man today with the straight razor.
+
+And yeah, the more the white hairs fell off of me, I just came to realize I'm old. I've been doing it for quite a while. So I started help desk work my way up to it now, but yeah, I'm a network and security engineer.
+
+So obviously any kind of infrastructure tickets that come in, knock tickets, I assist the knock team. And then we do, you know, upgrades, changes, maintenance, you name it, we do it. So our normal, our normal engineering.
+
+And then also in addition to that, as you guys know, I'm a full-time content creator. I started that a few years ago, a little before COVID hit, I wanted to like help people. So I was like, I'll write a blog.
+
+I'm like, what are two things I love? I love writing and I love technology. It's always a good English major and put it all together.
+
+I'm like, let's see if someone actually likes this and believe it or not, some, a couple of people did. So they're like, make another one. I mean, another one, another one.
+
+And then that led into, yeah, here we are. Like I always say, it's kind of like the rest is history because I take it one day at a time. I still, it's crazy to me to think that people care about the things that I put out there, but the goal for me was always simple was to be what I didn't have getting into it.
+
+Like I've worked in retail, I've worked a whole different things. I know we'll discuss that more, you know, a little later on, but it's crazy. That time has passed.
+
+I've gotten to do a lot of the cool stuff that I've done and I still get to do so. It's an honor. It's a privilege and I'm helping the next generation of it professionals.
+
+So that's, that's a win in itself. You know, when someone comes up to you, it was like, I watched that video and I saw that thing you did and they're like, that's like, that's the reset. It's like, let's go.
+
+So that's awesome. Did I hear that you said you had an English major that that's your degree? I would know.
+
+I saw, so I was a strong, I was an English major at one point in college. So it was my go-to first. It was English, but then I switched over to it.
+
+Cause I'm like, I don't, I didn't want to, I wasn't like, I love English. That's my favorite subject, but it's just not something I agree with you. Yeah.
+
+I sit there and I'm like, man, could I have been an author or could I have been an engineer? I chose engineer.
+
+[Kevin]
+
+Yeah, you can be both. We just had Wendell Odom on the show a little while ago. Like you can do both.
+
+[Girard]
+
+So the funny thing is, the funny thing is a few years ago, this was like seven years ago, eight years ago. I don't even think I was making content yet. I'm not sure, but a lady reached out to me.
+
+I thought it was a scam. She's like, I've been like seeing the stuff you do. And she's like, she's like, I'd love to write.
+
+I'd love, would you be interested in writing a book? And I said, yeah. And I can't remember her name.
+
+We're still connected on LinkedIn, but I told her everything. She's like, she's like, I want to connect with you later on. But she's like, your story's not there yet.
+
+But when it is, and I don't know how serious it was, but I looked there, she's like credible. Like she's a publisher. And I'm like, that would be cool.
+
+Writing a book is on my to-do list. I don't know if it would be a Cicel Press book, but I definitely want to write a book. You know, that's, that's, I think something, I think everybody has a great story and something to share.
+
+So why not?
+
+[Kevin]
+
+Yeah. Well, I want to write a book too. Maybe we can go on Halsey's.
+
+Maybe we can, we can partner up.
+
+[Girard]
+
+Listen, man, I think, I think, I think we should all go in on it. I think it'd be a fun story to tell.
+
+[Alexis]
+
+Everyone gets one page. You know, I remember, um, I was just thinking back over the weekend, there was a book series I loved, um, reading when I was a little kid and the author I found out wrote under a pen name. It wasn't actually one author.
+
+It was a group of two, it was two or three authors and they all wrote under this fake name. And I didn't know, once I found that out, I felt so cheated. I was like, wait a second.
+
+Yeah, this wasn't one for it. We could do something like that. Like a fiction book for network engineers, a tale before AI.
+
+[Girard]
+
+I could see that. Yeah. A tale before AI.
+
+[Kevin]
+
+We got to write it. So we know what you're doing now. How did you get here?
+
+Where'd you start? Take us back to, to little, little Girard.
+
+[Girard]
+
+I don't know. I don't know if I've ever been little. Let's see.
+
+[Alexis]
+
+How big I've ever been little.
+
+[Girard]
+
+If you saw my, trust me, my son, Michael, my two-year-old, you'd understand. So when I was, when I was younger, well, first of all, I'm only 5'11", 5'10". I think I shrunk cause I got older.
+
+I wanted to play in the NBA. We knew that dream was out. My wife's like, yeah, that was never going to happen.
+
+I did. I love basketball. I played basketball.
+
+Nobody's business. Before I was into tech, 24-7, I was on the court playing, just having a blast. I played on rec teams, all that stuff.
+
+And I wanted to go pro, but I don't know. I think I just got over it. And then I was like, I don't know.
+
+And then I found tech and technology has always been something I love. I think I've told you guys this story. The reason I got into tech was because I got in trouble and my mom was not having it.
+
+So she's like, you can go down to base and I go clean it out. I said, all right, so I'll go do that. And I found like a Dell Inspiron 5100.
+
+It was that monster gargantuan one where you have to open it like a book. And then I started Franken building this computer. I don't even know what that is, Girard.
+
+It's an old, trust me, it's an old desktop. I saw enough of them when I used to work in retail, like Geek Squad and stuff. And they would just bring them in covered in cobwebs.
+
+It was gross. But it's this massive computer. And I found a couple of them.
+
+I started Franken piecing it together. So I put it together and somehow it worked. I don't know what I did.
+
+I broke along the way. This was years ago. But my mom's like, I was really showing off what I did.
+
+This is awesome. She's like, you could do that for a living. And I was like, really?
+
+I'm serious. I was about 16, 15, 16. I didn't know that.
+
+So then the next year in high school, I found CTC, which around here is our Career Technology Center. It's like vocational school. So I went there for computer maintenance, graduated.
+
+And then I did two years for my associates and then my bachelor's. And I just kept going on from there. In between there, I worked in retail.
+
+So I've worked for, you know, all the cool stores. I was a Geek Squad agent. I was a fire dog tech.
+
+I did. I thought I was such hot shit because like I would hop from one to the other and they would like negotiate with me like a dollar more raise and like, you know, like, I don't know.
+
+[Alexis]
+
+You're just switching polos.
+
+[Girard]
+
+Yeah. Like I have one day of a polo. The next I have on my clip on tie with my little Geek Squad pin.
+
+And I was actually in Dixon. I was on the billboard for like years. It was really cool saying I wasn't doing content.
+
+I was doing I was just I was just Girard fixing computers. And I was like, yes, they got free marketing off of me.
+
+[Girard]
+
+Whatever.
+
+[Girard]
+
+Then I'm like, what? I did approve that. But what am I going to say, you know?
+
+So I did all that. And then that led me to Bank of America. And that was my first infrastructure job.
+
+I'll never forget that. I was really. So that's how I got into networking.
+
+So I was fixing computers. That was kind of like where my career was, the baseline, right, the foundation of where everything started. And I had to run network drops.
+
+And I ran the network drops. The one person I was running them was a good friend of mine at the time. She's colorblind.
+
+So I'm like, you can't have someone's colorblind running network drops. I'm like, that's OK, I'll take over. And that's really where my love of networking began.
+
+And I was like, they had a bunch of sixty five hundred switches and I had to like redo the drops. And I really loved it because I tried programming when I was going to school for my associates and I was just bored. I can respect people who could just pound lines of code.
+
+And I think you had mentioned some stuff, Kevin, like I can't do there was programming and networking was how it was explained to me. The I.T. field is like the medical field, right? There's just so many different areas to go into.
+
+I did programming for like a week and I was bored. I'm like, I can't do this. I sucked at it.
+
+And this was for AI and automation. But I was terrible at it. I need to physically be hands on, like working on things, touching like that's just me.
+
+So I found networking. Yeah. And then I got hired at Bank of America as a I was cool.
+
+You know, I really built my career from there. Like from there was just led me to one infrastructure job and another one, some generalist roles, whereas like jack of all trades, master and none. And now here we are.
+
+I'm, you know, thankfully, I'm in a role where I'm centralized because I do prefer that. Some of my specialties, I I'm I'm working on being stronger and ice. I love ice.
+
+So anything ice related, I I know some people like some people veer away from ice to me. I'm like, I'm like, bring it on. Like, I love ice.
+
+[Kevin]
+
+Actually, I want to pick your brain after this, because we're ice has been a thing at my at my company for a while, but we haven't used it other than Wi-Fi authentication. And now we're going down the path of knack and posturing and all that stuff. So it's it's I'm trying to learn.
+
+We don't really have an ice expert on staff. So I'm I'm taking it on as I'm trying to do this thing.
+
+[Girard]
+
+And it's we have like, yeah, we have like two. I'm looking to be the next ice expert like one day at a time because the thing is, is I obviously have my home projects. I have some stuff coming out, obviously, that that's next on my docket to do.
+
+But I have a home server and just like how to install ice. I've always loved ice because I love the security element of it. Like, you really don't know what's on your network.
+
+[Alexis]
+
+And that's you, man.
+
+[Girard]
+
+Yeah. The cool the cool thing about ice is the things you don't know. As soon as you start dropping it into your environment, you're like, what is this?
+
+[Alexis]
+
+I didn't know about that thing yet. Has Cisco like if I had ice because I just and I've been out of the out of the Cisco game for three years now. So like take everything I'm saying with a grain of salt.
+
+But I just remember it being the it was like ice is one of the greatest products to ever exist. It's also the bane of my existence. Yes.
+
+How it was described by like basically anyone I knew that that had the same same.
+
+[Girard]
+
+But so I will say I don't know what you're talking about.
+
+[Alexis]
+
+So you're leaning into the pain.
+
+[Girard]
+
+I love the pain. I mean, listen, I have seven kids, so I just I just joined for me. Listen, if I can handle seven kids, I can handle troubleshooting a down, you know, primary note, OK?
+
+But my organization was picked. They are doing something with ICE integrations and beta testing within our environment. I'm not on that right now.
+
+So but they are. I is 100 percent starting to be baked in and integrated into the newer versions of ice. I haven't gotten to use it or see any of the features yet, but I heard it's really cool.
+
+So. We're one of the new ones to test it out, so I'll have to I'll have to see with the people that are working on it.
+
+[Alexis]
+
+But, yeah, keep me posted.
+
+[Girard]
+
+I will. It's going to make things a lot easier. And like I said, from like what was it like ice two point one, like from the beginning, you know, and it was, I think, about two years ago when I really started diving in more to ice.
+
+Right. Because first of all, I was really got into Meraki and then it was like data center, you know, regular campus switching routing firewalls. Ice for me is because I love the security element.
+
+I've always loved security, especially when I was in like getting into it. I thought I was like like removing viruses. I'm like, I could like this is this is where the interesting part comes in, because those are my kind of my areas are networking security and obviously like data center virtualization.
+
+But my experience is so well-rounded. I've touched everything because I've seen it from what happens at the help desk endpoint side to when it connects to the network, when it goes on the server, when you see it at those different levels. I always feel that makes you more versatile.
+
+Right. Because then you could be more asset. You know, someone's like, I don't know where this is broken here.
+
+Like, wait a minute. This could be where it is.
+
+[Alexis]
+
+So the security functional experience.
+
+[Girard]
+
+That's the best.
+
+[Alexis]
+
+So I have a question. Kevin, I guess this could this could be a question for you to where do you guys think the line is between network security and cybersecurity paperwork?
+
+[Kevin]
+
+Yeah. Paper auditing. Yeah.
+
+I feel like network security engineers do work and cybersecurity people talk about it and write reports about it. Right.
+
+[Alexis]
+
+I hate for that.
+
+[Kevin]
+
+I know. I know it's a hot take, but it is. That's what I believe.
+
+[Girard]
+
+But you're not wrong, because especially when you start like if you have to be like, you know, what is it like SOC compliant and things like that? Like, I have no idea how to do an audit like that. You can go ahead and be like, tell me how many switches, firewalls, like tell me all that you need and then some and I got it for you.
+
+But if you're like, OK, can you start filling out, you know, section I-71 of this audit? I'm like, you've lost me. That's out of my wheelhouse.
+
+Could I learn it? Maybe. Do I want to right now?
+
+No, because I have enough to do. Like, I have no idea.
+
+[Alexis]
+
+The first step. Is there a difference between like a network security solution and a cybersecurity solution? I guess like to me, the difference between them just like they seem really, really blurry.
+
+And I've never been quite able to figure out the difference in like an organization where something falls, because obviously the two teams should be working very closely together. Right. And I feel like the firewall, like firewalls are a great example, like our firewalls owned by the network team or are they owned by the security team?
+
+[Girard]
+
+Well, both.
+
+[Girard]
+
+Yeah. And that's where it goes into like there's there's like a billion gazillion or one companies origin in the world. Every one of them, as I'm sure you all know, handles it differently.
+
+Like we were crossed, like we taught, we talked to everybody, like we have like an end user services team does like the help desk, service desk stuff. And then like we have another set of teams who do the infrastructure, PS, all that. But some companies are very siloed.
+
+Like it's like firewall team touches just firewall, you know, a wireless team, if it's if it dies on the wire or if it's past the wire, like they only care about it's a whole new animal. It's a whole new beast. I remember talking to Tom from from Tech Field Day and he had said that he's like, you know, we're all IT professionals, all engineers, but like, you know, wireless engineers, like as opposed to like network engineers, like there's just a different animal, right?
+
+Like their knowledge is so much more extensive of RF. I have just enough to be dangerous and like hold my own. But the experts in that, like kudos, because it's a whole different world.
+
+Like after it's past the wire, where it goes, they don't care. Like if it's a layer one, they're not interested in that.
+
+[Girard]
+
+Yeah.
+
+[Girard]
+
+RF frequency is the spectrum. So I feel like network and security, it's the same thing.
+
+[Alexis]
+
+I'll never forget. Man, I don't even remember who I was talking to when I heard this. They were talking about troubleshooting a wireless issue.
+
+And it was like, if you don't have a solution there to actually document it, or that's like logging wireless traffic, trying to replicate a wireless issue is like replicating a fart in the wind. They were like, it's so transient.
+
+[Kevin]
+
+But what I find interesting about wireless troubleshooting is that there's two types of people. There's people who really focus on the RF, who really care about the client experience and, you know, the levels and all that stuff. And then you have the person who's the AP is up.
+
+It's on the controller. It's your problem. Like the AP is working.
+
+That's all I care about. Like it's on the controller. It's working.
+
+You have a client over there somewhere. So it really depends on the type of engineer you are and your level of expertise. Like I'm more of a route switch guy.
+
+So AP's up. It's kind of the controller. I'm pretty much done.
+
+I can tell you what it's like saying it's not the network, Kevin. It is. That's what we're doing, though.
+
+If you dug into the like the RF and actually did like the site survey and, you know, cared more about that side. But I got 20 other things I'm doing. I can't focus solely that much time on one wireless person's phone not working, you know?
+
+[Girard]
+
+So I think and that's where the whole element of organizations do it differently. Like some like you just said, like I have, you know, 50, 60, 70 tickets all ranging from server issues, network issues, packet loss, firewall upgrades. Like it's going to vary, right?
+
+So as opposed to a siloed team, like those 50, 60, 70 tickets are going to get organized nice and neat in a bundle and get okay, firewall team, do your thing. Network team, do your thing. Cybersecurity team, like handle the incidents and responses like from triage to sorry, initial triage to remediation, to quarantine, to analyzing the threat.
+
+And like there's just a whole different thing. And again, it varies. You know, some people like to be siloed.
+
+And I think that's also where another hot take is, you know, what really defines a subject matter expert. Because subject matter expert or jack of all trades, like what do you prefer? Like we could sit here and have that conversation all day too.
+
+Me? I prefer subject matter expert. I think subject matter experts tend to get a little bit more on the, you know, on the coin side, but it depends on the organization, right?
+
+It depends on.
+
+[Kevin]
+
+It also can get boring. You know, you, you, you, you go down, let's say like security or wifi or you're in there for 10 years, you turn around and the other stuff's changed so much that you feel almost lost. So it has pros and cons either way.
+
+I think it depends on where you are in your career.
+
+[Girard]
+
+I love being able to touch it all that way. You're, you're never behind the eight ball. You know what I mean?
+
+You're in front of it and you're remaining proactive. So for me, I love being able to touch everything. I can see everything.
+
+Yeah.
+
+[Kevin]
+
+You're at an MSP. So I would think that you kind of, you have to, like, you have to stay current with everything just because you guys deal with so many different technologies and customers and vendors.
+
+[Girard]
+
+Unless it's collab, collab, just a child of, of networking. When I worked in healthcare, don't get me wrong. Again, I knew enough collab to be dangerous, but like, if someone was like, Oh, I need you to rebuild the Cisco publisher.
+
+It was like, I'll Google it, but I cannot. And kudos to those, like the utmost respect to anybody out there. I've always said that across all disciplines, all areas, but like, no, I know.
+
+[Kevin]
+
+Have you found in your career that like the VoIP guys and the collab guys are like a different, like, I don't, every place I've gone, every, every job I've worked at, they've been like this kind of a side team where like, they're underfunded. They're, they're just there to support stuff, but they're not like super prevalent and important to the organization.
+
+[Girard]
+
+Yeah. So I've been pretty fortunate, like all of the collab guys, even now in our organization, they're like rock stars. And I'm not just saying that because like, I'm saying that because they're very versatile and disciplined, right?
+
+Like, and what I mean by disciplined is they're just, they're animals. Like they can go in there, especially in like, you know, call manager, CCM, they're just like, oh, it's here. They're like one thing to keep in mind, you know, it's still networking, but just what numbers instead of ones and zeros, it's like, you're looking at DIDs and extensions.
+
+And I'm like, I mean, that is true to look at it when you look at it that way. But again, for someone like me, my areas are like network security and I focus on, that's just my love. Like to me, this is just like, but we're also versatile in the sense like they can troubleshoot and they've been pretty dangerous.
+
+Like they can get in a switch and, you know, hop, you know, open wire shark, grab some pack of captures. Like they're just as, they're just as dangerous as us. So it's cool when they have that other element of surprise.
+
+Like, no, I know my call center, I know my, you know, call manager and CCM and all that other stuff. But I do think that they bring a whole other level of experience. Like what you, what you said, I mean, at least to what I've seen, I don't know in your organization or another ones, but they've been really like versatile.
+
+[Kevin]
+
+I just feel like they don't get as much respect in the industry, I guess.
+
+[Girard]
+
+I agree.
+
+[Kevin]
+
+If you, if you see a network engineer and they're like specialized in wireless or security, people were like, oh, well, that's cool. That's cool. And you go, I'm a collaboration.
+
+They go, oh, different reaction.
+
+[Girard]
+
+You got it. You got to give them some love. And I also understand like the collaboration markets changed, right?
+
+Like it's a lot different now. Like, you know, Cisco is, is I don't say getting phased out, but like you're not seeing people buy as many like WebEx boards you're seeing like Microsoft and zoom and kind of come into that space. But I will say this from a respect standpoint, 100% agree.
+
+But you got to have some love for the collab guys. Listen, the collab. Oh yeah.
+
+We show them love.
+
+[Kevin]
+
+I'm not saying it's right. I love my people and every, every voice guy and every collab person I've ever worked with have been great, fabulous people. I just don't think they get enough respect in the industry in general.
+
+[Alexis]
+
+So Girard, knowing what you know now about the industry, about AI, about the different roles that you can have, what would you tell your kids to do? If one of them was like, I want to, I want to grow up and I want to go into it.
+
+[Alexis]
+
+Here's something most it leaders know, but rarely say out loud. The legacy network model is showing cracks. You've got five vendors with none of them accountable to each other.
+
+Renewal cycles tracked on spreadsheets and an it team spending cycles, managing infrastructure instead of moving the business forward. The problem isn't that no one wants to fix it. It's that switching can feel risky and overwhelming.
+
+[Kevin]
+
+Meter was built to solve exactly that. It's a full stack network with hardware they designed themselves. Firmware, software support, all in one.
+
+They support the migration, offer upgrade credits for existing gear, and the financing is flexible. Companies like Lyft, Mr. Beast, and Bridgewater have already made the switch. If your team is ready to stop managing a patchwork network and start enabling the business, go to meter.com slash liu.
+
+[Alexis]
+
+That's m-e-t-e-r dot com slash l-i-u to book a demo. Daddy!
+
+[Girard]
+
+Daddy! Daddy, please! I want a job at IT!
+
+[Girard]
+
+I mean, like, if you're asking me that way, probably don't do it.
+
+[Alexis]
+
+Daddy, please, I need a job in IT.
+
+[Kevin]
+
+Please, um, I have another.
+
+[Kevin]
+
+Can I have some more? Can I have another switch?
+
+[Girard]
+
+No, I, listen, I, you know, I actually was just talking about, I have seven kids, so it sounds silly, but I do want one of them to eventually, I would like to see one of them get in IT.
+
+[Alexis]
+
+Wait, hang on, for Halloween, have you ever dressed them up as the seven dwarves?
+
+[Girard]
+
+No, no, but I have brought that, me and my wife were talking about that, she actually, I forgot what she said she wanted to do this year.
+
+[Alexis]
+
+You have to.
+
+[Girard]
+
+Yeah, I think that's a really good idea, the seven dwarves.
+
+[Alexis]
+
+You're so, I really think you have to.
+
+[Girard]
+
+I think we might now, I forgot what my wife wanted to dress us up, I think it's just, she wanted to do the Incredibles, or Bluey, or, I don't know.
+
+[Kevin]
+
+You have too many kids for that, you gotta have like five Blueys.
+
+[Girard]
+
+I know, I can't, yeah, I can't have like five, two Blueys, six Bingo's, yeah, I think the seven dwarves, I'll have to bring that to her, I think we should do that, because we have all the personalities, so it makes sense.
+
+[Alexis]
+
+That's what I'm saying, okay, anyways, would you encourage your kids to go into IT?
+
+[Girard]
+
+So, I want to say, yeah, I mean, I'll say this, I've always encouraged my kids, especially my older two right now, because obviously my little ones are so little, they're just clouds, rainbows, life's good, eat lollipops, live life, right? I would hope at least one of my kids does go into technology, because it's evolving, I think it's a great field, and I think above all else, it's constantly evolving, and it's never stopped. So, like, you're always going to have job, I mean, and this could be a hot take, some would agree, some would disagree, I think you're always going to have job security, right?
+
+That was one of the things, especially in my life in IT, is everybody's like, you picked a really good field, you picked a good industry, because, you know, it's not like, I don't know, tomorrow, like, I can't think of one, like, you know, you're going to get laid off from being, you know, doctors, lawyers, that's great, that's awesome, but it feels like it's oversaturated, where IT, it's never oversaturated, because there's such a high demand, right?
+
+You need technology baked in and embedded and implemented across any industry, doesn't matter if it's healthcare. And I think that's why I fit so well at this job and in other roles, is because being in, like, an MSPVAR environment, you see different things, right? We've had customers from healthcare, we had a huge shoe company, we've had, like, you never know what you're going to see, but everybody relies on technology, everybody relies on the network.
+
+AI, yes, I know everybody wants to jump eight, nine steps, you know, you guys have talked about it, but, same as I have, but everybody needs IT, everybody needs the network, everybody needs the backbone, the infrastructure, the cloud, everybody needs that. So I would hope at least one of my children go into IT. And it's funny, because even now, and I'll tell you guys this, some of my new stuff that I've been recording, I have, like, my older daughter, first of all, she wants to be, like, a social media, and I'm like, babe, listen, you can do whatever you want to do, but do it because you want to do, because you got to be genuine, right?
+
+It doesn't matter if you're talking about makeup or hair or this or that, if you're genuine, people care, they want to listen. But now she, like, is, like, being my, like, my recorder, and she, like, it's like, dad, let me edit, and, like, my older boy, my seven-year-old and Alex, like, they're kind of, like, they're learning, like, what's this? Like, what's a switch?
+
+Like, he plugs his stuff, and, like, they're taking a real interest. I have a video, just waiting on the stuff, we're going to be building a computer, because, again, that was where I started. That's where my love of technology came.
+
+So I want to, like, share that with them. And I think that's the kind of stuff that really means something, is when you're sharing with them. Instead of some people just be like, no, go away, I got work, and I got projects.
+
+Me, I'm like, no, come here. I want to teach, I want to show you, because that's where the spark is. Now, does that mean 100% they're going to go in IT?
+
+No, of course not. But it's those moments, like, you can't, we can't trade those for anything, you know what I mean? It's not about the tech, it's about the family, and it's about them.
+
+So we'll see, but it's fun.
+
+[Kevin]
+
+That's what makes it work. If you do have one kid to go into IT, where would you steer them to what facet of IT? Would it be networking, or would you steer them away in something else?
+
+[Girard]
+
+I mean, I would say probably, and see, that's the thing, it's where does the love fall in? Like, if I show them networking, and they, if it's kind of similar to me with the programming, and they're like, I'm bored.
+
+[Kevin]
+
+That could never happen, Girard.
+
+[Girard]
+
+I know.
+
+[Kevin]
+
+Like, networking is the best.
+
+[Girard]
+
+Like, you know, or what they say to me, like, this is... Sorry.
+
+[Alexis]
+
+Right.
+
+[Girard]
+
+But like, they could be like, what do they say to me? Like, this is buns. Like, I, you know, you don't know, like, I can show them...
+
+This is, that's what they say. Like, my, yeah, my two-year-old, like, this is buns. Shut the TV off, this is, this is buns.
+
+I'm like, okay, because you know what buns are.
+
+[Alexis]
+
+Is that new? Is that new?
+
+[Girard]
+
+I guess.
+
+[Alexis]
+
+I guess. This sucks. This is buns.
+
+[Kevin]
+
+Yeah, it's... This is like, this is like a butt. Like, there's two buns.
+
+This is like a butt.
+
+[Girard]
+
+Yeah, it's buns. Like, he shut the TV off. He's like, this is my six, seven-year-old.
+
+He's just like, this is buns. Six, seven-year-old. Like, why'd you go to one?
+
+Yes, seven. Yeah. He has a shirt with George Washington on it, and he literally just busted the door.
+
+He's like, dad, it's seven. I'm like, yes, I know.
+
+[Alexis]
+
+With George Washington on it?
+
+[Girard]
+
+Yeah, my wife found it, and she just got it for him. Like, he's seven, you know?
+
+[Alexis]
+
+Wait, what's the correlation between George Washington and six, seven?
+
+[Girard]
+
+He's just holding his hands, and then one, and one again, it's like, number six, red, and then the other one's seven in blue. Don't ask me, I have no idea, because I didn't understand it either. But like, I don't get it.
+
+[Girard]
+
+I don't get it.
+
+[Girard]
+
+I don't know.
+
+[Kevin]
+
+I guess it's just part of- 1776, maybe? Six, seven?
+
+[Girard]
+
+I don't know. I think it's just one of those silly shirts. It's not supposed to mean anything.
+
+It's kind of like Bruce Lee doing the DJ thing, you know? I don't know.
+
+[Alexis]
+
+I don't get it. Yeah, I Googled it. I'm confused.
+
+There is a TikTok of the T-shirt. Okay, okay.
+
+[Girard]
+
+No crumbs.
+
+[Alexis]
+
+We get it. We get it.
+
+[Girard]
+
+That's cheeks.
+
+[Alexis]
+
+Maybe I'll have George Washington AI make a networking TikTok next.
+
+[Girard]
+
+I think we should. We need that.
+
+[Kevin]
+
+I don't know. I'm kind of upset that I understood the logic of that. I called it because I understood the logic.
+
+[Girard]
+
+That's because we're with the Times, man.
+
+[Kevin]
+
+I'm with the kids.
+
+[Girard]
+
+Yeah, I'm hip with the kids. I try to be hip with the kids, but you know, sometimes. Oh, I just found out the other night.
+
+Oh, God, I'm sorry.
+
+[Alexis]
+
+No, no, no, no, no. I was just going to try to bring us back to the drawing board.
+
+[Girard]
+
+Yes, yes.
+
+[Kevin]
+
+We got to go back to the show. I forgot we have a show here to talk about. We're just kicking it with Girard.
+
+I don't know.
+
+[Girard]
+
+I know. This is fun. We don't get to do this at all.
+
+[Alexis]
+
+I selfishly wanted to ask about burnout. I know we've talked about burnout a couple different times on the show. I think with one of our other podcast hosts, our other podcast friends.
+
+He used to work at Presidio. He yeah, AJ. Yeah, I was like, I was playing.
+
+Thank you.
+
+[Girard]
+
+I'll say this. I've watched every episode that you guys have done. It's been I'm, you know, fan.
+
+I love it and support you guys. But that episode was just such a like, like, I don't say I love like it. It hit me like, OK, so it's not just me because like it was one of those episodes.
+
+Again, I've watched them all. But that one stood out to me because you felt all of that. It was funny because AJ and I think I've told you guys this.
+
+AJ is a big part of why I even started making content, because when COVID hit, he was super. He was the one who was telling me about like, hey, I got this idea for this podcast. Awesome.
+
+Like the world was locked down. He's like, I have this concept, but I've watched him grow that to like what it is. And, you know, I've always been a good friend of his.
+
+So when he, you know, explained that to me and and then when he eventually, you know, years later, I talked to you guys on it. It just it really made a lot of sense. It hit hard because we do face it.
+
+I don't think we talk about it enough. Now, like bringing it to light, whether, again, it's technology or industry, burnout's real and it will hit you. And you got to, you know, you got to address it one way or another, either, you know, and everybody has a different take on burnout, too.
+
+So I think that's that's, you know, it's like, well, what's your threshold? You know, what's what is enough for you with enough's enough?
+
+[Alexis]
+
+And for me, I mean, I think I've said this on the show before, and I don't want to. I don't want to eat my words. I think burnout comes from doing a number of activities that are not aligned with what you are truly passionate about.
+
+And when you are overloaded and you're doing like two, for me, it's a lot of operational tasks. I don't like operational things when I'm doing things that I feel are creative or like giving advice or whatever it is. Those things really fill my cup and I could feel like I could work forever.
+
+I've had a lot of people ask me over the past year and a half, they're like, how do you do it? How do you keep traveling? And I'm like, I'm fine.
+
+Traveling gives me energy. And then I stopped. I've been in New York for four weeks.
+
+I feel like I got hit by a ton of bricks. Like, like, just like, wham.
+
+[Girard]
+
+I think that's true, though. Think about it. You're not like, you know, I felt like you're you're traveling to like a lot of like it hits you.
+
+It's got I I'm like, kudos to my ass with me. I listen.
+
+[Alexis]
+
+I took one red eye home and I just I was like, I think the reason it didn't hit me was because I just kept moving.
+
+[Girard]
+
+Yeah. You don't stop to think about it. So you're just go, go, go, go.
+
+[Alexis]
+
+Now that I stopped, I think it caught up to me. I'll get back in like a month to see if we're still feeling this way. I will say, like, when I was in New York, the first 10 days I was here, I was like, oh, I'm like itching to get back on the road.
+
+Like, I'm I'm ready. I'm good. Now it's been a month and I'm like, oh, what if what if I don't want to get on an airplane?
+
+I kind of like sleeping in the same bed every night. What is going on?
+
+[Girard]
+
+Yeah, I think I think that's again, burnout for everybody views it differently. Number one, it's at first admitting you are burnt out. Number two, addressing it.
+
+And then the third thing, I think the most important, like, how are you remedying it? Like you said, like for me, I have to be doing something creatively or I have to be teaching or keep moving because I don't like to sit still. And I think I've even joke like, God willing, one day I will get to I will get to retire.
+
+Most like you're never going to have like I'm going to retire. I don't care how I will retire. And when I do, you know, it's like I'm still going to be doing something right.
+
+Like you just think you're not just going to stop because I think everybody's just built differently. You know what I mean? Like the three of us just have things that keep us motivated and moving and driving.
+
+I've talked to Kevin about this, too. Like we don't just we do things outside of the average, just nine to five or nine to five, 30. Like we want to build something that's longer lasting.
+
+That's for our legacies. That's like in my instance, for my kids, you know, I want to leave something for them. And I think that's what keeps me going.
+
+And it's you know, you got it as long as you're, you know, hitting that reset button, giving yourself a little bit of a break. I think it's not I think it's just enough to catch your breath and then kind of restart and grind back into what you're doing.
+
+[Alexis]
+
+Well, I think the other thing is like being an action oriented person. I want there to be something to do. Like there has to be.
+
+I'm like, I'm tired. There must be something I can do. I'll take more vitamins.
+
+I will sleep at like there. What what is the thing? Tell me how to fix it.
+
+[Kevin]
+
+I mean, that's the engineer's mindset, right? On our job, we troubleshoot all the time.
+
+[Alexis]
+
+There's issues and you try to fix it and you do it yourself. I feel like I must just not be applying the right solution. I'll try this.
+
+I'll try this. My latest thing, I got a vitamin drip IV this morning. Like, great.
+
+We'll try that, too. And everyone's like, Alexis, just sleep. Just rest.
+
+[Kevin]
+
+Yeah. Just stop that, girl.
+
+[Alexis]
+
+I'm like, it's like scrolling. The magic conch episode from SpongeBob where they're like magic conch. What should I do?
+
+And it's like nothing, nothing. What do you mean? Do nothing.
+
+Nothing can't be the answer. There must be another answer. And I'm kind of coming to the answer is nothing.
+
+[Girard]
+
+Just stop. There's nothing. Just just just lay there.
+
+Just relax. Just do. Just shut off.
+
+Put on Amazon Prime and just relax.
+
+[Kevin]
+
+Yeah, I do agree with you, though. Like, it feels the burnout happens when you're doing things that don't bring you joy. And that could be vacation.
+
+That could be doing nothing. It could be watching a movie or whatever. But I noticed that, like, the idea of retiring or not being able to retire, doing my day job right now for the rest of my life sounds horrifying.
+
+I don't want to do that. But the idea of staying active and creating content until I'm old and can't do it anymore, that is appealing to me. Like, I would it's much more slow pace.
+
+It's I'm in control, you know, all this stuff. I can see myself doing that forever. So that tells me that my day job is draining while creating content to me is more uplifting.
+
+[Alexis]
+
+So, Girard, you don't get to do nothing. But like you, you have seven kids that you come home to after work. I get.
+
+I mean, right now, my self-care routine, it's like I've got like this detailed three hour long morning routine, then a wind down routine to calm my nervousness. Must be nice.
+
+[Girard]
+
+Go to sleep. You don't get awesome.
+
+[Alexis]
+
+You don't get to do that when you have children and other humans relying on you. What do you do?
+
+[Girard]
+
+Well, so I don't have a wind down routine that stopped like a few years ago. I mean, that's the thing for me, because like I think I told you guys, you know, this year and last year, I'm coaching my son in football. He's moving up to high school.
+
+So next year, I'll have a little bit more breathing room. But for right now, you know, it's just pacing everything. One of the things I've always done, just, you know, I'll let you behind the scenes.
+
+It's not really I batch record, right? Like I'll pick a weekend and I'll just batch record a bunch of videos, you know, long form, short form. And then I edit or send something out to be edited or whatever.
+
+Because and then like, I have to make sure I get it done. So if I don't that following weekend, there's sleepovers. I'm not I'm not editing anything.
+
+I think I told Kevin, I was like, no, get the fuck off. Like, it's just I'm not getting anything done. It's just not happening.
+
+You know, the kids run out. The cat runs up. My wife's like, you know, what's going on?
+
+Are you done? Like, I understand. So, you know, get that.
+
+But even when I come home at night, it's just, you know, get the kids to bed. Like I have their routines, get their book bags ready. And then I do it.
+
+Just chill out. Just for my birthday, I went golfing. I'm the world's worst.
+
+I'm the fifth worst golfer in the world. I don't know who the other four are, but they're somewhere out there. I'm absolutely horrible at golfing.
+
+But it was just more to just, you know, unwind or relax or go have a meal or just not be screamed at. I wouldn't call it a routine, but it is something that I started prioritizing about two, three years ago because it's important, right? You have to have self-care and making content is my outlet.
+
+It's my, it's my source of release and relaxing. And it doubles because I'm helping other people. You know what I mean?
+
+And they're enjoying it or they get a laugh out of it and it's educational and it's good. And it's just, it's awesome. And that's where my kind of my escape is.
+
+So when I'm recording, when I'm, when I'm doing that, that's kind of how I'm getting my, at least my, my breather for the time being. And then, yeah, Monday through Friday, it's the grind, right? Like you got work, you got projects, you got change windows, you got whatever's coming up.
+
+[Kevin]
+
+So it never stops. Yeah, that's a much better answer than what I would say is like trying to hide in the server room or in the bathroom at home. Like just trying to hide from people as much as possible.
+
+[Girard]
+
+I told you yesterday, I think it was yesterday. I told you, I can't hide from nobody. My kids want to pick the locks.
+
+They take the butter knife and like open it. I was like, you've got to be kidding me. Michael's like, why are you in here?
+
+And I'm like, dude, why do you think to get away from you? Like, why are you here?
+
+[Girard]
+
+It's just like, okay, love you too. Brutal. This is brutal kids, man.
+
+[Girard]
+
+That's something that I was an only child. That's, that's, that's the part that people, I was an only child. I had no brothers and sisters.
+
+[Alexis]
+
+You were an only child. You had seven kids.
+
+[Girard]
+
+I was an only child. My wife, she has a brother, my brother-in-law. But yeah, I was an only child.
+
+Like I used to make up like an imaginary, like brother. So he would get beat and I wouldn't, but that just didn't work either. Still got hit.
+
+That's the truth. That's testing. I was like, it wasn't even me.
+
+It was like, really? Maybe I should have thought that one out a little more. It wasn't, wasn't right.
+
+I'm not one.
+
+[Alexis]
+
+It's a good Chucky experience. Yeah. This shit's haunted.
+
+[Girard]
+
+Well, you know what? Yeah. Cause I like watched Chucky and I'm like, I could just blame it on the doll.
+
+And I'm like, okay. Yeah. My mom was, my mom was a redheaded Irish woman.
+
+You weren't getting past her. That was just, that's not happening.
+
+[Alexis]
+
+Oh my God.
+
+[Alexis]
+
+So balancing, balancing all of that. You said you've been studying for a certification for two years now. How do you know, I guess when it's time to push, push through something to pursue your goal.
+
+And when it's time to give yourself some grace, like that's something I really struggle with. The analogy I'll use is taking a day off from the gym. When do I wake up and go get out of bed and you get there versus your body really needs some rest.
+
+It's okay to like, let this one slide. How do you, how do you make that, that call?
+
+[Girard]
+
+Well, I'll use the gym example you gave. Cause I started going back to the gym. Like I was, I was going to the gym.
+
+Then we found out we were going to have Christopher our five month old now. So I was like, all right, I took a break. And then I started going again because like, just again, the chaos, everything you have to, if you don't get started, you're never going to start.
+
+Like I keep getting billed for the gym membership. So like, I got to use it. Like, I think it's the truth.
+
+Like I see the charger and I'm like, what was this 30? I was like, okay. So like I got, so when you do that, I think the differentiator there for that example real quick is that you just know when your body's physically just pushed too much.
+
+Like if you can't stand or you just crash. Right. Like, so what I try to do is go like Mondays, Wednesdays, Fridays and Sundays to give myself every other day off because there's just no way I'm getting to the gym five days a week plus practice and the 900 other things going on with studying for a certification, whatever that may be, or exam or work a project.
+
+I think it's again, the balance, you know, like, how do I put this? Not so much. Okay.
+
+So I took my exam and I failed it. Right. And then my thing was, I didn't get back on the horse.
+
+Like, it's kind of like the old saying, right? Like, you know, you got to get back on the horse and keep going and keep going. You know, retry it again.
+
+I didn't do that. Like there was such a gap from, from the studying to when I failed to now, like, I know I have to hit the reset button and get back on that horse. It's just, I have to be more disciplined and maintain it.
+
+So again, I try to visualize it, right? Like, I think I saw something similar a couple of days ago, 25 minutes. So all you need is 25 minutes.
+
+If you just take 25 minutes a day and do whatever you're going to do, like, don't think about it. Just do it. If it's okay, studying for exam, like, let's say you got to watch CCNA videos.
+
+And if you take 25 minutes to just, you know, study a topic or two or two or break that up, 10 minutes for VLANs, 10 minutes for subnetting or 15 minutes. If you take things in smaller chunks, but you get it done in the 25 minutes, you'll have achieved something. You may not think it's a big win, but you're slowly inching yourself towards the bigger goal of like, obviously finishing, labbing it out, study, passing the exam and then moving on to the next thing.
+
+So like, for me, that's kind of what I'm doing right now. Like I'm taking a half hour every night, right? Like I just started this past week, taking a half hour during the week and on the weekends, giving myself two hours.
+
+Plus, you know, Kevin, you know, I'm, you know, getting the study group back on. Those are the kind of things that you have to just gradually take those steps. But if you just, you know, if you fail an exam and then you wait six, seven, eight months and you're not studying actively between there, that's where I think like the biggest hurt pieces is you're hurting yourself.
+
+Not deliberately, I'm sure life gets in the way and it's easier said than done, like put it on your radar. But if you're not doing it, if you're not maintaining it, then, you know what I mean? You're not going to get to the goal that you want to achieve.
+
+So for me, it's just like take the little wins where you can. Again, it could be 10 minutes for somebody. I'm saying 25, but it could be 10.
+
+It could be five. It could be a half hour, like, but whatever it is, however you can tailor it to your schedule, you should. That's my recommendation.
+
+So at least you're trying to hit your goal.
+
+[Kevin]
+
+Being consistent is a big thing because I want your, once you lose that consistency, once you're out of the game of studying or going to the gym or whatever, it's so much harder to restart it. So just by staying, staying in that groove, even it's for five minutes, six minutes, you keep that, that routine, you keep that mental engagement and it helps a lot.
+
+[Girard]
+
+If I can, let me, let me turn the questions to you guys. How are you guys managing, you know, whatever it may be, gym or studying for a certification or renewing a certification? Like, are you guys, how is that?
+
+[Kevin]
+
+I'm failing at every, all of it is terrible right now. We're a hot mess.
+
+[Alexis]
+
+Right now I'm in a season. So I guess to give it some context. Yeah.
+
+Like you don't think about your life in seasons.
+
+[Girard]
+
+No. My season is just always chaos. It's just a matter of whether it's cold or hot out.
+
+[Alexis]
+
+I'm in a season.
+
+[Girard]
+
+I've heard of that.
+
+[Kevin]
+
+I just, I don't have a season. I just.
+
+[Alexis]
+
+Okay. That's fine. I'm going to use it.
+
+[Kevin]
+
+I'm in the era of matcha right now. I'm in the era.
+
+[Alexis]
+
+Actually I had coffee today. What?
+
+[Kevin]
+
+Who are you?
+
+[Alexis]
+
+So I'm in a season. So to give this some context, like when I was working at Cisco, I was an SE at Cisco. I was doing content on the side and it was like nights, weekends, passion project.
+
+I was super excited. I would stay up until one or two in the morning, every night writing LinkedIn posts and editing videos and doing all the things. And then I left and went to Megaport and my workload relieved slightly and that I was doing content like full time at Megaport.
+
+And then slowly, slowly, slowly, like a frog in a pot of boiling water, the heat turned back up. And I started taking on other initiatives at the company that had nothing to do with content. And now it's back to where it was before, where I'm making all of this content for my full-time job.
+
+I'm running these different programs. I'm organizing events. I'm doing other stuff that is not my personal page.
+
+And my personal page has now again, taken a backseat and I'm working on it on nights and weekends. And to add to that, I've also been doing all of the full-time travel and like, dude, I just got to a point in like March. My body was just like, screw you.
+
+I can't do this anymore. And I was like, no, no, no, keep going. I'm not going to quit on me.
+
+No, I'm going to travel full time and go hiking and go skiing and sleep for six hours. And I'm going to do all of this writing. And I'm basically working two jobs and we're starting new.
+
+We've got other new things that will be announced eventually. I can do it all. And if I can't do it all, it's because I'm just not managing my time efficiently.
+
+And my body was like, no. And so now we're at the point where we are now where I'm on a bit of a, I'm calling it my airplane ban where I'm grounded for two months to see if I can resolve all of my intermittent health issues and like actually feel like a normal human again. But a big part of that is this brand new umbrella term that's driving me crazy.
+
+Nervous system regulation. We just need to regulate your nervous system. Ray.
+
+And part of that.
+
+[Girard]
+
+What does that mean? Yeah. What does that mean?
+
+How do you regulate your nervous system?
+
+[Alexis]
+
+Yeah. Great question. I don't know if I figure it out.
+
+I'll make a little Instagram video and be like, I regulated my nervous system in eight weeks, and here's how you can to that course. Yeah.
+
+[Kevin]
+
+Immediate reshare.
+
+[Alexis]
+
+Nervous system regulation for engineers. It'll be great.
+
+[Kevin]
+
+Yeah. My God.
+
+[Alexis]
+
+So like, no, it's so frustrating because part of it is like waking up, not touching your phone for the first two hours that you're awake, slowing down, like not eating and looking at a screen. Can you imagine eating your lunch and like not talking to anyone or looking at a screen going for walks after meals and looking at the sun?
+
+[Girard]
+
+I failed at all of that.
+
+[Alexis]
+
+Winding down. No, no phone for an hour, no phone or screen for an hour and a half before you go to sleep and sleeping nine to 10 hours a night. And so I literally have a block on my calendar that says, like, no phone sleep.
+
+And if it hits nine o'clock and the work is not done, I put my phone away and it's just not done. It just doesn't get done.
+
+[Alexis]
+
+And if it doesn't get done, I am in a season of accepting that I'm just not as productive as I want to be.
+
+[Girard]
+
+I got to get into my season.
+
+[Alexis]
+
+I got to try it. And that's okay. And it's okay.
+
+[Kevin]
+
+I think that's what that is.
+
+[Alexis]
+
+It's called let yourself be tired and do nothing. And so I'm just like, okay, that's what we're doing right now. And we're going to try it and see if it works.
+
+And if it doesn't work, mark my words in January, we're going right back to what we're doing before.
+
+[Girard]
+
+I should I should put a block on my calendar and just like not parent my kids, like just not that works. No, I put my phone away. Dad, I don't need something.
+
+I'm out of the office.
+
+[Alexis]
+
+Yeah, in theory, it sounds great. Yep. Just it's just not going to get done.
+
+And I'm like, oh, okay.
+
+[Girard]
+
+Yeah, I think that that happened, though, like the dumpster fire, like that little that meme where you just see the fire, like it literally would just par for the course. It would just be the fucking dog.
+
+[Alexis]
+
+Yeah. And, you know, in theory, it's supposed to make me more focused and productive during the day. But instead, during the day, I'm just as distracted as I normally am with my to do list that still perpetually does not get done.
+
+And then it hits nine o'clock and I'm like, I'm a pumpkin. See you tomorrow. Yeah, give it another shot.
+
+[Kevin]
+
+I would that would be anxious all the time. Like, what am I missing? What am I not doing?
+
+What am I like? And then at the end, all I can think about is what I have to do tomorrow and how I should have done it today. And like, I don't know, I would be an anxious mess.
+
+[Alexis]
+
+Yeah, and that's part of the cycle of just letting go and accepting that it's just all not going to get done.
+
+[Kevin]
+
+And it's okay. Why do you say that earlier?
+
+[Girard]
+
+But I'm one of those guilty people. Like, I work like not every night. Last year was pretty bad.
+
+This year, I've kind of really reined it in a lot more. Like I was working until two, three, four a.m. But that's because I'm also on call or doing a change window while being on call. And that's why my thought process is, again, being in front of the eight ball behind.
+
+I'm like, I'll be proactive. And I got all my tickets updated and did it. But then I'm like the next day and it's like blood hit me.
+
+So it's like it really didn't matter that I was up until 12, 32, 32 a.m. Doing these things. It's just still, you know, that's the thing.
+
+[Alexis]
+
+It's just that's kind of the magic conch. What should I do? Nothing.
+
+It will still be there tomorrow. And no matter how much you do, there is still going to be more.
+
+[Alexis]
+
+And so you kind of just have to get to this place of acceptance of like, well, and then that's it.
+
+[Girard]
+
+I don't think I've hit it yet, but I think I think I should. I think maybe I have. I don't know.
+
+[Alexis]
+
+I were, you know, guys, you know, guys, I'm reporting live. This is something we have not tried before, so I'm going to give it a shot. And maybe in January after my birthday, when we go into Q1, we're going to turn the heat up and we'll go back to the grind of working 12 hours a day and traveling full time and all of the things.
+
+[Girard]
+
+And we'll see which one is better. You guys just have a live stream. It's just all of us like hammered out for like 12 hours straight.
+
+This would be fun.
+
+[Alexis]
+
+Have you seen those memes? And it's like it's like someone being put through like a wood chipper, and it says this is what they're going to do to me at work tomorrow. No, I'll find one.
+
+[Kevin]
+
+I was gonna say, I feel like the the episode title for this episode should be like, life sucks. Everything's terrible. Do nothing about it.
+
+I think that's the moral of the story. Do nothing. On that note, we are at the end of the episode.
+
+Yeah, Girard, if you could give advice to your younger self. What would it be? And I hope it's not.
+
+Don't do anything. And life sucks.
+
+[Alexis]
+
+Oh, my God.
+
+[Kevin]
+
+I don't know.
+
+[Kevin]
+
+Now he's depressed. We depressed her.
+
+[Kevin]
+
+Sorry, guys.
+
+[Kevin]
+
+This is like the worst episode of all time. No, I'm just kidding.
+
+[Girard]
+
+I know, right? Hopefully.
+
+[Girard]
+
+I'm having a great time.
+
+[Girard]
+
+I'm having a blast. Like the truth of it is whether it's work or your personal life or whatever it is, you got to commit to it, right? Like, you know, I love my seven children.
+
+Don't get me wrong. And some days the days are harder. Days are harder than you have the good days of the bad days.
+
+You have the wins, the losses, but you got to take them all. And that's kind of why I started doing content, too. And I think I told you guys that.
+
+But like when my mom passed away, that was a big thing for me. And she's like, you have this gift. You have a personality.
+
+You got all these different tools, right? You just you have the tools to be successful. What good is it if you don't share with people?
+
+And that's kind of what I instill in my kids. Like you have great qualities and personalities. Like you got the good stuff, the bad stuff and everything in between.
+
+But you got to just roll with it, right? Be who we are, be authentic and have fun. And we do.
+
+We go out like we have beach trips and we have, you know, like I said, I coach them. It's just being present, being attentive, being active. Because one day it will one day.
+
+And then my wife says all the time, it's going to be gone. You know, like, you know, we won't have seven children. I tell them, you get it.
+
+[Kevin]
+
+I just keep having kids. Just keep doing it. They never go away.
+
+[Girard]
+
+Well, no, but then my wife's like, well, nothing. All the grandchildren will have. I said, I'll be out.
+
+[Kevin]
+
+Oh, God.
+
+[Girard]
+
+Don't let me see you.
+
+[Kevin]
+
+I don't wear a lot of grandkids.
+
+[Kevin]
+
+I know. Holy crap. Six Michaels.
+
+I'm like, I can't wait. I cannot wait. I didn't even think about that.
+
+Oh, my God.
+
+[Alexis]
+
+Your family reunion is going to go crazy. Can I come?
+
+[Kevin]
+
+You are truly welcome. You need like a Bravo show or something, something.
+
+[Girard]
+
+Bring the Pagosh and I'll bring the whiskey and we'll have a good time. Michael be dancing and yeah, it'll be fun.
+
+[Alexis]
+
+So, Girard, if someone wants to connect with you after the show, where can they find you?
+
+[Girard]
+
+So I am at G Kavelines on Twitter, on LinkedIn, on the talk of the tick. I am. I'm all over Instagram.
+
+You know, I'm everywhere. I'm wherever books are sold.
+
+[Girard]
+
+Yeah, it's a good time.
+
+[Girard]
+
+Like, I'm not hard to find. You know, you find me at tech house 570, but actually Kavelines is my handle on everywhere, especially like LinkedIn, Twitter, Instagram.
+
+[Alexis]
+
+In case someone has a hard time spelling Kavelines like I did, we will link it in the show notes. I promise.
+
+[Girard]
+
+I will. It's it's K-A-V-E-L-I-N-E-S, Kavelines. If not, just put Girard and I'm sure I'll come up on Google now.
+
+[Girard]
+
+So amazing.
+
+[Alexis]
+
+Well, that is it for this episode of Life in Uptime. Huge thanks to Girard for sharing his journey and thanks to you for listening. If you enjoyed the conversation today, be sure to follow the show.
+
+So you never miss an episode. And if Girard's story gave you something to think about, share it with a friend or a colleague who might need it. And until next time, keep learning, keep building and keep your uptime high.`,
+  },
+  {
+    episodeNumber: "027",
+    slug: "ep-027-marvin-aston-outages-and-outtakes",
+    title: "LIU027: Marvin Aston: Outages and Outtakes",
+    guest: "Marvin Aston",
+    guestTitle: "Network Engineer",
+    guestCompany: "RX Global",
+    guestLinkedIn: "https://www.linkedin.com/in/marvin-aston-411b60269/",
+    description: "Marvin Aston joins Kevin and Alexis to share his network engineering journey including navigating high-pressure MSP environments and early-career mistakes. He details an accidental core switch misconfiguration that temporarily brought down a remote office in Korea, his transition into faceless content creation on TikTok, and the value of authenticity in the tech community.",
+    airDate: "November 19, 2026",
+    packetPushersUrl: "https://packetpushers.net/podcasts/life-in-uptime/liu027-marvin-aston-outages-and-outtakes/",
+    youtubeUrl: "https://youtu.be/pm2ipez8xoA",
+    transcript: `[Kevin]
+
+Welcome to Life in Uptime, the show where we talk with the people behind the networks that keep our world connected. I'm Kevin, joined by Alexis. Every week, we sit down with engineers, leaders, and builders in tech to uncover the stories behind their careers, how they started, what they've learned, and where they're headed next.
+
+Our goal is simple, to help you see how far tech can take you no matter where you start from.
+
+[Alexis]
+
+All right, guys, we've got a very special guest today. His name is Marvin Aston, not Aston Martin. He is a network engineer and also a content creator, but perhaps one that you don't recognize.
+
+Marvin's been creating content for what, two years? Two years now, I want to say?
+
+[Marvin]
+
+Four months, I would say.
+
+[Alexis]
+
+That's crazy. He's got a super interesting story. Looking forward to digging into it today.
+
+Marvin, welcome to the show.
+
+[Kevin]
+
+Hello, everyone. Thank you for having me. This is our first listener right in on the show.
+
+This is the first time we have a listener on the show. This is big news, everybody. It's huge.
+
+[Alexis]
+
+Kevin and I, for lack of a, I mean, I don't know how many episodes you all have listened to. When we started podcasting, a little secret, we were choosing people that we kind of knew already and were really comfortable talking to because it was a new venture for us, and we were trying to practice our skills. And now we are practiced, and so we're venturing.
+
+[Kevin]
+
+Mostly. I don't know if it's called practice.
+
+[Alexis]
+
+We're definitely practicing.
+
+[Kevin]
+
+We've done this a bunch of times, but are we good at it yet? I don't know.
+
+[Alexis]
+
+I don't know. But we're venturing a bit out of our comfort zone. So Marvin, I appreciate you volunteering to come on and chat with us today.
+
+[Marvin]
+
+That's okay. I guess I'm a guinea pig. So, as always.
+
+[Alexis]
+
+How does that make you feel?
+
+[Marvin]
+
+I've never done something like this, like ever. Even like, let's say at school or like at work, speaking in assemblies or to the wider team. It's always been a scary thing.
+
+As I recently had to do or coordinate a sample for a department, and that was really scary. So trying to navigate that made me a tiny bit experienced, but still really new to it.
+
+[Alexis]
+
+Well, we're all doing something new today. I know I was trying to make the tie-in, like in sales, we always say no one wants to be the guinea pig, right? Like if you're releasing a new product, you never want to be the first one to sell it because you want to make sure your customer is having a good experience.
+
+[Kevin]
+
+Anyway, so we're beta testing you, Marvin, but the reason why you wrote in originally what we were asking for was outage stories. We want to hear your worst outage story and your early career. You're our first Gen Z-er on the podcast.
+
+So tell us about your disaster story, I guess. I wouldn't say origin story, but disaster story. You have a remote office in Korea.
+
+Was that right? That went down? Yes, that's correct.
+
+So tell us a little bit about what happened, where were you, and what did you first notice, and all that fun stuff.
+
+[Marvin]
+
+So I was tasked with migrating an IP address on the core switch. And I scoped out, I was like, okay, I can do this by myself. But I tried to be independent and show my worth.
+
+This was around, I think less than six months into my current role, and I wanted to prove myself. But little did I know, the core switch was doing some native routing. So when I changed the IP address, there was no backup.
+
+And the management IP, the file, was pointing to the core switch IP. And then the core switch, I believe, was okay. But the office started complaining like, we can't do anything here.
+
+And I was like, oh, what did I just do? And so I immediately told my manager. That was the first thing I did straight away.
+
+I owned up to the mistake. I wanted to be held accountable and show that I could take the blame. Told him what happened.
+
+Luckily, it was, sorry, I think it was 10 a.m. my time, and I think six or 7 p.m. Korea time. And so there have been very little people left. I was in the UK office, just chilling.
+
+I was in the office. And then, yeah, complaints started coming in. Luckily, the onsite contact was available there.
+
+So I just restarted the switch and all was good. But yeah, that was a big talking point for me because I was new. And my manager said, well done.
+
+Like, it wasn't if it was gonna happen, it was when, because they knew I was gonna make this mistake at some point. And the VP said, congratulations, well done. And I was in my chair like, ooh, okay.
+
+[Kevin]
+
+I was like. You know it's a good environment when you're congratulated on your first outage. Like it's, everyone has their first big outage.
+
+Everyone has like that moment of, oh crap, I'm gonna get fired now because, you know, I'm new and I just did this thing. But it's a good environment. Now, I have a question for you.
+
+Were you in a change window? Were you like, did people know you were making this change? Or was this just something that you decided to do on your own?
+
+[Marvin]
+
+So this was a change window, but it was supposed to be a non-impacting change and slightly out of hours. So towards the end of the day where I could do it, but the BU itself didn't know because it was supposed to be non-impacting until my team did know.
+
+[Kevin]
+
+That's always rough. That's something that's like, yeah. When you started doing change windows too, I've always told myself like, when I explain the change, it's no longer, this is non-impacting.
+
+This is, it's possible to have impact, but we don't expect to have any impact. Yes, exactly. The wording changes a little bit when you do that.
+
+So how did you recover from that? Were there any repercussions or was it everyone was just like, cool, get out of the way?
+
+[Marvin]
+
+So everyone was like, cool, it's okay. Like it's under the rug. The main thing was, is that it was easy to resolve and it was towards the end of the day.
+
+So I think that's, they didn't piss too many people off, but definitely for myself, I was like, I can't be doing this again. And I mean, even to this day, when I'm still scoping out work I need to do, now I definitely try to double check myself or triple check myself, ask for a peer review from my senior as well, just to make sure. So that was, yeah.
+
+[Kevin]
+
+Yeah, that was going to be my next question is what, what lessons did you learn from this? Like what, what has changed since this first outage that you now do? So are those the only things or are there different things too?
+
+[Marvin]
+
+Because of our era of work, I'd say it's, I think even a minor mistake that we do have like huge domino effects, as in what I did, a simple IP change, but the routines on the core switch and that was overshadowed. So I forgot about that. But I think it's okay to make mistakes to an extent, but when I was working in the NOC, for example, in MSP, mistakes there were very harsh.
+
+So it would have been a completely different story if I did that for a client compared to my own company when it was out of hours.
+
+[Kevin]
+
+Hmm, that's a good point. So I've never worked for an MSP where I've had like, you know, direct, or I'm just getting paid to keep their network up. It's always been either my own network or companies that have peered with us that don't pay us.
+
+They're just kind of doing them a favor anyway. So it's just a little more pressure when money's involved.
+
+[Marvin]
+
+So I do have another Altish story. It wasn't as bad, but it was during my MSP days. So maybe a year into it, if you want to get into that.
+
+Yeah, hit it. Tell us about it. So I was doing 24-7 shifts.
+
+[Alexis]
+
+Wait, hang on, I have a question. Are these fun for you to tell Marvin? Like, I mean, Kevin, I guess I could ask you the same question.
+
+And again, exposing myself, I have never, I mean, I've been involved in several of my customers outages, I've never like owned an outage myself. Are these like fun stories to tell around the campfire? You know, like the like the big the the the big fish story.
+
+And you're like, oh, God, guys, remember when that happened? And everyone's like, oh, is that kind of how this this goes to recant them? Are they pleasant memories?
+
+Are they like, is it trauma bonding with the team?
+
+[Marvin]
+
+Do you want to go first, Kevin?
+
+[Kevin]
+
+No, I want to hear you're the guest. I want to hear your opinion. I'll chime in afterwards.
+
+[Marvin]
+
+So I think it's similar to like an embarrassing story or like, say, you tripped up in front of a crush, for example, and then you never let it down for your life. But after a certain point, you then start finding that amusing because it's not actually that bad or that it was OK in the end. So I think we said trauma bonding.
+
+I definitely think it's that it's trying to make it a bit more humane, for example, because it's IT technology. Everything's like based on computers. But there's always the human element behind that.
+
+And being able to sympathize and empathize with other outages that people, of course, I think helps make the team a bit stronger. And it's OK to make mistakes to an extent. But it definitely shows that everyone has had that rough point, because in our line of work, if we do make a mistake, of course, that's money down the drain for customers because their networks.
+
+[Kevin]
+
+Yeah, and I that it's kind of same with me where I feel like everyone has made that mistake. So it's it is trauma bonding. It is when you're with other fellow tech people, then it's like the fish story where you're just kind of talking about this thing that happened and everyone can relate.
+
+And so everyone can kind of like sympathize and empathize with the whole thing. But I would say it's different talking to tech people than it is talking to like layman's because it's no longer there. Kind of like more judgment involved where on the tech side, there's no judgment.
+
+It's more like, oh, man, that happened to you and you survived. Man, awesome. Like there's there's no like, oh, you should have done this or I can't believe you did that, blah, blah, blah, because we've all been there.
+
+We've all learned. We've all made mistakes. So there's no judgment free zone where we can kind of just vent and talk.
+
+But when you get to like, I don't know, layman's, then it feels like an unsafe space to talk about it. So I don't know. It's a weird like, yeah, it's a weird thing.
+
+It's like we're all in this like, I know it's almost like a we're all in this like group, like I guess group therapy is a better thing. It's a group therapy. I guess a is not a it's not a great comparison, but to answer your question, Alexis.
+
+[Alexis]
+
+Yeah, it's kind of like I would say it's like relatable. Like it makes it that I'm like telling the story. So other people don't make the same mistake or maybe feel like less alone.
+
+[Kevin]
+
+No, it's less about I don't care if they made the mistake again. Like it's I don't know, like they're going to make a mistake. It's just a matter of like he said, it's a matter of when, not if.
+
+So I don't know. It's less about learning from my mistake. Like when I tell the story and more about just like, I don't know, that we're all we're all in the same boat together.
+
+We're all we're all experiencing the same crap over and over again.
+
+[Marvin]
+
+I think it's a shock factor as well. Once you've made the mistake, you then want to quadruple check yourself. Because if that happens again and you see that CLI not respond to you anymore, you're like, I've done it again.
+
+Then you're like, I hate to tell you, man, it's going to happen again.
+
+[Kevin]
+
+It's going to happen. I know I know. No matter how many times you think like, I'm going to triple check everything and make sure I'm going to do a restart in in like ten minutes.
+
+So just in case something does happen, it's going to reboot itself. And I'll save my the embarrassment of having to like call the remote office and having someone go in and reboot it. But I mean, you'll you'll have those checks.
+
+But things will still happen that you can't foresee or things that don't work the way they're supposed to work, even though the white pages say it's supposed to work that way, that it's worked that way a thousand other times for whatever reason. It does. It acts funky this one time and causes an outage.
+
+And it's it's weird. Technology is weird sometimes. Yeah, well, I think Alexis, when you talk like, do you ever feel like you're you're an odd one out?
+
+On these podcast episodes like now? Yeah.
+
+[Alexis]
+
+I'm like, yeah, I can kind of really. But again, my experience in the industry was just slightly different. Yeah.
+
+Yeah. I will say, I mean, I have an outage story. Wait.
+
+Well, Marvin, did you tell your your second outage story?
+
+[Marvin]
+
+No, you cut them off. No, no. OK.
+
+[Kevin]
+
+This one is definitely not as bad. Let the boys talk. Sorry.
+
+Anyway, no, no, it's fine.
+
+[Alexis]
+
+I've got like I've got half a brain. Anyone listening today? I'm feeling really out of it.
+
+So if I'm a little wonky, apologize in advance. But Marvin, what is your second outage story? I want to hear.
+
+[Marvin]
+
+Yes. So this was with my friend. We were doing 24 seven shifts at the MSP and we managed a UK pub chain and they had these really old routes as they use ADL.
+
+So ADSL connections, really old equipment. And I wanted to do a real a balance interface. I ADSL.
+
+You had the ATM zero interface and the dialer zero. And they're both linked. If you drop either one of them, you just lose the connection completely.
+
+And I wanted to bounce an interface. I think it was the 3G modem, but I didn't. I selected the wrong dialer interface, dialer zero linked to the ADSL.
+
+I did shut down and everything even died. And this was maybe during the first year of my proper job. I think 1 a.m. or something. So the pub wasn't working. But I like crap my pants completely. My friend was like, what have you just done?
+
+And I was like, oh, no, I'm going to get written up for this. It's going to be it's going to be a huge issue. And you can see as the hours go by, it's just a big chunk of red in the monitoring.
+
+And I was like, this this is all my fault. I have to own up to it. But then luckily, the manager came in for that pub at 6 a.m. before opening times, and they had a lot of issues in the first place. They just reboot the router. And I was frantically calling between 6 a.m. to 8 a.m. And they didn't answer me the first few times. So looking at the call logs, they must be like, who is this person trying to call?
+
+And then, you know, I asked him, like, could you reboot it for you? So I've already done that. And I was like, oh, so all that panic, but absolutely nothing.
+
+And my friend was like, you got so lucky. So, yeah, I know. But that was definitely a big one for me, considering I barely touched networks in the first place.
+
+I was told you could do this command and it might bring something back up. Yeah. So even though it wasn't as impactful, definitely my worst one.
+
+[Kevin]
+
+Yeah, I mean, that's always interesting because it we always kind of talk about stories, outage stories about the scale, right, where like, you know, I took down half a network or half the half the half the United States or whatever. I worked on an ISP, so that was fairly common. And it's always about the size.
+
+But when you talk about outages, sometimes it's not about the size of the impact. It's like it's I don't know that that first feeling you get when something drops. And like, even if it's like I'm just, you know, I accidentally forgot an ad command when adding a VLAN to a trunk and it, you know, there's a small site that goes down versus I don't know, I'm doing a complex maintenance and I'm doing a change request.
+
+And like, I feel more like if there is something that could go wrong or like a it's a complex change and something like that, like you were doing the routing change in the core switch. I feel like that is more of a possibility for something to go wrong. So when something does go wrong, it doesn't feel as bad as doing a routine, just like shutting an interface down or something very small and then something bad happens.
+
+So you don't expect it. And because of that unexpectedness, you get it's a worse, it's a worse feeling. It's like, oh, crap, I messed up on something so simple.
+
+I shouldn't be able to do this. Yeah, exactly. So you were at, you were doing this at the MSP.
+
+You said there was it was more pressure because it was money, right, compared to your own network. Do you feel like now that you're you're a network engineer working on your own internal network, do you feel like it's overall a better working environment because there's less pressure or do you miss like the MSP? Like, I don't know the pressure of it, that the high intensity MSP life.
+
+[Marvin]
+
+So at the MSP, because it was more break, fix, and even I came into inside to no background knowledge at all, so not even how to design a network, just maybe basic compute knowledge at the MSP was really high pressure. Clients calling every day. There'll be a hospital like, hello, a network's down.
+
+No answer for 30 minutes to me. And then they say, oh, let's back up. It's OK, even though I've raised a P1, raised a war room, everything else.
+
+And that would happen maybe once a week at least. And during that time, I was like, I know nothing. I literally know nothing about networks.
+
+Like these people calling in, asking me to troubleshoot their networks. And I was like told maybe a few things and picked a few things up. But I can't like, I couldn't envision a network end to end.
+
+So I was missing that design gap, which is when after my CCNA, I decided to try to get into network engineering role, which I am today. And I do look back and think the knowledge I have now, I probably would be a lot better at rate fix or being a knock engineer. But I definitely do like the slightly less pressure and having to do projects because I think it's to do a lot of projects in the MSP.
+
+[Kevin]
+
+Do you feel like you have opportunity to grow more at your current position, or do you feel like if someone wanted to get into networking and learn and grow is more of a high intensity MSP environment better for that?
+
+[Marvin]
+
+I think that comes down more to the individual. I would say maybe going to a junior network administration, junior network engineer will help you broaden more. But that's more up to you with a knock role MSP or even ISP.
+
+You are kind of forced to accommodate voice technologies. That's the one thing with MSP to get a wide range of technologies. Like now only deal with firewalls.
+
+I do deal with cloud now. But at the MSP, I was dealing with FMC, CDO, ICE, DNAC, a bunch of umbrella as well. And that's what that was a lot of fun.
+
+But now I can dive deeper into new ones because I've got that initial exposure to everything.
+
+[Kevin]
+
+Yeah, I've heard it both ways. That's I was curious. I've heard people say, like the fast pace, the MSP, you see a bunch of types of networks, all these kind of technologies.
+
+You can learn it pretty fast, but it's all pretty shallow sometimes unless you become an expert at a certain pillar. Whereas, you know, if you work at a typical enterprise network, you can go pretty far deep. And at the end of the day, that network, you know everything about that network.
+
+But it's just that network. So just trade off your way.
+
+[Alexis]
+
+I feel like that's not a bad thing, especially if you're early in career to like get a wide range of experience across a bunch of different things. And then you can decide where you want to specialize or like what you want to go into.
+
+[Kevin]
+
+That's not a bad thing. There's two flavors, right? And I don't think either one is negative or like positive.
+
+I think both have pros and cons. It's just which one do you feel more drawn to or feel more entertained by or interested in, I guess. OK, so you mentioned getting your CCNA and that you didn't have a lot of experience when you first started at the MSP.
+
+What first got you into networking? What made you like it or at least tolerate it enough? To start going deeper into networking.
+
+[Marvin]
+
+It was when, so I was referred to the job of the MSP as a managed operation support analyst. So it was just any MS contracts we had. So managing entire customer networks and that one pub chain, for example, there were too many tickets for the NOC first time.
+
+So they wanted to make a brand new team with maybe some extra scope to do all the basic troubleshooting for that one client, maybe expand further. And like I said, I was referred into it by my ex-girlfriend's stepmom. So very weird connection.
+
+Yeah, it was a group interview and everyone else did amazing but me. Everyone else had a PowerPoint. One person showed he was in the military and had all this experience.
+
+Me, I was working a part time job and I came completely unprepared just with this cue cards. And yeah, two, three days later they said, yep, OK, we want to extend you an offer.
+
+[Kevin]
+
+So can I pause right there? Because so I've only been on job interviews in America and you're not in America. Is that common that you go to a job interview with like a PowerPoint presentation and cue cards and all this other stuff?
+
+Or is that, was that different?
+
+[Marvin]
+
+So I would like to say it was different from my experience, but my girlfriend, she went through an industry process as well. And she also has her PowerPoint. So I think it depends being on the industry and the employer.
+
+So some of them can be very strict. Some can be very lenient. My one for network engineer role, that was actually extremely lenient.
+
+My current manager now didn't ask me, what does my company do? What does the company do? Even though I prepared for all of that stuff, all the generic things.
+
+No, he went straight to technical stuff. I was like, OK, this is extremely weird. But group interviews aren't very common, to go back to your main point.
+
+I would say it's more one-to-one. Every other interview after that for that specific team was one-to-one. So it's just a one-off because they wanted to do multiple people at the same time.
+
+[Kevin]
+
+Gotcha. And did they tell you at a time that you should come with prepared notes and PowerPoints and all this other stuff? Or is that just what people bring in?
+
+[Marvin]
+
+No, that was just a suggestion. So you could do a PowerPoint if you want. But a lot of people there, they were like, this is exactly what we need.
+
+For me, no, I was like, I should be OK. I was the last person to go and I could see everyone's amazing PowerPoint. So then there's just me.
+
+19 years old compared to all these people with degrees and loads of experience. But it worked for you, right? You got the job?
+
+I asked afterwards why they did. And they said, honestly, you've done great. We gave a chance for you because we needed someone maybe a bit more fresh to see how they were like.
+
+Interesting.
+
+[Kevin]
+
+So you actually got the job because you were fresh and not prepared, basically.
+
+[Marvin]
+
+Yes, basically, you could say it that way.
+
+[Kevin]
+
+Interesting.
+
+[Marvin]
+
+I put one technical point in about computers and yeah, that was it. So you mentioned the word computer.
+
+[Kevin]
+
+They're like, that's the guy we want right there.
+
+[Marvin]
+
+Yes.
+
+[Kevin]
+
+I love that. OK. And so you got hired at this MSB and you had mentioned the word computer.
+
+And that's pretty much all you knew. Did that feel overwhelming, like getting your first tech job with no background, with like feeling, I'm guessing you felt very unprepared.
+
+[Marvin]
+
+I definitely did feel unprepared, but they gave us, I think, a two month ramp up period to understand the tickets that they get, how to troubleshoot them. So they did ease into quite well. The person training us, though, was very harsh, to be fair.
+
+[Kevin]
+
+What did that training look like? Did you like go through tickets? Did you have, was that formal training?
+
+[Marvin]
+
+It was formal training, yes. We didn't even touch tickets to start. Whilst all the access was getting sorted out for the team, the team leader or one of the team leaders at the time, they would just go through some tickets, the scenarios, what you should do, just a basic checklist.
+
+And then as the two months came to an end, they would start like asking us, can you pick this ticket up? What would you do here? So then we were eased into it.
+
+[Kevin]
+
+Interesting. And during this time, I'm digging into those jobs a lot. Sorry, I'm just very curious.
+
+So you had two months of training. Were you on probation during that time? Or was it just like you got the job and how well you did in training was how you did, and that's fine?
+
+[Marvin]
+
+We have probation here as well in the UK. It ranges between employees, I think. For this one, it was two months.
+
+For my current one, it was six months, I believe. Six months. Wow.
+
+That's a long time.
+
+[Kevin]
+
+Probation.
+
+[Alexis]
+
+Oh, and probation.
+
+[Kevin]
+
+Yeah. So a long time, though. Like, I know that the UK has some weird labor laws, too, where like you have to give like six months advance notice if you're leaving the job.
+
+And some places require that. And like, there's some weird stuff over there across the pond.
+
+[Marvin]
+
+I would say no. There's some of the retail places, maybe only two weeks. The more like formal jobs, I would say about a month.
+
+But depending on seniority, it could go or it could increase more. So maybe I've never heard of six months, but maybe three months tops.
+
+[Kevin]
+
+Three months. Now I'm just like, peace out. I'm out.
+
+I could quit tomorrow and be done. Can't do that, I'm afraid. That's crazy to me.
+
+[Marvin]
+
+I feel left out. Everyone else has pets, but me. I've got this mug.
+
+[Kevin]
+
+Is there a cat on the mug? There's two cats in the mug.
+
+[Marvin]
+
+Yeah. Yeah, two.
+
+[Kevin]
+
+Do you have cats yourself?
+
+[Marvin]
+
+I don't. My girlfriend's family does. They have eight.
+
+[Kevin]
+
+Do you live with cats? All I'm asking is, now I'm like deep into your pet life, but do you have a mug of cats when you don't have any cats yourself?
+
+[Marvin]
+
+I got the mug from my girlfriend as a birthday present.
+
+[Kevin]
+
+Oh, okay.
+
+[Marvin]
+
+She never used it. I was like, okay, I'm going to use it now. Okay.
+
+Yeah.
+
+[Kevin]
+
+So there's a backstory in the mug.
+
+[Alexis]
+
+It's my mug now.
+
+[Kevin]
+
+Well, you paid for it, dang it.
+
+[Alexis]
+
+So being younger in the workplace, as Gen Z enters the chat, what has that been like in your experience? Have you, I guess, especially like, I think back to COVID. I mean, COVID hit your generation really hard, right?
+
+What age were you or what grade were you in when COVID hit?
+
+[Marvin]
+
+I think I was 15 or 16 at that age.
+
+[Alexis]
+
+So it was like the last couple of years of high school for you. Do you feel like it's different going in the workplace now with that experience?
+
+[Marvin]
+
+I don't think it is now, but what I will say is, just going slightly off, is that networking as a whole, like there's a lot less new people going into it. So there's a lot more seasoned veterans that have spent maybe 10, 15 years going in. So I think me going in as a fresh new person, well, my senior, for example, he's been in the industry for 30 years now at the same company.
+
+So he's got all this like amount of experience. And I'm just here with like just this little pile by a house gained from my very few years. So I think that's been a lot scarier.
+
+[Alexis]
+
+People, there's a lot of talk that like, Gen Z just doesn't have the same relationship with work, right? I mean, I definitely work too much, but compared to boomers or millennials, like Gen Z and Gen Alpha as they enter the workplace, it's like work almost isn't as serious. How has that been for you?
+
+[Marvin]
+
+For me, I think I've been like many of the normal people just go to a job that's fine. I know some of my friends, they've taken like whole gap years or spent a year, two years instead of working. They've gone abroad and traveling, which I am quite jealous of to be fair because they've had all these experiences.
+
+But I think what's kind of going on, I can't really speak for everyone, but a lot of Gen Z is seeing that it's taken longer and longer to get money or like to retire. So they want to do that very early on and do all the experiences before going to the workplace. But for me, it was opposite.
+
+Instead of going to university, I just dove straight into work and hope for the best.
+
+[Alexis]
+
+Why did you make that decision versus traveling? I mean, you know me, I'm huge.
+
+[Marvin]
+
+I had to quit traveling. I think it was kind of forced, not in a bad way, but I took a gap year to assess my options because after COVID, everything was in shambles. So I was like, let me take a step back and just see what's going on.
+
+That's when the computer science wave was hitting with software engineering, people getting these amazing six figure salaries. So I was like, I want to go in there and that's what I applied to do next year. But like I said, I was referred into that role and I was like, okay, I can try it.
+
+If I really don't like it, I can just leave and then go to university. But that's when I ended up staying. Because I was like, okay, I've got a nice stable career here.
+
+And there was a lot of talking about going around that new grads, they didn't have a lot of experience. They only had theory, but people that went in from the get-go, they would have that real world experience and be more employable. So I think that's when my head kind of shifted and I decided to stay full-time employed instead of carrying on my education.
+
+[Kevin]
+
+All right. So have you ever had a moment where you felt someone was judging your age or judging you on your inexperience rather than your actual work? And if so, how did you handle that?
+
+[Marvin]
+
+I don't think I've ever had direct experience with that. Maybe with some customers. So for example, at the MSP, when I call into a pub to do basic kit checks, I definitely heard in their voice, like when I said, hi, they're like, oh, wait a sec, who is this?
+
+So I think I felt some slight judgment, but nothing completely directed at me and a lot of customers, it's always been okay. With my current workplace, I do have a nickname, Junior. Like in the team, just called Junior for a while.
+
+And yeah, but that's more like having a laugh and I get this as a joke. So it's okay, I don't take it to heart. But I think it's just more in myself.
+
+I feel like, as I said, like all these, my manager, my senior having all this years of experience over just me, I feel it more in myself than I do from other people. And I try something at that show. Sometimes when I make a mistake, I'm like, oh, should I be doing this?
+
+Am I going in the right direction compared to everyone else? Because unfortunately, I think I compare myself a bit too much to them. And then I bring myself down a bit.
+
+[Kevin]
+
+So, yeah. Cause I feel like there could be like two ways of going where either you compare yourself to them and you hold yourself to a higher standard above where you're actually at. Or you say, I'm the new guy.
+
+I'm not experienced. I'm gonna make mistakes. So F it, I'm just gonna do it and make mistakes.
+
+And so I feel like you go either way of that. And I mean, one is definitely, I feel like harder than the other. I think you're doing the harder path where you're comparing yourself to the people who have been there for 30 years.
+
+Of course, you're never gonna measure up no matter what.
+
+[Alexis]
+
+I think in some ways the balance is in the middle. Like either coming in hotheaded and taking on challenges that you're maybe not necessarily ready to. Like that's one way to gain experience and you will learn.
+
+But also, I don't know, I feel like coming in and just, I don't know anything at all. I feel like the answer is really somewhere in the middle.
+
+[Marvin]
+
+I, for me, I think now I'm trying to view like, or look at my career further down. I'm trying to get senior position or trying to feel senior. That's been the big roadblock because unfortunately still trying to compare myself.
+
+But also I understand that it's still quite difficult too. So what do other seniors look like outside of my organization, which I'm trying to visualize, engage. Because if you don't know, Kevin, I'm also in the network, no Discord.
+
+And I can poke around helping people out and trying to get feedback on people to see how they do things, to see what it's like in the outside world as well.
+
+[Kevin]
+
+You didn't, yeah, I had no idea that you were in there. Yeah, I wish, it's so hard with usernames. And like, I don't, I'm really bad with usernames.
+
+I never understand, I can never associate. Anyway, so thank you for being part of the member of the community. I appreciate that.
+
+And if you are out there listening, want to be a part of a Discord community, let me know. It's shameless plug. So how do you know when you are ready to be senior?
+
+Like you're comparing yourself, you're trying to learn how other people do it. But do you think you'll ever feel ready to be like, okay, now I can do it. Now I'm a senior, I've ascended.
+
+[Marvin]
+
+I've got no idea to be honest. The easiest way to tell is just what my senior can do or manager can do, can I replicate that? I think that's the simplest way.
+
+But they have this underlying mindset that is so bizarre to me. Because I think I'm quite a hot-headed person. So I will go in and just look at everything straight away at face value.
+
+But my senior manager, he always go like below the line. Recently, well, recently, a while ago, there was an issue with DNS being slow. And I thought, oh, like slow internet speed, slow Wi-Fi.
+
+But they were pinging the DNS server and they could see latency. And I never would have thought that in my life. And I think that's where experience comes in, where you just get exposed to so many scenarios, to where you slowly build up the underlying troubleshooting mindset of where you can slowly nitpick the finer details instead of going over the bigger issues.
+
+[Kevin]
+
+Yeah, for sure. I think it's a lot of just seeing the same stuff. And so like it's, I don't know, humans see patterns and they recognize that very easily.
+
+And so the more events you see, you're like, oh, I saw this similar thing happened a year ago. And this was the cause. So I'm going to check that out because that was a thing before.
+
+So I think it's just taking the time and getting the patterns and having the experience. And that's back to what you said about being on the job is really the only way you can experience those patterns and get that experience. School is great, college is great, but it's not going to get you that direct experience that you need to build those patterns up.
+
+[Marvin]
+
+I guess I could flip it to you. What's, do you feel like a network architect now?
+
+[Kevin]
+
+No, not at all. I've talked about this before, where I think having imposter syndrome never really goes away. I think that everyone thinks that they are the less knowledgeable people, person in the room, when you're surrounded by your co-workers.
+
+There's always a couple of co-workers that are idiots that you know, like, oh, those guys are idiots. I'm smarter than those guys. But everybody else, all the normal people are much smarter than me, or they have abilities that I don't have.
+
+And so I never feel like I bring the value that I should. And I don't think that'll ever go away for me. I think that's just a personality thing.
+
+But that's also what drives me to keep improving. Because I feel like if I thought that I was the best, or that like, you know, I'm so much better than another person or whatever, then I would never try to improve or like, listen to other people's opinions, other people's designs, other people's, you know, experience, and take that on and learn from it and incorporate it into my own knowledge. I think that's still important, no matter what level you're at, that even if you're a CCIE expert, whatever, someone out there is going to have knowledge and experience that you don't have.
+
+And you have to be open to hearing other people's opinions and experiences. So in a way, I hope I never lose that. So I want to talk to you also about your TikTok account.
+
+TikTok. TikTok. You decided to start a, at first, I guess, not faceless, but now it's faceless.
+
+You had your face on the internet for a little while. You took it down. Do I remember that correctly?
+
+Yes, yes, very tight. Okay, that's where I was going with that, where you got, you have a TikTok account, social media, talking about networking, and you got too scared. That sounds terrible.
+
+I'm not bashing on you at all. It's like, social media is a crazy place to put your face and all over the internet. And now you have a faceless TikTok account where you make mostly memes, talking about networking and the frustrations of networking and kind of a way to vent.
+
+What was the reason why you first created a TikTok account and started posting?
+
+[Marvin]
+
+The first reason I'd say was there was a lot of networking content out there that I didn't think was very good. No hate. What are you trying to say?
+
+What are you trying to say? But there was a few accounts up and coming. They were maybe in cybersecurity or cloud and they tried to talk about networking and they weren't very good and they were reading a lot of people in, I would say, and it wasn't really true.
+
+On top of that, it was quite fun to like, making memes is quite fun in general and to have relatable people. So I was like, okay, why don't I just start a faceless account? So I did do some informational stuff a very long time ago, but that was very text heavy.
+
+Some people did like it and save it, but that didn't go too well. So I was like, okay, let's change pace here. If I just make memes, which are known to attract people and get people talking and it's more relatable, I can build up my account more faster.
+
+So then when I do end up making more serious content, I do have a following already and I don't have to worry, is this video or content going to flop? Because I'm like, so the people that already follow, they will hopefully enjoy that. And they already have, yeah.
+
+[Kevin]
+
+Gotcha. I mean, it's a smart move. That's how Alexis and I first started making content.
+
+It was mostly just memes and talking about the frustrations of our job. And I think Alexis's number one video at the time was her like having a switch in her hand running across the parking lot. Yeah, I still remember that video.
+
+[Marvin]
+
+I like the flexing one where you were turning the switch around. That was a good one.
+
+[Alexis]
+
+I think like the biggest thing I tell people is start where you're comfortable, right? You have to meet yourself where you're at. And I think there's so many opportunities to make content or so many creative ways to make content where you don't have to show your face on camera.
+
+[Kevin]
+
+Exactly. Yeah, so why did you, why do you think you went to Faceless? I know you said in our pre-meeting that you did try putting your face out there.
+
+You took it down. Why'd you take it down? Why have you decided not to do your face now?
+
+[Marvin]
+
+So my girlfriend followed the page and my girlfriend's sister follows that account. So it was then recommended to her, to the sister. She then sent it to a friend.
+
+As soon as I heard that, I cringed and was embarrassed immediately. My girlfriend did warn me like, this is TikTok. You don't need to do like an intro.
+
+But I was like, for the dedicated people out there, it would be nice just to kind of introduce myself. And a few more people did share it and like it as well. But yeah, I was like, no, this is over.
+
+[Kevin]
+
+So is it scarier knowing that people you know saw your face doing this or strangers?
+
+[Marvin]
+
+People I know, that's true. Because the judgment or like the, yeah, the judgment of it is a lot more close. So you can hear it a lot easier than say someone halfway across the world that then sees my face and then de-enters.
+
+So I don't know you. There's nothing relatable. So I'm not going to take it as personally as someone that I do know.
+
+[Kevin]
+
+It makes sense. Makes sense. I've always been kind of like, I'd rather, I don't know, my family see me make a jerk or make a weird self.
+
+What I'm trying to say, a weirdo of myself, then like, I don't know, people who I don't know that are out there, that might be hurting your, might be hurting the cause for you to like, put a face count out there. But for me, it's always weird when I meet someone and they already know me, like they've seen my face. They know who I am and I have no idea who they are.
+
+And it's a complete stranger. That part freaks me out more than like, my mom seeing me dance with a router or something on TikTok. So, okay.
+
+[Alexis]
+
+Is that a draft that's coming, Kevin?
+
+[Kevin]
+
+Oh, it's out there already, man. It's that like the neon lights. I'm like, I'm doing all that.
+
+I don't post that as much as anymore, but some of my older stuff is.
+
+[Marvin]
+
+I think I met some of them recently, neon lights, you dancing with a switch in your hand.
+
+[Kevin]
+
+Yeah, the neon lights doing back and forth. I don't know. Some weird stuff.
+
+I don't know. So what do you think will take for you to put your face back out there? Or are you ever going to do that?
+
+Or are you going to hide behind the memes forever? That sounds very judgmental. I don't mean that being judgmental.
+
+[Marvin]
+
+It's okay. Recently, I made a voice only video. So I saw one where someone would change certain regular common phrases in gaming or the world into like Shakespearean olden times.
+
+So I did that. I recorded it. Did my voice and was editing it.
+
+I couldn't stand my voice at all. I know that's quite a common thing for a lot of people.
+
+[Alexis]
+
+Did you put a voice filter on? Tell me you didn't put a voice filter on.
+
+[Marvin]
+
+No, no voice filter at all. It's just me speaking with a very bad production. Trying to hold my phone, make sure it's still what's going down.
+
+Saying things in Shakespearean voice or Shakespearean way. But it was quite funny. And funny enough, that was one video that did do quite well over 100k views.
+
+And I was actually really happy about that. And that kind of gave me some confidence. And I think I would like to start making more face content.
+
+But I think the thing holding me back is really enough. Kevin, your background is amazing. And some of these people on TikTok, they have these lovely backgrounds.
+
+Here I am, just this white wall.
+
+[Kevin]
+
+Do you see my background right now?
+
+[Marvin]
+
+I was going to say, where is it? Where is it?
+
+[Kevin]
+
+I'm in my daughter's room right now because we're recording this after work. And so anytime I record podcasts after work or anything, I have to separate myself from my house because the kids are home, my wife's making dinner and loud noises and all that stuff. So I go hide in my daughter's room.
+
+But also you can do a green screen. I did a green screen for a long time and just bought a green screen, striped it over and then key out a random background or a bookcase or whatever you want to do. And you can have that as your background.
+
+So you're not limited to your location.
+
+[Alexis]
+
+Now, have you seen half of my background? Like, especially when I'm traveling, I'm in a new location like every two weeks.
+
+[Marvin]
+
+Yes, you're hiking on a mountain. Yeah. How can I compete with that?
+
+[Kevin]
+
+He can't compete with that.
+
+[Marvin]
+
+Come on, Alexis.
+
+[Alexis]
+
+You don't need a crazy background. Half of mine have like lighting and they're in some random Arabian beer hotel room. And I'm like, Hey, this will do what we're working with today.
+
+Like, that's it.
+
+[Kevin]
+
+And I feel like you have to, you have to like FaceTime videos and things that are more authentic and real feeling do a lot better than the overly produced stuff. I feel like you have to be where you're at. And that sounds very vague.
+
+But what I mean by that is like your early career, you're a young kid. I don't expect you, if I was looking at your content and you were talking about what you're learning or trying to educate on something like that, I don't expect you to have this huge YouTube studio with like fancy lighting and all that stuff based on who you are, like your early career, how many followers you have. Like you don't need all that stuff to have good content.
+
+If your content is good, if the material you're trying to share is authentic and good, then it doesn't really matter what anything else looks like. And as you get more followers and stuff, you'll grow into that channel.
+
+[Alexis]
+
+There's multiple engineers or tech accounts that have millions of followers and like they don't have a whole professional setup. Half of it's just normal, you know, talking head, front camera on your iPhone, like you don't need a lot. You really don't.
+
+It's not a predictor to future success at all.
+
+[Kevin]
+
+Who's that Hank Green or Hank something? He's a scientist, he talks about science content. And like 99% of it is just talking head with his phone.
+
+He's just like no setup or whatever. He's got over like millions and millions of followers. So what I'm saying is you're gonna find things to stop you from making content.
+
+And you just have to say F it and just like pull your phone out and just start talking. And you're gonna hate it. You're gonna, it's gonna sound terrible to you.
+
+The first 100 times you do it, it's gonna sound terrible. But you just gotta like get the repetitions and just get it in.
+
+[Marvin]
+
+Yeah, that's a good point you made though with the authenticity. Because I think nowadays a lot of people try to make a bigger persona than what they actually have. And I was thinking like, well, I recently bought a flat.
+
+So like we're not doing extremely great financially just getting by and I've just got a basic setup compared to some of the people that are more set in stone, try to make a nicer setup. And I think the authenticity people do relate a lot more to because they can see like, you're not in this grand, amazing area. You're just gonna buy like me.
+
+And they do like the content.
+
+[Kevin]
+
+Heck yeah, that's relatability. People wanna relate, especially if you're doing early career content. That's what you do.
+
+And that's what you'd like to talk about. And that's what you're living. The people following you are gonna be in the same situation as you.
+
+And the people get to see you grow as you go on. Like if you do get better equipment and better lighting and better whatever, they'll see that growth. And they'll be in that journey with you instead of you just popping in one day and being like, yeah, I have a professional studio and I get a 4K camera, blah, blah, blah.
+
+I'm all polished. Like that, that's okay. But it doesn't, I don't know, it doesn't give you the community part that grows with you.
+
+[Alexis]
+
+I'll roast, I'll roast people all the time. Every now and then, and I'm not gonna name any names because this has happened multiple times. But I'll have these like, Put the names out there, put them on blast.
+
+Just think like, older executive type person, right? Older engineer, been in the industry 25 years. They have all the experience and they'll reach out and they'll be like, I wanna start making content.
+
+Or like, we'll end up on the phone because they have some question and then it always turns to, so I had a couple of questions about content. And I'm like, of course you do. Because you knew if you just came for advice, I probably wouldn't have taken the call.
+
+So ask your question. And they're like, oh, I wanna start making content. And I just, and I'm like, pull out your phone, make a video.
+
+And they're like, what do you mean? And I'm like, you, you, sir, have 25 years of experience and you are so smart and so all knowing and you know all of the things and you have so much stuff to share. Pull out your phone, make a video.
+
+What do you mean? And I'm like, if it's genuine and it's coming from a good place, the hook doesn't have to be perfect. The lighting doesn't have to be perfect.
+
+The editing doesn't have, the only thing that has to be genuine is you genuinely wanting to teach someone something. That is the part that needs to be genuine. The rest of it can come later.
+
+And they're like, well, I was gonna buy this $1,700 camera and I don't have a light that's directed straight at my face. And I don't have, I need all of these tools. And I'm like, it's an excuse, you're scared.
+
+And they're like, what? I'm not scared. Oh, really?
+
+Pull out your phone right now and make a video. Well, I can't. Okay, you're scared.
+
+And we end up in this like pissing match where they're like, I'm not scared. I'll make a video right now. And I'm like, okay.
+
+[Kevin]
+
+I'll do it, I'll do it, I'll do it.
+
+[Alexis]
+
+And then they don't, and then they don't because they're scared. And they think it's like, you can hide behind the excuse of like, I wanna make it better. I wanna make it perfect.
+
+I want the camera, I want the lighting. And like, yes, don't get me wrong. I would love, I would love to have a perfect lighting set up and like a cutie little pink rack with all the stuff.
+
+And like, sure. If I waited until I had all that set up, I'd never put out a piece of content. Never, never.
+
+And if you wait until it's perfect, it's never gonna get done. And yeah.
+
+[Kevin]
+
+I do have a hot take. I have a hot take on this. All right.
+
+What if those people are not just scared? I'm scared is probably a huge part of it, but they also don't actually want to help people. They don't wanna share their knowledge.
+
+[Alexis]
+
+They just wanna look like they are because it's good for their reputation.
+
+[Kevin]
+
+They want the influence. They want the exposure. They want the marketing and being out there and being a person of influence.
+
+[Alexis]
+
+Sure.
+
+[Kevin]
+
+But they have nothing that they actually want to help someone do something. Like for me, I first created content not because like I had this huge idea I was gonna be an influencer and make content and be a thought leadership, blah, blah, blah. It was just some dude asked me, so how does Spanning Tree work?
+
+And then I made a video on Spanning Tree to help that guy. And I went through Packet Tracer or whatever and showed him how to configure Spanning Tree at first. That was my content.
+
+[Alexis]
+
+It goes back to like when Marvin, I loved when you were talking about trolling Kevin's Discord and helping people anonymously, even though they maybe don't know it's you just because you wanna help someone, right? I don't know. I mean, I think I would be a liar if I said that I did not reap the benefits and I didn't enjoy the visibility that social media gave me.
+
+It's great. Now, when I started, I was just having fun and messing around on the internet and trying to help someone. And now I see how beneficial it is for my career.
+
+I don't think there's anything wrong with someone wanting to make content so that it benefits their career or gives them more visibility or more influence. Like, that's great. 100%, that's a reason to make content.
+
+I think the line is blurry, right? I think probably the answer is somewhere in the middle where they do genuinely want to help, but they also want it to benefit them. I don't think there's anything wrong with that.
+
+[Kevin]
+
+It's like- I'm just saying one is much easier to do, I feel like. If your intention is just to help people, then you don't necessarily care so much about how it looks, about how you come across and how you feel like just like, hey, today this happened at work and I think it might help you guys if I talk about this thing. Like, there's no pressure to have a polished thing.
+
+There's no pressure to have all- because you're just trying to help somebody and how it's, you know, how it looks or whatever is secondary. Whereas I think there are some people who want to have that polished, I want to be Network Chuck and, you know, have this amazing setup and the actual content value is less important than I want to be famous and have this thing look really cool.
+
+[Alexis]
+
+I don't even think that's it though. Like, there's a level of professionalism, right? And especially if like, it's easy for us to say that you can just whip out your phone and record something because that's where we started.
+
+And like, it's a lot harder for me to just whip out my phone now and put together something that is somewhat- I mean, don't get me wrong, I do like casual talking head, maybe twice a week, I try to. But I feel like I've been doing this for three years and I have a standard for myself. Like, I have done this for three years and I now have a standard that I'm trying to hit.
+
+The expectation is just different, right? And take someone who's been in industry for 20, 30 years, I'm sure that their expectation for their self is also much higher.
+
+[Kevin]
+
+But I think that's where- But should it be, should it be?
+
+[Alexis]
+
+Well, should it? I don't know. But like, that's where creating content, you know, it's a mirror.
+
+It is meant to be like a little bit humbling and you have to examine where you're at on multiple levels because everyone starts somewhere and maybe you're not where you thought you were or maybe you're not where you think you should be.
+
+[Marvin]
+
+It's a new skill, I'd say. You have to treat it that way. Just because you have 20 years in this area doesn't mean you can also translate that into teaching because it's a separate skill you should learn.
+
+And going back to the point, I've had a lot of people DM me and not from like, I saw your account. They said, I've seen you comment so many times on so many different posts, like nitpicking everyone else. It's like, I think I should ask you instead.
+
+I'm like, yeah, sure. And I've had a lot of people tell me like, how did you get in? What would you do?
+
+And I always say there's no single way. I can tell you like the CCNA is amazing and good to get. But if you don't have the financial background, that's not an option for you.
+
+So you have to try and go a different route. I do have to advise it's a lot harder, but like they can get it done. It just depends how much work you can put in.
+
+Mm-hmm, I understand.
+
+[Alexis]
+
+So Marvin, before we wrap up, we always ask every guest, same question. If you were going to give yourself one piece of advice from when you just started out, what would that be? Someone else who's in your shoes five years ago.
+
+[Marvin]
+
+Always ask questions to your senior within the limit. I would say it's probably the best advice because when I first, well, I was, I think network engineer. I was, it was a junior network engineer role, but they never gave me the title.
+
+Yeah, corporate stuff. But I was another senior and I never learned so much as I did when I bickered him so much. But I never asked the same question more than twice.
+
+I'd always note down what he says or try to remember it because I think once you ask the same question two or three times, you will unfortunately like taking his time when he should be doing more important things. But yeah, I would say never be afraid to ask too much and try to ask as many questions you can whilst being reasonable.
+
+[Alexis]
+
+Oh, amazing. And if someone wants to keep up with you after the show, where can they find you?
+
+[Marvin]
+
+LinkedIn, Marvin Aston, or my TikTok account at Networks Marv. Always free, I'm chronically online, unfortunately. And my girlfriend always says, stop messaging these random people to help them with networking.
+
+But like this, I never had this opportunity, so I would like to give it to them. So TikTok's always free to open up or LinkedIn if you want to be more professional.
+
+[Alexis]
+
+Wow, amazing. Well, thank you for joining us today. That is it for this episode of Life in Uptime.
+
+Huge thanks to our guest Marvin for sharing his journey, and thanks to you for listening. If you enjoyed the conversation today, be sure to follow the show so you never miss an episode. And if Marvin's story gave you something to think about, share it with a friend or colleague who might need it.
+
+And until next time, keep learning, keep building, and keep your uptime high.`,
+  },
+  {
+    episodeNumber: "028",
+    slug: "ep-028-joe-stillions-building-a-career-at-19",
+    title: "LIU028: Joe Stillions: Building a Career at 19",
+    guest: "Joe Stillions",
+    guestTitle: "Cybersecurity Engineer",
+    guestCompany: "Chester County Intermediate Unit",
+    guestLinkedIn: "https://www.linkedin.com/in/joseph-s-a30435361/",
+    description: "Joe Stillions shares his remarkable journey from acting as his elementary school's help desk in third grade to becoming a lead engineer and architect at age 19. Together with Alexis and Kevin, Joe delves into passing the CCNA at 15, leading large scale Zscaler and Zero Trust deployments, and navigating the experience of being the youngest engineer in the room. Joe also discusses practical strategies for pursuing IT certifications, the importance of relentless curiosity, and balancing full-time technical work with higher education.",
+    airDate: "December 10, 2026",
+    packetPushersUrl: "https://packetpushers.net/podcasts/life-in-uptime/liu028-joe-stillions-building-a-career-at-19/",
+    youtubeUrl: "https://youtu.be/IMQYDigD-kM",
+    transcript: `[Kevin] (0:06 - 0:32)
+
+Welcome to Life in Uptime, the show where we talk with the people behind the networks that keep our world connected. I'm Kevin, joined by Alexis, and every week we sit down with engineers, leaders, and builders in tech to uncover the stories behind their careers, how they started, what they've learned, and where they're headed next. Our goal is simple, to help you see how far tech can take you, no matter where you start from.
+
+[Alexis] (0:33 - 1:00)
+
+All right, guys, today we have a very special guest for you. He was the help desk for his elementary school in third grade. He passed a CCNA at 15, led a zero trust rollout for his school district at 17, and now at 19, he's the lead engineer and architect for a Zscaler consortium serving 21 school districts, colleges, and county governments across Pennsylvania.
+
+Joe Stillions, welcome to Life in Uptime. Great to have you here.
+
+[Kevin] (1:00 - 1:11)
+
+Thank you. Glad to be here. I think everyone who just listened to that is like, what the heck?
+
+We have literally Doogie Howser of networking on our podcast today. It's really exciting.
+
+[Alexis] (1:12 - 1:22)
+
+My first question when I met Joe, I was like, Joe, what did you do in a past life? Did you happen to come here with all of your memories, or what gives?
+
+[Joe] (1:24 - 1:26)
+
+I mean, I'm not aware of a past life. I'm not sure.
+
+[Kevin] (1:27 - 1:39)
+
+You should go to one of those palm readers or one of those things and just see. You were Joan of Arc in your past life, but instead you were some networking guru. So, you never know.
+
+[Alexis] (1:40 - 1:47)
+
+So, Joe, from a young age, did you always know that you wanted to go into networking? When did you get bit by the bug?
+
+[Joe] (1:48 - 2:08)
+
+So, I really wanted to learn more about networking around the same time that I went for my CCA around 14 or 15. But I wasn't always into networking and didn't know that I wanted to do networking and cybersecurity, because that's kind of where I'm at today, network security. It just started out with a natural curiosity into technology, computers, virtual machines, and operating systems.
+
+[Kevin] (2:11 - 2:35)
+
+So, you just had like a random, like, I don't know. When I was like 15, I was playing video games and like, I don't know, playing sports, trying to hang out with my girlfriend. I was not thinking about like trying to figure out how technology actually worked.
+
+How do you, how did you gain that curiosity? Do you just like, oh, I wonder how this stuff works? And you just like started chasing your passion or what?
+
+Like, I don't know how that happens.
+
+[Joe] (2:36 - 3:44)
+
+Like when I was starting to get into technology and understanding it, I always had a bit, like I was drawn to technology. I always knew I wanted to do something in technology. When I was six, I ended up buying my own laptop through purchasing, like selling lemonade at a lemonade stand.
+
+And I ended up getting $300, $400 from that over the course of the summer and went and bought my own laptop. And shortly after, at six years old, found a YouTube channel called OS First Timer, where their entire YouTube channel was a son and his mother trying out different operating systems. The son was tech literate.
+
+The mother wasn't really tech literate. And he would stick her in front of Windows 8, Ubuntu, Fedora Linux, and just say, try it out. And it was giving actionable insights into how somebody who doesn't know operating systems and technology would look at these operating systems.
+
+And, oh, I don't like that. I like that. And that sparked my curiosity into, well, what's Ubuntu?
+
+What's Linux? What's macOS? What's this?
+
+What's that? And six years old, installing these virtual machines, these operating systems in VMware and VirtualBox, just messing with them and seeing what I could break and understanding the technology behind it.
+
+[Kevin] (3:45 - 3:57)
+
+That's crazy. Is your parents at all technology, technical? Or were they just looking at you going, I don't know what the heck he's doing, but if he's not doing drugs or he's not doing something, just let him do it, you know?
+
+[Joe] (3:58 - 4:20)
+
+They're not in technology. They work on computers. They do those sorts of things, but they're not in the technology field.
+
+And I remember my mom, truthfully, she didn't know what to do with me. She would post on Facebook to her technology friends asking, what do I do with him? How can I help him entertain his passion?
+
+And that's where I actually found out about VMware, but that's how that started. They're not in technology.
+
+[Alexis] (4:21 - 4:37)
+
+I picture you growing up as the classic, the kid in class where you're going around the firewall or around the parental controls and they keep layering things on. You're like, this is such a fun game. How can I get back to the internet?
+
+[Kevin] (4:41 - 4:49)
+
+I want to say your first job, but your first intro to technology was at a help desk working for the school?
+
+[Joe] (4:50 - 6:02)
+
+Right. So it was the first day of school in third grade. My teacher was a previous reading specialist and she had just become a classroom teacher for third grade.
+
+And she was thrown into a classroom where, of course, none of the classroom technology was hooked up. So document cameras, projectors, smartboards, laptop, the old thick ThinkPads at the time, and none of it was hooked up. And most of them aren't technology people.
+
+So she had no idea how to hook any of it up. And so she was going to call our tech department, which would have taken a few days to get out there. And so I just volunteered, hey, let me help you get this set up.
+
+And within five minutes, I had everything connected. Projector was on, touchscreen or touch, smartboard was working, everything was connected. And that kind of started my informal journey into help desk in that building.
+
+I mean, from third and fourth grade, which was the scope of that building, the tech department never visited the building because I was handling all level one and some level two issues as a third and fourth grader within that building and became known. There was an award given at the end of fourth grade as the computer man on demand. They would pull me out of class.
+
+I'm taking a math test and someone would come over the PA system. Can you please send Joe to my room so he can help me with the student Chromebook?
+
+[Kevin] (6:04 - 6:26)
+
+That had to feel really good. Like I can imagine, you know, the amount of confidence and feeling special and all that stuff that you got out of being the tech person at such a young age. Does that carry on to you now?
+
+Do you still feel because you are still young, doing all these amazing things, you still feel like that? I'm special. I'm you know, I'm different than everybody else.
+
+[Joe] (6:26 - 6:42)
+
+I mean, I don't really think of it like that. I more so think of it as I really like what I'm doing. I don't I don't think of it like that.
+
+It's easy to it's easy to do what I do when I love it and I enjoy it. People always ask me, well, do you have a hobby? I'm like, no, I like this.
+
+This is what I do. This is my this is my life and I love my job and what I do.
+
+[Kevin] (6:43 - 6:51)
+
+Do you ever feel like you're going to get burned out if that's if it's if tech is all you do is tech is your passion, like does it still wear on you at all?
+
+[Joe] (6:52 - 7:18)
+
+I've had that question myself and I have been worried about it at times, but it hasn't happened yet so far. I mean, I'm sure that if I get in a certain situation with certain people like, you know, I have a great boss now, but maybe down the road, I may not. If I get burned out from something like that, potentially it does worry me.
+
+But I mean, so far in the 10, 11, 12 years, which is crazy to say that I've done this, it hasn't happened yet.
+
+[Kevin] (7:18 - 7:24)
+
+To me, you're a kid. You're saying 10, 11 years. You look like you're you're a baby.
+
+You're a baby still.
+
+[Alexis] (7:24 - 7:35)
+
+No, it's the definition of, you know, the age old meme of like, you want 10 years of experience in five years. Yes. Like you're supposed to graduate college.
+
+[Kevin] (7:35 - 7:35)
+
+You are the meme.
+
+[Alexis] (7:35 - 7:44)
+
+And like, hi, it exists. Is this what happens when you raise a kid with the internet and AI, like, oh my God.
+
+[Kevin] (7:47 - 7:48)
+
+Absolutely crazy.
+
+[Alexis] (7:49 - 9:19)
+
+Joe, I'm curious being in, I went through this a little bit when I was a solutions engineer at Cisco, being put into rooms where you are the youngest person in the room and you're expected to go toe to toe with older engineers. How has that, let me try to find a better way to phrase this. Like, what has your experience been with that?
+
+Because I feel like depending on when someone gets into those rooms, what stage of their career, like it can be really intimidating. Right. So what is your, what is your approach there?
+
+Because even I'm looking at this as when I got thrown into situations like that, I was 22 or 23. So even, you know, not, I don't want to spend this entire episode calling you young, but we might have to find a way to call Kevin old. So this is like, um, but I do want to call out because I, I think a lot of people go through situations like that, right.
+
+When they get their first job and like, they are the youngest person in the room, um, that, or like, you're kind of an anomaly, right. Because you might be the youngest, but that doesn't correlate to being the most inexperienced. Right.
+
+So like, right. Has that put you in any tricky situations? I just asked the question, the same question, like three times.
+
+[Kevin] (9:20 - 9:21)
+
+Just pick one of those and answer it.
+
+[Alexis] (9:21 - 9:24)
+
+Yeah, something like that. That's the direction we're trying to go in.
+
+[Joe] (9:25 - 10:37)
+
+Yeah. I mean, I'm continuously the youngest person in the room and a lot of these discussions, even in my current roles today. And it definitely can be intimidating at times because I'm sitting in rooms with network engineers of 30, 40 years of experience, those getting ready to retire.
+
+Um, but I don't, it is intimidating in the beginning, but as I think about it, I go, I know, and I trust, and I'm confident in the decisions and training and my mentors along the way, everything I've done has given me enough knowledge and experience to be able to talk to those people and help them understand that I at least know a little bit about what I'm talking about. Um, and like, I confident in myself that I can do that and carry the conversation. And there's been a lot of people, like a lot of the organizations I work with today that either didn't, if they didn't know how old I was in the beginning, one of my supervisors called them and said, Hey, just as a fun fact, did you know that he was 19?
+
+And they go, are you serious? Like I had no idea, or the people that know that I'm 19. When I step in the room, they're a little skeptical at first.
+
+They're like, well, what, why is there a 19 year old sitting in the room trying to tell me about my network security and how I can improve it with zero trust or whatever the topic is. And then I start talking. And after the meeting, they go, I mean, I forgot you were, I forgot you were 19.
+
+I had no idea.
+
+[Alexis] (10:38 - 10:49)
+
+I wouldn't know based on how one well-spoken and articulate and, um, how you formulate and present your ideas. I would have no idea, Joe.
+
+[Kevin] (10:50 - 10:55)
+
+I appreciate it. Thank you. Do you, do you go to meetings and have your camera off when you do remote meetings?
+
+[Joe] (10:56 - 11:03)
+
+I've had them on a lot more recently. I mean, I, I do have them on so that they can see, and it does get, it does confuse some people at times.
+
+[Kevin] (11:04 - 11:09)
+
+Do you ever do like a age filter or like I'm having a beard on or try that?
+
+[Joe] (11:09 - 11:11)
+
+That's a good idea. That's a good idea.
+
+[Alexis] (11:12 - 11:30)
+
+So Joe, I've got a question. Um, when did you decide to go for your certifications? Like, I feel like it's one thing to play around with technology on YouTube and kind of dabble in it, but deciding to progress through, you've got several certs now, right?
+
+[Joe] (11:31 - 11:31)
+
+Correct. Yes.
+
+[Alexis] (11:32 - 11:42)
+
+Um, one, how did you decide which ones to take? And two, did you ever fail?
+
+[Joe] (11:43 - 11:44)
+
+That's a great question.
+
+[Joe] (11:44 - 17:32)
+
+So, um, when I was 14 years old, um, the superintendent of my school district, Dr. Misty Slavik, she met me for the first time. And as soon as she met me, we shook hands. We talked a little bit in the tech office.
+
+She went back to her office and she called my parents. And you know, if the superintendent's calling your, your parents, there's generally something wrong. So my mom, my mom answers, she goes, and the superintendent goes, hi, this is the superintendent of X, Y, Z school district.
+
+Um, I wanted to talk to you about your child and she was concerned. Like, why is, why is the superintendent calling me? Um, long story short, she wanted to recognize me for the work I'd been doing in that district for so long.
+
+So it was ended up being a surprise. Um, my parents brought me to a school board meeting. I had no idea why.
+
+And I was recognized in front of the school board as for all the work that I've done over those years. And at 14 years old was presented with an unlimited subscription to Stormwind studios, which is an online it training platform. And at first, when I got in the car after that school board meeting, I was very grateful, but I had no idea what I was going to do with this.
+
+I really had no idea. Um, cause I didn't know at the time, the world of certifications that was out there and everything I could get from it. So at first I started doing some minor things on Stormwind studios.
+
+Like I took a windows server administration course and whatnot. And then as I was scrolling through, I saw the CCNA and as I read more into it, I didn't realize what it truly was at the time when I first looked at it. The reason that I took my CCNA was because I knew we had DNS and DHCP on our network, but I didn't know what they did.
+
+So I took CCNA under that premise of, I want to know what DHCP and DNS do. Um, most people, Joe, just Google it. You don't take a whole certification to figure that out by the way.
+
+So I jumped into that course and immediately, I mean, the instructor of that course was amazing. I mean, it was asynchronous, but it was all prerecorded sessions. Went through that, um, learned a lot, a lot more than I was anticipating.
+
+I thought it was going to be kind of like a high level entry to networking. And it was obviously way more in depth than that. So started that at 14 and then took it shortly after I turned 15 passed the CCNA first time.
+
+Um, was very proud of that because that was my first certification I ever did was the CCNA. When I tell people that they go, that was your first certification. That's crazy.
+
+And I say, I did it at 15 and then they just, they lose it. They don't know what to say at that point. So after that, I wanted to continue.
+
+At that point, I realized I love networking. I love that side of things, specifically layer three networking, but I also need to know, I need a security background as well. I need to be able to secure things.
+
+I can't just build transport networks and call it a day. So I said, okay, I have my CCNA. I talked to a few people.
+
+I want to go for my security plus next. So later that year, I went for security plus through the same platform, Stormwind Studios, took it, passed it, moved on. I like security plus.
+
+I like the security. I like the concept, but it kind of felt like a vocabulary test. Some people say, so I wanted to take it a step deeper and took cybersecurity analyst plus.
+
+That was the next one that I went through. So the step up above security. There, I decided throughout cybersecurity analyst plus, I loved it.
+
+I've really did. But then as I was going through it, I realized I miss networking. Like I was still doing it in my job, but I missed kind of learning about networking and expanding that.
+
+So at that point, that's when I decided I want to go for CCNP. I made that bold decision at 15 years old. I want to be a CCNP.
+
+So immediately started in Encore and was kind of taken back by a few things, just kind of the mile wide inch deep on how much stuff was truly in it. And I thought I was ready to take it. So I went in, I do all my tests remotely proctoring.
+
+So I went in, took it. It was like, I don't know, it could go either way. And at the end, I saw a fail on the screen.
+
+I failed Encore from CCNP the first time. Looking back at it, I truthfully have no idea how I had the confidence to take Encore the first time. Because knowing what I know now, I feel like I knew nothing when I sat down to take it.
+
+I mean, I specifically, I remember one part of the test that I was just like, man, I don't know how to do this. I'm confused. And looking back at it, I feel like an idiot because it was so easy at that time.
+
+I don't know how I had the confidence to take it. So took Encore once, failed it, went right back in, started doing it again, took it a second time and failed it again. Failed Encore twice.
+
+At that point, we mentioned burnout a little bit. I don't know if I can sit there and look at Encore material anymore. So I took a step away from Encore.
+
+I said, you know what? I want to be a CCNP. It's obviously not happening today.
+
+So let me go focus on something else. And that's where I went in and I did CASP+, which is CompTIA's highest security. They now call it SecurityX.
+
+They renamed it a few years ago. And after that, I did a few other minor ones like Microsoft Endpoint Administrator, because I was responsible for Intune in my environment. And then decided, okay, I'm ready.
+
+I'm going to revisit CCNP. So I went back in, jumped into Encore. And I don't know if letting it sit for a year, because it was a year between that attempt and this attempt.
+
+I don't know if letting it sit for a year helped me just let it marinate and understand a little more. But I went in and crushed Encore on that third attempt and was good there. But that's only half the battle, as you know.
+
+So then I had to jump into NRC, which I liked a lot more. Don't get me wrong. Because like I said, layer three routing is what I really like.
+
+And so that's what I wanted to continue. And so I loved NRC. That was much more fun to me than Encore, which I don't think I've ever heard anybody call it fun.
+
+But I did like it a lot more. And when they say it's advanced routing and services, that is advanced routing and advanced services. Don't forget about that part, because that got me a few times.
+
+Mm hmm.
+
+[Kevin] (17:33 - 18:01)
+
+Now, can we back up for a second? Because you said that after you got your CCNA, you talked to some people and decided you needed security involved, like you need to have a security cert and stuff like that. Who were those some people?
+
+Like you're still in high school. You're not in the workforce yet. So you don't have a ton of really technical people around you.
+
+How do you find those people to get advice from and information and all that stuff?
+
+[Joe] (18:01 - 18:37)
+
+At that point, at that point in time, I really didn't build out my network as much as it was later, like we'll talk about. So at that point, it was mostly just looking on the internet and talking to like my director of technology and people in my department. And it was the question of that it came down to me was, you know how to build the transport network.
+
+Now, how do you secure the devices and secure the network? How do you do the security layer on top of that? And that's what made me decide to go to Security+.
+
+Like I said, at that time, it was looking at online posts and things like that of people who did the same thing. They went for their CCNA and then ended up going security next.
+
+[Kevin] (18:38 - 19:27)
+
+Interesting. Yeah. I'm just picturing myself being in high school and I would read all these like message boards, stuff like that.
+
+I would assume like that it's not attainable because it's people talking about, you know, doing all these certifications and all this stuff when they're old, they're in the workforce. And here I'm a young kid who's just like, you're a little different than I was just a little bit. But when I was young, I wouldn't have even thought that would be something I could possibly do at all.
+
+And you were talking about how you had the confidence to take Encore and CCNP, but like, I wouldn't have had the confidence to even start the CCNA or any of the entry level certifications in the high school level. And so like, do you think you have like one of your superpowers? Is that confidence or is that something that you've had to develop as you've gone through this process?
+
+[Joe] (19:28 - 20:12)
+
+I think a little bit of both because I do remember back when I started CCNA, like I was watching the first few intro videos and of course they start you light, they start out at a high level. And then I jumped the gun a little bit and just started looking at practice questions because I wanted to know what I was getting myself into. And these practice questions have OSPF routing tables and they're looking at dynamic routing and all this other stuff is in CCNA.
+
+And I remember thinking to myself, I can't do this. There's no way. I have no idea what any of this means.
+
+But I didn't stop there. I just kind of said, you know what, if I don't know what that means, I'm going to learn what it means and understand it to a point that I feel comfortable taking this test and ended up, you know, going through that course and the course helped a lot in my own labbing and those sorts of things. But it was, you know, if I can't do it, I'm going to learn how to do it.
+
+[Kevin] (20:13 - 20:40)
+
+Man, that took me like 20 years to figure out. I guess that's amazing to me. That's like, I don't know, that's one of the cooler things about your story is like, other than like, yeah, you did this at a young age and you're very, very mature, is that you were able to figure out some of the life lessons that people take years and years to figure out very, very early.
+
+And you were just OK with it. You just did it. Just do it.
+
+Right. And that's amazing to me.
+
+[Alexis] (20:40 - 21:15)
+
+So, Joe, normally, normally on the show, we're interviewing more senior people who are maybe giving advice to younger listeners. But in this case, I have a different question for you. If you had if you were a parent and you wanted to encourage your child to go down a similar path as yours, where, you know, you're super driven, you're super motivated, you're laser focused on where you're going.
+
+What advice would you have for that parent to. Parent is the wrong word, mentor their kid, they can do a similar outcome.
+
+[Joe] (21:16 - 22:33)
+
+I would say just be very supportive of what your kid is doing. Like if they have this crazy idea, like I want to buy a laptop so I can install operating systems and try things out in VMware, find a way to make it happen. This year at my organization's opening days, opening day event, when we do one every year for the beginning of the school year, we had a keynote speaker who talked about don't say no, find a way to say yes.
+
+So if your kid comes to you and says, well, I want to do this so that I can understand operating systems, understand networking. Don't say no, that's ridiculous, because in hindsight, buying a six year old a laptop or letting a six year old spend his own money on a laptop might be just a little bit ridiculous, but find a way to say yes. And if your kid is passionate about it and truly wants to do something about it, support it.
+
+And I was truly a lot of it was self-driven. I was motivated myself to try this stuff and understand it. Just be supportive and be able to provide resources or try to provide resources where you can to support your child's interest.
+
+Because I've seen, I mean, with my peers growing up, I've seen other kids that had very good, passionate interests that were not necessarily supported. And now they're doing something that they don't like to do in college versus the others like myself and a few others that they knew their passion, their families and their parents were able to support it.
+
+[Joe] (22:33 - 22:36)
+
+And now they're doing what they love.
+
+[Alexis] (22:39 - 22:45)
+
+So was choosing a college major a no-brainer for you? How did that go down?
+
+[Joe] (22:46 - 24:39)
+
+It was. So right around the time, like junior, senior year of high school, I just went through a massive ZSkiller deployment in my environment. And the question came up of, do I even want to go to college, right?
+
+Because I've started this career and I can't find myself taking time away from this career that I spent so many years building to go to college for four years to get a formal education in something that I've been doing for years. Because at the time I was looking at this, I just completed that massive ZSkiller integration in the environment. I had just done a zero trust transformation for that district.
+
+We have done multiple different projects, including new smart boards to 270 classrooms as the project lead on that. I mean, Entra ID migration from on-prem AD. I mean, so many things, why would I want to take a break from my career to go somewhere for four years and understand or get a formal education and take a break where I have to start on square one with what is networking or what are computers?
+
+What's the history of computers? So I kind of bounced that back and forth and ended up on the conclusion that I obviously, I need a degree because there's unfortunately still some organizations that will look at you and go, you have 30 years of experience, but you don't have a bachelor's degree. So sorry, we're going to pick somebody with a bachelor's degree.
+
+So at that point, I decided I wanted to still get a degree, but I wanted to find a way that I could do it that was flexible for me, that would also let me to allow me to continue growing my career. And that's where I landed on Penn State World Campus. It was asynchronous.
+
+You kind of take assignments week by week. And my major was cybersecurity, obviously. So that's what I'm working through right now.
+
+So it was a no brainer picking that and looking at the options. So I got that all set up. I realized that I'm going to go to Penn State World Campus and I'm going to do it all online.
+
+It's going to be asynchronous. It's at my own pace. It's built for working people so that I can still build my career while I'm going through these courses to get the formal piece of paper.
+
+[Alexis] (24:41 - 25:23)
+
+I have two more questions. This is great. Okay.
+
+One, that's really cool. How do I put this? It's great that you can continue working and get all of the hands-on experience.
+
+I also, not like the college experience, but I think that there's so much learned during college, like your first time living on your own or just being around a lot of other kids your age. Are you still getting that somehow, even though you are like fully in the workforce?
+
+[Joe] (25:25 - 26:07)
+
+I mean, I do question that sometimes. I mean, obviously I'd be getting a lot more of it if I did go to college full time. But for so long, I've been so career driven and focused on technology that I feel like regardless of the college experience, taking four years away from my career would have just driven me crazy.
+
+Having to pause everything, sit in a room and go into debt to learn about what is a network switch. I feel like that would have driven me crazy. So I mean, there's pros and cons.
+
+I had to weigh with that. And I still visit my friends on campus every once in a while. I still see them and see them when they come back.
+
+So I am getting a little bit of that. But I feel like for my own personality and the way I am, it would have just driven me up a wall to have had to sit there for four years and do that.
+
+[Alexis] (26:07 - 26:08)
+
+Okay. Number two.
+
+[Kevin] (26:09 - 26:20)
+
+I have a question that piggybacks off that question. Can I say it first? So you're talking about your friends.
+
+What do your friends think about you and everything you accomplished? Do they think you're a giant weirdo?
+
+[Joe] (26:21 - 26:51)
+
+Depends on who you ask. Throughout high school, I mean, we were all friends, but they didn't particularly like what I did because part of my job was blocking them from getting on games and things that they should not be getting on, especially when we did Zscaler. So it wasn't very popular on that front.
+
+But I mean, they think it's really cool. I mean, they think that where I'm at in my career today, I mean, it's cool that I have the opportunities to be where I'm at today. And they're supportive now.
+
+Now that I no longer have control over their content filtering, they're supportive of it.
+
+[Kevin] (26:51 - 26:52)
+
+Now they're okay with it. Yeah.
+
+[Alexis] (26:54 - 27:18)
+
+Joe, have you learned? I don't want to say like, have you learned anything during your degree? But I feel like you are getting the degree almost as a checkbox.
+
+Like you already know so much and you've done so much research on your own. Are there things that you're learning in classes that are filling in the gaps or rounding out your knowledge? Or is there anything that you've learned that's really surprised you?
+
+[Joe] (27:18 - 27:52)
+
+I mean, so far, most of my courses are still 100, 200 and a few 300 level courses. So there's truthfully in my degree related courses, I haven't learned much. I still have to do the Gen Ed courses as everyone has to go through.
+
+So I can say I have learned some things through Gen Ed, but in relation to my career in IT, there really hasn't been anything so far. Anyway, hopefully when I get to 300 and 400, some things will get clarified and get a little more, more supplementals on that. But so far, really, no, I haven't.
+
+I can say I haven't really gotten anything so far from those lower level classes that I've been in.
+
+[Kevin] (27:53 - 28:29)
+
+All right. I want to take a quick second to talk about your Zscaler deployment, because I just recently deployed Zscaler in my work environment and it was a giant pain in the butt. There was so many, you know, number one, we have a million GRE tunnels now.
+
+Number two, figuring out what actually needs to be blocked and what doesn't and North, South traffic versus East, West. It's a whole project with lots of people involved and it's complicated. It's complicated stuff.
+
+And you were doing this in high school. So like, how did, were you instrumental in this project where you were architecting it and designing it? Or were you just along for the ride?
+
+[Joe] (28:30 - 29:58)
+
+I was the project lead and the architect behind that deployment in our environment. So a little bit of backstory on how that Zscaler project kind of came up. We were using Cisco umbrella at the time, strictly for DNS filtering.
+
+And we were having major issues with identity association on Chromebooks. For some reason, the start of that school year, Chromebook identities were not being properly associated to the DNS requests. So we started out on our journey to find an alternative solution to umbrella.
+
+We looked at a few different education-first filters because we have to be SIPA compliant. That's our first goal. So we looked at a few education-based filters.
+
+I remember specifically one of them, it was me and my entire department were sitting at a table and everyone at the department loves what this product could do. It could show you Google searches. It could show you kids typing in things that they shouldn't be typing in, self-harm things, those things in the education environment needs.
+
+But then I asked the question to the sales rep. I said, do you do anything for security, network security? And the answer was no.
+
+And so from as soon as they said no, I had to convince my team into going, umbrella at least is DNS security. This product has nothing for security. It's just content and education-based filtering.
+
+So no, we're not going to go with this. And that's where we ended up landing on Zscaler. I ended up actually missing the first demo.
+
+So there was a group demo. I had to take an English test. So I missed the Zscaler demo to take an English test.
+
+[Kevin] (30:03 - 30:06)
+
+It's so funny to me.
+
+[Alexis] (30:06 - 30:35)
+
+I picture being a sales rep and you're a champion. Your champion doesn't show up for the call. Any customer team, whenever you're a sales rep, a sales engineer, you're supporting a team.
+
+Usually there's one or two engineers on the team that are your champions. They're your go-to. You have the best relationship.
+
+And it's like, oh my God, where's Joe? Why isn't he on the call? Oh, he's taking an English test.
+
+[Joe] (30:36 - 32:56)
+
+So I ended up getting like, it was just me. And at the time he was a sales engineer, Dan Clark. I sat down with him on that call and he mapped out Zscaler on his iPad.
+
+He did a little whiteboard for me and showed me beginning to end how traffic gets from my environment up to their Zero Trust Exchange. And at that moment, I fell in love with the product. I loved what it did.
+
+I loved the inspection that it did. I mean, to me, something like that, I'd never seen something like that before. Because again, we were coming from just purely DNS-based filtering and a firewall that our intermediate unit handled that we had no control over.
+
+So I had no idea what those policies looked like. So I love this idea of this cloud-based model that follows the device no matter, or the user, no matter where it is. At that point, I became a champion of Zscaler inside of the district.
+
+Because the first quote we got for K-12 school district was astronomical. My director of technology was saying, no, we can't afford that. I mean, it was close to $200,000 a year.
+
+We can't afford that. There's no way we can do that. And I was like, but we need to.
+
+We're having these issues and this is security that we have never had in our environment before. And so after probably months of negotiation and pricing things that I was not involved in, because that was all business side, I eventually finally got the, we're going to move forward with Zscaler. I can tell you that was probably one of the happier days that we were able to move forward with Zscaler because we finally got a price that we could afford to do.
+
+And from that moment, I mean, I was in the UI. As soon as I got the green light to do it, I was in the UI, configuring policies, replicating our filtering policies over, setting up firewall rules, doing all of these things that I was testing things myself, seeing what happened when I changed this policy, breaking things and going off of their own documentation. By the time that our, because Zscaler makes you buy professional services when you implement, by the time our professional services rep came in, the deployment was 90% done.
+
+I was, I ended up building most of our policies while I was on vacation in Florida. And I came back, I came back from vacation after building all those policies and hit the green, green light, go deployed it. And 90% of the way our professional services rep came in and goes, you're already done.
+
+How did you learn to do all that?
+
+[Alexis] (32:56 - 32:58)
+
+Like you shouldn't be working on vacation.
+
+[Kevin] (33:00 - 33:03)
+
+It's not work for him. He loves it. He loves it.
+
+[Alexis] (33:03 - 33:03)
+
+That's true.
+
+[Kevin] (33:04 - 33:16)
+
+But I don't know. I've gone through the whole Zscaler deployment and like trying to figure out the GUI and the rules and the policies and how to do everything. Like, it's a lot.
+
+I spent, you know, months doing it.
+
+[Alexis] (33:16 - 33:18)
+
+I was about to call you for consulting.
+
+[Kevin] (33:18 - 33:33)
+
+Yeah. That's my next question is like, do you consult? Cause we could still use some help.
+
+But no, like, did you go through a training? Did the Zscaler reps give you material to learn or you just like poke it around and figuring it out as you went?
+
+[Joe] (33:34 - 34:13)
+
+So at that time, I didn't have any formal Zscaler training. I ended up doing that after the deployment. So it did a little backwards.
+
+But I really poked around and learned a lot of it myself. And I was lucky to have very good SEs at the time. So like I mentioned, Dan at the time was an SE.
+
+He became an account executive. And I had another great sales engineer come in, Curtis Miller, who was very supportive. Those two ended up becoming my mentors for career things and things outside of Zscaler.
+
+But they were both very knowledgeable in the product. And if I ever had something I couldn't come up with, I'd send them an email, send them a text. And very quickly, I'd get a response.
+
+This is how this works. Or let me escalate and find out the correct answer for you.
+
+[Alexis] (34:13 - 34:43)
+
+Can you give a plug for all the sales engineers out there? Because I always say, I was a sales engineer. Your SE is supposed to be your best friend.
+
+What you just said, that's the relationship I think every customer should have with their SE. Like your SE is in your corner. They're there to go and find documentation for you to help you learn.
+
+You should be able to lean on them as a resource. That is the way I wish everyone used their solutions.
+
+[Joe] (34:43 - 35:18)
+
+Yeah. And that's the way I'm not a formal SE. In my current role, I'm doing Zscaler deployments across the state.
+
+I'm everything from the pre-sales resource to deployment, professional services, and ongoing support. And that's the relationship that I try to build with every single one of the customers that we work with today. I'm not just here to sell you and implement a product.
+
+I'm here to build that relationship with you so that you can come to us anytime and we can help you out with whatever you're facing, help you out with any issues, things like that. I model my relationships with my clients after the relationship that I had with my SE and AD at Zscaler.
+
+[Kevin] (35:21 - 35:37)
+
+So when you're doing all this and you're architecting, you're planning, you're configuring, by this time, did the school district already have 100% faith in you and they said like, you know what, do what you want to do? Or were you still having to convince people that you can figure it out, that you know what you're talking about?
+
+[Joe] (35:38 - 36:01)
+
+By this point, they already had faith in me. I mean, I was lucky to have a very supportive superintendent, like I mentioned earlier, and a very supportive director of technology who saw what I mean. Don't get me wrong, there were still some rough spots on the road that we ran into.
+
+As with every Zscaler deployment, we all run into it. But they had faith and they trusted that I would do the right thing and try and remediate it and fix it. Incredible.
+
+[Kevin] (36:02 - 36:51)
+
+I still don't know what I'm doing with my Zscaler deployment. I'm telling you. Do you do consulting?
+
+We were talking about earlier in the pre-show about like Alexis and I would debate about like, what's your step? What's after this? And I think, I have a guess.
+
+Number one, I think you should go into consulting. I think that the way you configure stuff out is fast and amazing. But I think you're going to get poached by a vendor and you're going to end up working with some big name vendor as a specialized person who only comes out when he's really needed.
+
+Like something's like, oh crap, something's really broken. Or oh crap, this project is a huge mess. Let's call this guy.
+
+And you come out with a cape and like a fanfare. He is here! The mystical Joe!
+
+That's my prediction for you.
+
+[Alexis] (36:51 - 36:55)
+
+Joe has become a wizard faster than anyone else has ever become a wizard.
+
+[Kevin] (36:55 - 36:58)
+
+A little genie. You rub it and it comes down to a puff of smoke.
+
+[Alexis] (36:59 - 37:53)
+
+He will fix anything. I think Joe goes into consulting or solutions engineering for like a couple of years. I mean like one or two years.
+
+And then I think Joe finds some niche corner of the internet to start his own business or build his own AI application in. And he is going to become like a bajillionaire by the time he is 25. Because he is going to find one of those like super niche API vendor plugins.
+
+Like the little integration things that you need like integrate like Meraki with a splash page or like some random thing like that. And he's going to be like, no one has done this before. And it will make a lot of money.
+
+And he's going to use AI to code this like little integration and then sell it back to Cisco or Fortinet or Palo or some big vendor and make like baller money. I think that's what's going to happen.
+
+[Kevin] (37:53 - 38:06)
+
+Hmm. Who do you think is more right? Do you see yourself going down that entrepreneurship field or do you think you're going to be in like the enterprise, you know, segment?
+
+[Joe] (38:07 - 38:11)
+
+Over the long term, I can truthfully I see both. I think in the meantime going to.
+
+[Kevin] (38:11 - 38:12)
+
+Such a political answer.
+
+[Joe] (38:13 - 38:20)
+
+I think going into an enterprise environment. Who wins, Joe? Who wins?
+
+[Kevin] (38:20 - 38:21)
+
+We need to have the answer.
+
+[Joe] (38:21 - 41:20)
+
+Long term goal would be consulting for myself in my own business. And that's, I've kind of already do that today. So I have multiple different avenues that I can take.
+
+Obviously, one part of my role that I currently like today is being that pre-sales engineer and helping customers realize, oh, this is something in my environment that I need. Like I love this product. As somebody who has went through that kind of mindset shift of, oh, this changes my entire environment.
+
+I love helping other organizations see that and realize that for themselves. So that's always an avenue that I can go down. I also really like the kind of a niche, not really like the zero trust network transformations like that's what that's what I do day to day.
+
+Obviously, it was the scaler and other technologies outside as the scalers, helping environments and helping organizations move to zero trust. I think that's one of the biggest network controls that they can put in place to help mitigate the risk of lateral movement across the environment. So I obviously have that route and that's what I'm doing today.
+
+And the other route that I have, and this is another niche kind of area that I actually just recently completed. So outside of my role at the CCIU, I also have my own little consulting business. It's not big, it's a few clients out here.
+
+And I just recently completed a middle school renovation for one of those clients. So not construction, but technology and infrastructure design. So I was in those initial kind of architecture and design meetings, we were talking about what do we want to put in this building.
+
+And then I was the one that throughout the entire process, saw that, was walking around the site identifying, well, this should be here and moving things around. Not sure the general contractors and the project managers liked me with how much I was on site and telling them that things were wrong, but I went through that process and was actually the one that implemented in the end, everything in that environment from kind of vendor coordination on the things that we didn't do from like security cameras to the PA system and those sorts of things, coordinating those vendors, door access control, coordinating them to the stuff I did myself, which was mounting, setting up and integrating classroom technology, smart boards, cameras in the back of the room for online learning, like a hybrid room environment sort of thing.
+
+Classroom audio systems, the entire network in that building, that network in that building is probably one of the things I'm most proud of because there's so much redundancy. There's two, two and a half gig links to every single access point in that environment for redundancy and they're in an LACP pair. So there's a lot in that building that I wish other people would see, but like that kind of niche environment of helping these school districts that don't really have like almost an owner's rep for technology and construction, like that, I really liked that project.
+
+Being able to see this is what it was before, this is what it can be and this is what it is and helping shape that entire process, like I like that niche spot as well. So I have a lot of different avenues that I can end up going down. It's just kind of what opportunities are going to present themselves in the future and where does that go?
+
+[Kevin] (41:20 - 42:00)
+
+Yeah, you know, so I worked in the education space and one of the problems is funding, the funding is always an issue in education. So it's curious to me because you were talking about having redundancy, the HAP and like the way, one of the most frustrating parts of working in education is wanting to have the network a certain way, having it in your head and then the funding not be able to match that where you want redundancy, you want all these things and then at the end of the day, the budget comes in and goes, okay, you can't have that, you can't have that, you can't have that and so at the end of the day, you don't have a network that you're like, meh, proud of, you know, you're like, it's not really what I wanted, it's not the baby that I wanted to create but it kind of looks like it.
+
+Have you run into that when dealing with these schools?
+
+[Joe] (42:00 - 42:43)
+
+In that specific environment, talking about the middle school renovation, I actually did not, I was surprised. I was anticipating that because I mean, some of these, some of the data closets that we have have eight network switches, they're all multi-gig switches, 20 gig backbone, like I mean, they're, it's a pretty powerful environment for a school. I don't know how they did it, they'd have to ask the business manager how they did that and how they were able to afford some of that stuff but I have run into it in other school environments.
+
+I mean, even other district or other buildings in that district, we need this, we can't get it. I think in that specific case, it was because it was a major renovation, like it was a knock down every interior wall and start over, like you could walk in and see front to back.
+
+[Kevin] (42:43 - 43:00)
+
+Yeah, so the money was there in the front end. Yes. It's always harder to get the money in the end than it is in the front.
+
+So is that something that you would get frustrated about? Like, is that something that you could see being like a thing you don't want to go into because you do seem like you have a passion for this and want the network to be the best it can?
+
+[Joe] (43:01 - 43:17)
+
+I mean, I think, I feel like it would be frustrating at times, yes, but at the same time, part of the job is going in and okay, they can't afford this or they can't do this. What's the next viable solution? Let's engineer that and what are the trade-offs, what are the risks, what could potentially happen if we go with this alternative option?
+
+[Kevin] (43:18 - 43:28)
+
+So you kind of turn it into a positive where I'm like, oh, that sucks. I don't want to do that anymore. Got it.
+
+That's that's the big difference between us. I think I look at something I go, oh, this sucks. I don't want to do this.
+
+[Joe] (43:28 - 43:35)
+
+And you're like, I might say that privately. I might say that privately, but turn it into a challenge and make it something that we can actually present.
+
+[Kevin] (43:35 - 43:42)
+
+Yeah, that's probably the more mature way of doing that as a 19 year old talking to a 41 year old. But that's cool. That's cool.
+
+That's cool.
+
+[Alexis] (43:44 - 44:16)
+
+I was just going to say, I think being able to completely configure and design an environment end to end and also thinking through all of the different things that you just mentioned, Joe, everything from like access control, security, wireless, the smart boards, the conference rooms, like when people think about a smart building, right, or a smart environment, there's so much more that goes into it. So I think the fact that you were able to design the whole thing and end is really cool.
+
+[Joe] (44:17 - 44:31)
+
+Yeah, I mean, I learned a lot, learned a lot throughout that process. And it was truthfully like it was almost like having creative control over the entire project and being able to shape and like walk around the building. I'm the reason that's there or I'm the reason that this ended up that way.
+
+[Joe] (44:31 - 44:33)
+
+Like, that's what makes it worth it for me.
+
+[Alexis] (44:34 - 44:39)
+
+I love that. So how much school do you have left?
+
+[Joe] (44:40 - 45:12)
+
+I believe a year and a half to two years. I was able, I was lucky enough to be able to transfer in a year's worth of credits from high school because we did dual enrollment in my district. So I was able to knock out a year.
+
+So I should be done within the next actually year and a half to two years. So I'm taking a little bit lighter course load than most, like most people are, I think, 15 to 18 credits. I'm 12, which is still considered a full-time student to the college, but makes it a little more manageable with everything else that I have going on.
+
+[Alexis] (45:12 - 45:28)
+
+Yeah, no, absolutely. So Joe, we normally ask, what is one piece of advice you have for your younger self or one piece of advice that you wish you knew to get you to this point? Do you have one?
+
+[Joe] (45:29 - 46:14)
+
+I would say just keep being curious. Like that's what kind of fueled me and got me to this point was just continuing to go, Oh, I want to know about this. I'm going to learn it.
+
+And then I'm going to do it and use it in practice. Like, don't be afraid to try anything that you may think is over your head. Like I said, when I first look at some of those CCNA practice questions, and I'm looking at these routing tables and what is, what does this code mean?
+
+Or what is this? Or how do you submit? I had, I thought I was way over my head and then I went in and I did it and I realized it wasn't that bad.
+
+And then I got really good at it over time and ended up where I'm at today. So I would say just keep being curious and don't be afraid of anything that might be in front of you. That seems challenging because it probably will be, but work through it and you'll, you'll get there.
+
+Man.
+
+[Alexis] (46:14 - 46:41)
+
+I love that. I still need to hear about today. Especially man, especially with some of the AI tools.
+
+I feel like it's so easy and I've got a ton of stuff going on right now in my head, but I'll start something and it's not as easy as I expected it to be. And I'm like, ah, um, which that's one thing we didn't talk about. How are you feeling about AI?
+
+[Joe] (46:42 - 47:14)
+
+I I'm a little concerned about the potential for AI, like what it could become in 10, 15 years. I think it's a great productivity tool and there are legitimate use cases for it, but I think we need to find a, like a, almost like a standard way that we operate almost so that, you know, agentic AI doesn't take over military drones and start shooting everybody in 10 years. We need to find ways that it, like any technology that we make sure it's used for the good and not the bad, like taking over drugs.
+
+[Joe] (47:16 - 47:17)
+
+Skynet. Gotcha.
+
+[Alexis] (47:18 - 47:42)
+
+I agree. That is it for this episode of Life in Uptime. Huge thanks to Joe for coming on and sharing his journey and thanks to you for listening.
+
+If you enjoyed the conversation today, be sure to follow the show so you never miss an episode. And if Joe's story gave you something to think about, share it with a friend or colleague who might need it. And until next time, keep learning, keep building, and keep your uptime high.`,
+  },
 ];

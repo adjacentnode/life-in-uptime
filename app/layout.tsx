@@ -1,70 +1,37 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono, Libre_Baskerville } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Bowlby_One, Jost, Literata } from "next/font/google";
 import "./globals.css";
-import Nav from "@/components/Nav";
-import Footer from "@/components/Footer";
 import EventTracker from "@/components/EventTracker";
+import Footer from "@/components/Footer";
+import Nav from "@/components/Nav";
+import PlayerBar from "@/components/PlayerBar";
+import { SHOW_DESCRIPTION, SHOW_NAME, SITE_URL } from "@/lib/show";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const libreBaskerville = Libre_Baskerville({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["400", "700"],
-});
+const wordmark = Bowlby_One({ variable: "--font-bowlby", subsets: ["latin"], weight: "400" });
+const ui = Jost({ variable: "--font-ui", subsets: ["latin"] });
+const spoken = Literata({ variable: "--font-serif-spoken", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://lifeinuptime.com"),
-  icons: {
-    icon: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
-  },
-  title: "Life in Uptime",
-  description:
-    "A podcast exploring the real journeys of the people who build and run the backbone of the internet. Hosted by Alexis Bertholf and Kevin Nanns. Part of the Packet Pushers network.",
-  openGraph: {
-    title: "Life in Uptime",
-    description:
-      "Real stories from the people who keep the internet running. Biweekly on Packet Pushers.",
-    url: "https://lifeinuptime.com",
-    siteName: "Life in Uptime",
-    images: [
-      {
-        url: "https://lifeinuptime.com/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Life in Uptime: Real stories from the people who keep the internet running.",
-      },
-    ],
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Life in Uptime",
-    description: "Real stories from the people who keep the internet running.",
-    images: ["/og-image.png"],
-  },
+  metadataBase: new URL(SITE_URL),
+  title: { default: `${SHOW_NAME}, a podcast about careers in tech`, template: `%s | ${SHOW_NAME}` },
+  description: SHOW_DESCRIPTION,
+  icons: { icon: "/favicon.ico", apple: "/apple-touch-icon.png" },
+  openGraph: { siteName: SHOW_NAME, type: "website", locale: "en_US" },
+  twitter: { card: "summary_large_image" },
+  alternates: { types: { "application/rss+xml": "https://feeds.packetpushers.net/life-in-uptime/" } },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export const viewport: Viewport = { themeColor: "#cfe8f8" };
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-scroll-behavior="smooth">
-      <body className={`${geistSans.variable} ${geistMono.variable} ${libreBaskerville.variable} antialiased`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${wordmark.variable} ${ui.variable} ${spoken.variable}`}>
+      <body className="antialiased">
+        <a href="#main" className="btn btn-main sr-only z-50 focus:not-sr-only focus:absolute focus:left-4 focus:top-4">Skip to the content</a>
         <Nav />
-        <main>{children}</main>
+        <main id="main">{children}</main>
         <Footer />
+        <PlayerBar />
         <EventTracker />
       </body>
     </html>

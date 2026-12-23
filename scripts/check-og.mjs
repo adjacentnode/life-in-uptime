@@ -16,7 +16,9 @@ function extractMeta(html, property) {
 }
 
 async function checkImage(imageUrl, sourcePath, label) {
-  const url = new URL(imageUrl, baseUrl);
+  let url = new URL(imageUrl, baseUrl);
+  // Pages give the live address. Check this copy's own image, not the one already online.
+  if (/(^|\.)lifeinuptime\.com$/.test(url.hostname)) url = new URL(url.pathname + url.search, baseUrl);
   const response = await fetch(url, { method: "GET", redirect: "follow" });
   const contentType = response.headers.get("content-type") || "";
 
