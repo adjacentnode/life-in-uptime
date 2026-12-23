@@ -34,7 +34,7 @@ export default function PlayButton({ track, at, label, playingLabel = "Pause", c
         else play(track, at ?? undefined);
       }}
     >
-      {pauses ? <PauseIcon className="h-[1.1em] w-[1.1em]" /> : <PlayIcon className="h-[1.1em] w-[1.1em]" />}
+      {pauses ? <PauseIcon className="h-[1.1em] w-[1.1em] shrink-0" /> : <PlayIcon className="h-[1.1em] w-[1.1em] shrink-0" />}
       {!icon && <span>{pauses ? playingLabel : label}</span>}
     </button>
   );

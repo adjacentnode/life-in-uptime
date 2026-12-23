@@ -78,7 +78,7 @@ export default async function Home() {
               <p className="text-[1.6rem] font-medium leading-tight sm:text-3xl">
                 Career stories from the people who build and run the internet.
               </p>
-              <PlayButton track={toTrack(latest)} label="Play the latest episode" event="home_latest_hero" className="mt-6" />
+              <PlayButton track={toTrack(latest)} label="Play the latest episode" event="home_latest_hero" className="mt-6 lg:max-xl:gap-2 lg:max-xl:px-2 lg:max-xl:text-base" />
             </div>
             <div className="relative z-[2] -mx-4 bg-white px-5 pb-4 sm:-mx-8 sm:px-8 lg:order-3 lg:mx-0 lg:bg-transparent lg:px-0 lg:pb-16">
               <h2 className="text-2xl font-semibold leading-tight">
