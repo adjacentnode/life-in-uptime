@@ -100,7 +100,7 @@ export default async function Home() {
         <div className="mx-auto max-w-[1240px] px-5 pb-16 pt-10 sm:px-8 sm:pb-20 sm:pt-14">
           <div className="mb-10 flex flex-wrap items-end justify-between gap-x-10 gap-y-2">
             <h2 id="uptime" className="title-lg">Up since {formatDate(oldestFirst[0].date)}</h2>
-            <p className="text-slate">{episodes.length} episodes{hours > 0 && ` and ${hours} hours of conversation`}. Taller means longer.</p>
+            <p className="text-slate">{episodes.length} episodes{hours > 0 && ` and ${hours} hours of conversation`}. Each bar is an episode. The taller the bar, the longer we talked.</p>
           </div>
           <UptimeStrip
             episodes={oldestFirst.map((e) => ({ ...toTrack(e), date: e.date, dateLabel: formatDate(e.date), length: formatLength(e.seconds), guestRole: e.guestRole }))}
