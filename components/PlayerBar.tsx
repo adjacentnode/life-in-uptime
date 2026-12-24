@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useEffect } from "react";
-import { close, restore, seek, setRate, skip, toggle, usePlayer } from "@/lib/player";
+import { close, restore, seek, setRate, skip, step, toggle, usePlayer } from "@/lib/player";
+import { partAt } from "@/lib/track";
 import { toClock } from "@/lib/transcript-parse";
 import { CloseIcon, PauseIcon, PlayIcon } from "./Icons";
 
@@ -15,18 +16,21 @@ export default function PlayerBar() {
   const failed = usePlayer((s) => s.failed);
   const time = usePlayer((s) => Math.floor(s.time));
   const duration = usePlayer((s) => Math.floor(s.duration));
+  const now = usePlayer((s) => partAt(s.track, s.time));
   const rate = usePlayer((s) => s.rate);
 
   useEffect(() => restore(), []);
   if (!track) return null;
+  const part = track.parts?.[now];
+  const clock = `${toClock(time)} of ${toClock(duration)}`;
 
   return (
     <section className="player" aria-label="Podcast player">
       <input
         type="range"
         className="scrub"
-        aria-label="Position in the episode"
-        aria-valuetext={`${toClock(time)} of ${toClock(duration)}`}
+        aria-label={part ? "Position in the mix" : "Position in the episode"}
+        aria-valuetext={part ? `${clock}, ${part.name}` : clock}
         min={0}
         max={duration || 1}
         value={Math.min(time, duration || 1)}
@@ -38,15 +42,19 @@ export default function PlayerBar() {
           {playing ? <PauseIcon className="h-5 w-5" /> : <PlayIcon className="h-5 w-5" />}
         </button>
         <div className="min-w-0 flex-1">
-          <Link href={`/episodes/${track.slug}`} className="block truncate font-semibold leading-snug hover:underline">
-            {track.title}
+          <Link href={part?.href ?? `/episodes/${track.slug}`} className="block truncate font-semibold leading-snug hover:underline">
+            {part?.name ?? track.title}
           </Link>
           <p className="truncate text-sm tabular-nums text-sky-200" role={failed ? "alert" : undefined}>
-            {failed ? "This episode wouldn't load. Press play to try again." : `${toClock(time)} of ${toClock(duration)}`}
+            {failed ? "This wouldn't load. Press play to try again." : part ? `${track.title}, ${clock}` : clock}
           </p>
         </div>
         <button type="button" className="player-key hidden sm:grid" onClick={() => skip(-15)} aria-label="Back 15 seconds">−15</button>
-        <button type="button" className="player-key" onClick={() => skip(30)} aria-label="Forward 30 seconds">+30</button>
+        {part ? (
+          <button type="button" className="player-key px-2" onClick={() => step(1)} disabled={now === track.parts!.length - 1} aria-label="Next person">Next</button>
+        ) : (
+          <button type="button" className="player-key" onClick={() => skip(30)} aria-label="Forward 30 seconds">+30</button>
+        )}
         <button
           type="button"
           className="player-key"

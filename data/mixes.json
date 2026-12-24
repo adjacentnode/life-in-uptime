@@ -1,0 +1,85 @@
+{
+  "first-job": {
+    "seconds": 209,
+    "parts": [
+      {"number": "004", "paragraph": 259, "at": 0, "line": "It's not always what you have on paper."},
+      {"number": "025", "paragraph": 21, "at": 51.21, "line": "I would go up there every single day after work for a couple hours."},
+      {"number": "010", "paragraph": 133, "at": 89.2, "line": "What I care about is do you have a passion for technology?"},
+      {"number": "009", "paragraph": 88, "at": 125.79, "line": "What's port 80? What's port 53? What's port 23, 22?"},
+      {"number": "027", "paragraph": 82, "at": 159.92, "line": "It was a group interview and everyone else did amazing but me."},
+      {"number": "008", "paragraph": 104, "at": 180.31, "line": "I'm open to working anywhere I can because I have a good work ethic."}
+    ]
+  },
+  "changing-careers": {
+    "seconds": 192,
+    "parts": [
+      {"number": "008", "paragraph": 30, "at": 0, "line": "I had this image of what I wanted my life to look like"},
+      {"number": "007", "paragraph": 54, "at": 41.34, "line": "You have to discover your path, not manufacture your path."},
+      {"number": "022", "paragraph": 111, "at": 79.17, "line": "I was just trying to be able to buy diapers and food and gas in the same week."},
+      {"number": "017", "paragraph": 33, "at": 122.09, "line": "I always give a job three years."},
+      {"number": "009", "paragraph": 116, "at": 152.67, "line": "There are no shortcuts."}
+    ]
+  },
+  "studying": {
+    "seconds": 167,
+    "parts": [
+      {"number": "026", "paragraph": 264, "at": 0, "line": "If you just take 25 minutes a day and do whatever you're going to do, like, don't think about it."},
+      {"number": "007", "paragraph": 70, "at": 31.99, "line": "I started doing a lot of labs and I started writing about the labs I was doing."},
+      {"number": "008", "paragraph": 60, "at": 49.83, "line": "If I had a question, please pause. I have a question."},
+      {"number": "023", "paragraph": 167, "at": 89.11, "line": "It's been much more about the building the right habits"},
+      {"number": "022", "paragraph": 110, "at": 132.53, "line": "I don't know what I don't know."}
+    ]
+  },
+  "burned-out": {
+    "seconds": 170,
+    "parts": [
+      {"number": "022", "paragraph": 190, "at": 0, "line": "If you're only working on things you want to work on, it's hard to even call it work anymore."},
+      {"number": "004", "paragraph": 154, "at": 28.96, "line": "Your 80% is fine. I'm happy with your 80%."},
+      {"number": "026", "paragraph": 27, "at": 56.03, "line": "You have to look at the wins, not the losses."},
+      {"number": "016", "paragraph": 122, "at": 75.38, "line": "It's so okay to just turn your mind off for a little bit."},
+      {"number": "011", "paragraph": 145, "at": 110.3, "line": "Hard work doesn't mean smart work."},
+      {"number": "009", "paragraph": 170, "at": 143.7, "line": "Not every day is going to be good."}
+    ]
+  },
+  "something-broke": {
+    "seconds": 204,
+    "parts": [
+      {"number": "027", "paragraph": 17, "at": 0, "line": "And I was like, oh, what did I just do?"},
+      {"number": "007", "paragraph": 60, "at": 100.49, "line": "I failed that cert, but this is how I knew that I loved it."},
+      {"number": "026", "paragraph": 262, "at": 140.5, "line": "I know I have to hit the reset button and get back on that horse."},
+      {"number": "015", "paragraph": 89, "at": 161.21, "line": "I made some blunders and did not get that role"},
+      {"number": "004", "paragraph": 53, "at": 188.75, "line": "I don't work for a company, I work for myself"}
+    ]
+  },
+  "moving-up": {
+    "seconds": 206,
+    "parts": [
+      {"number": "014", "paragraph": 137, "at": 0, "line": "So let's say I wasn't skilled, other people trying to learn, I started teaching it"},
+      {"number": "004", "paragraph": 183, "at": 33.04, "line": "My direct report at that time actually took away my config access to stop me from doing that."},
+      {"number": "015", "paragraph": 32, "at": 63.32, "line": "Your work product is really the work product of your team."},
+      {"number": "021", "paragraph": 135, "at": 125.35, "line": "You're not going to lose your technical edge overnight."},
+      {"number": "020", "paragraph": 27, "at": 159.67, "line": "I like being on the CLI."}
+    ]
+  },
+  "own-thing": {
+    "seconds": 173,
+    "parts": [
+      {"number": "009", "paragraph": 140, "at": 0, "line": "There's never a perfect time. The perfect time is now."},
+      {"number": "016", "paragraph": 152, "at": 42.95, "line": "I've got this thing, I gotta do this."},
+      {"number": "022", "paragraph": 163, "at": 93.4, "line": "If it doesn't work out, I could always just go get a job."},
+      {"number": "014", "paragraph": 18, "at": 109.7, "line": "It's not that people aren't talking about that. That is the actual gap"},
+      {"number": "013", "paragraph": 213, "at": 125.21, "line": "Now I'm building my own dream"}
+    ]
+  },
+  "meeting-people": {
+    "seconds": 190,
+    "parts": [
+      {"number": "009", "paragraph": 66, "at": 0, "line": "I keep shaking hands. I keep meeting people and opportunities arise."},
+      {"number": "021", "paragraph": 190, "at": 26.45, "line": "You got to go to these conferences."},
+      {"number": "022", "paragraph": 130, "at": 74.57, "line": "I maxed out a credit card, sending myself to Nanog"},
+      {"number": "007", "paragraph": 166, "at": 107.03, "line": "I had a five-year goal to enter AWS, but it ended up being less than two years."},
+      {"number": "006", "paragraph": 182, "at": 148.97, "line": "They weren't just people that I just met and then never spoke to again."},
+      {"number": "014", "paragraph": 172, "at": 176.3, "line": "There's so many people who will have coffee with you to share."}
+    ]
+  }
+}

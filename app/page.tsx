@@ -9,6 +9,7 @@ import Wordmark from "@/components/Wordmark";
 import { SITUATIONS, YOUNGER_SELF } from "@/data/moments";
 import { formatDate, formatLength, getEpisodes } from "@/lib/episodes";
 import { JsonLd, seriesLd } from "@/lib/json-ld";
+import { getMix } from "@/lib/mixes";
 import { locate } from "@/lib/moments";
 import { HOSTS, LISTEN_LINKS, REVIEWS } from "@/lib/show";
 import { toTrack } from "@/lib/track";
@@ -44,7 +45,9 @@ export default async function Home() {
     return moment ? [moment] : [];
   });
   const situations = SITUATIONS.map((situation) => ({
-    ...situation,
+    id: situation.id,
+    label: situation.label,
+    mix: getMix(situation, episodes),
     picks: situation.picks.flatMap(({ number, why }) => {
       const e = episodes.find((entry) => entry.number === number);
       return e ? [{ track: toTrack(e), why, name: e.title, length: formatLength(e.seconds) }] : [];

@@ -32,9 +32,10 @@ The form works without these in dev — it just logs to the console.
 
 ## Pages
 
-- `/`: the home page, with the latest episode, every episode by date, picks by career situation, guest advice and reviews
+- `/`: the home page, with the latest episode, every episode by date, mixes and picks by career situation, guest advice and reviews
 - `/episodes`: every episode, with search across everything said on the show
-- `/episodes/[slug]`: one episode, with a player and a transcript you can play from any line
+- `/episodes/[slug]`: one episode, with a player, chapters, and a transcript you can play or share from any line
+- `/line/[id]`: one shared line, big, with a play button. `/line/[id]/picture` is the same line as a picture to post
 - `/advice`: what guests would tell their younger selves
 - `/guest`: guest application form
 - `/advertise`: sponsorship, handled by Packet Pushers
@@ -60,6 +61,17 @@ If YouTube refuses the captions, run any transcriber that gives word times on th
 That writes `data/timings.json`. Run it again if you edit a transcript, or `npm run check:data` will tell you to.
 
 **Quotes and picks** live in `data/moments.ts`. `npm run check:data` fails if a quote isn't word for word in its transcript.
+
+**Chapters** live in `data/chapters.json`: a title and the paragraph it starts at, which is the number in a line's own
+address (`#p41`). An episode without any works fine.
+
+**Mixes** are the guests answering one situation back to back on the home page. `data/mixes.json` lists who is in each
+one, when they start, and a few of their words, copied from the transcript. The audio is in `public/mixes`, cut from the
+episodes, so playing a mix doesn't count as a podcast download. The mixes only use the episodes whose MP3s were on hand
+when they were made (not 001, 002, 003, 005, 024 or 028).
+
+**Guest photos.** Put a square JPG named after the episode in `public/guests`, like `028.jpg`, and push. It shows up on
+that episode's page. Ask the guest first.
 
 ## Domain
 

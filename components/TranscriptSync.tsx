@@ -1,15 +1,18 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { play, usePlayer } from "@/lib/player";
 import type { Track } from "@/lib/track";
+import ShareLine, { type Shared } from "./ShareLine";
 
 /**
  * Makes the server-written transcript playable: a click on a time plays from
- * there, and the paragraph being said is lit while the episode runs.
+ * there, the paragraph being said is lit while the episode runs, and the share
+ * button beside a paragraph opens the share window for it.
  */
 export default function TranscriptSync({ track, children }: { track: Track; children: React.ReactNode }) {
   const root = useRef<HTMLDivElement>(null);
+  const [shared, setShared] = useState<Shared | null>(null);
   const time = usePlayer((s) => (s.track?.number === track.number ? Math.floor(s.time) : -1));
 
   // A shared link points at one paragraph. The fonts settle after the browser's
@@ -31,18 +34,30 @@ export default function TranscriptSync({ track, children }: { track: Track; chil
     now?.setAttribute("data-now", "");
   }, [time]);
 
+  function handleClick(e: React.MouseEvent) {
+    const target = e.target as Element;
+    const share = target.closest<HTMLElement>("[data-share]");
+    const paragraph = target.closest<HTMLElement>(".para");
+    if (share && paragraph) {
+      setShared({
+        number: track.number,
+        paragraph: Number(paragraph.id.slice(1)),
+        text: paragraph.querySelector(".spoken")?.textContent ?? "",
+        name: share.dataset.share ?? "",
+      });
+      return;
+    }
+    const stamp = target.closest<HTMLAnchorElement>("a.stamp");
+    if (!stamp || !track.src || e.metaKey || e.ctrlKey) return;
+    e.preventDefault();
+    window.history.replaceState(null, "", stamp.hash);
+    play(track, Number(paragraph?.dataset.at));
+  }
+
   return (
-    <div
-      ref={root}
-      onClick={(e) => {
-        const stamp = (e.target as Element).closest<HTMLAnchorElement>("a.stamp");
-        if (!stamp || !track.src || e.metaKey || e.ctrlKey) return;
-        e.preventDefault();
-        window.history.replaceState(null, "", stamp.hash);
-        play(track, Number(stamp.closest<HTMLElement>("[data-at]")?.dataset.at));
-      }}
-    >
-      {children}
-    </div>
+    <>
+      <div ref={root} onClick={handleClick}>{children}</div>
+      {shared && <ShareLine key={shared.paragraph} line={shared} onClose={() => setShared(null)} />}
+    </>
   );
 }

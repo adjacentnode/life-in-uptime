@@ -1,7 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import type { Track } from "./track";
+import { partAt, type Track } from "./track";
 
 /**
  * One audio element for the whole site, so a conversation keeps playing while
@@ -57,6 +57,25 @@ function savePosition() {
   write(LAST, finished ? null : state.track);
 }
 
+/** Tells the lock screen what is on. In a mix, that is whoever is talking. */
+let announced = "";
+function announce() {
+  const { track, time } = state;
+  if (!track || !("mediaSession" in navigator)) return;
+  const part = track.parts?.[partAt(track, time)];
+  const key = `${track.number} ${part?.at ?? ""}`;
+  if (key === announced) return;
+  announced = key;
+  navigator.mediaSession.metadata = new MediaMetadata({
+    title: part ? part.name : track.title,
+    artist: part ? track.title : "Life in Uptime",
+    album: "Life in Uptime",
+    artwork: [{ src: "/cover-art.jpg", sizes: "600x600", type: "image/jpeg" }],
+  });
+  navigator.mediaSession.setActionHandler("nexttrack", track.parts ? () => step(1) : null);
+  navigator.mediaSession.setActionHandler("previoustrack", track.parts ? () => step(-1) : null);
+}
+
 function element(): HTMLAudioElement {
   if (audio) return audio;
   audio = new Audio();
@@ -78,6 +97,7 @@ function element(): HTMLAudioElement {
   audio.addEventListener("timeupdate", () => {
     if (!audio || pendingSeek !== null) return;
     set({ time: audio.currentTime });
+    announce();
     if (Date.now() - savedAt > 5000) {
       savedAt = Date.now();
       savePosition();
@@ -102,13 +122,7 @@ export function play(track: Track, at?: number) {
     pendingSeek = start;
     set({ track, time: start, duration: track.seconds, failed: false, waiting: true });
     el.src = track.src;
-    if ("mediaSession" in navigator) {
-      navigator.mediaSession.metadata = new MediaMetadata({
-        title: track.title,
-        artist: "Life in Uptime",
-        artwork: [{ src: "/cover-art.jpg", sizes: "600x600", type: "image/jpeg" }],
-      });
-    }
+    announce();
   } else if (at !== undefined) {
     seek(at);
   }
@@ -133,6 +147,16 @@ export function seek(to: number) {
 
 export function skip(by: number) {
   seek(state.time + by);
+}
+
+/** Moves to the next voice in a mix, or back to the start of this one. */
+export function step(by: 1 | -1) {
+  const { track, time } = state;
+  if (!track?.parts) return;
+  const now = partAt(track, time);
+  // Going back in the first few seconds means the person before, like any player.
+  const to = by === 1 ? now + 1 : time - track.parts[now].at > 3 ? now : now - 1;
+  if (to < track.parts.length) seek(track.parts[Math.max(0, to)].at);
 }
 
 export function setRate(rate: number) {

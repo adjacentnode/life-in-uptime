@@ -39,6 +39,8 @@ export interface Situation {
   id: string;
   /** Finishes the sentence "Right now I'm…" */
   label: string;
+  /** What the player calls the mix of guests on it. The mix itself is in mixes.json. */
+  mix: string;
   picks: { number: string; why: string }[];
 }
 
@@ -46,6 +48,7 @@ export const SITUATIONS: Situation[] = [
   {
     id: "first-job",
     label: "looking for my first tech job",
+    mix: "Getting a first tech job",
     picks: [
       { number: "025", why: "Dale drove a forklift before he got into IT. He'd tell you to start applying before you finish college." },
       { number: "028", why: "Joe ran the help desk at his elementary school in third grade. At 19 he's a lead engineer and architect." },
@@ -56,6 +59,7 @@ export const SITUATIONS: Situation[] = [
   {
     id: "changing-careers",
     label: "changing careers",
+    mix: "Changing careers",
     picks: [
       { number: "007", why: "Ifeanyi competed in track and field professionally, then landed at Amazon Web Services." },
       { number: "009", why: "Mike started on the back of a garbage truck. Now companies hire him as their security chief." },
@@ -66,6 +70,7 @@ export const SITUATIONS: Situation[] = [
   {
     id: "studying",
     label: "studying for a cert",
+    mix: "Studying for a cert",
     picks: [
       { number: "023", why: "Wendell writes the CCNA books. He gets into how to study and when to get your hands on real gear." },
       { number: "028", why: "Joe passed the CCNA at 15 and walks through how he did it." },
@@ -76,6 +81,7 @@ export const SITUATIONS: Situation[] = [
   {
     id: "burned-out",
     label: "burned out",
+    mix: "Being burned out",
     picks: [
       { number: "026", why: "Girard has a demanding job and seven kids. He's honest about burnout and what got him through it." },
       { number: "005", why: "AJ stepped away from his own podcast because of burnout, and shares what helped him recover." },
@@ -85,6 +91,7 @@ export const SITUATIONS: Situation[] = [
   {
     id: "something-broke",
     label: "getting over a mistake",
+    mix: "Getting over a mistake",
     picks: [
       { number: "027", why: "Marvin misconfigured a core switch and took down a remote office in Korea. He tells the whole story." },
       { number: "024", why: "Dennis had an early startup fail before he co-founded Lightyear. He gets into what he learned." },
@@ -93,6 +100,7 @@ export const SITUATIONS: Situation[] = [
   {
     id: "moving-up",
     label: "moving into a bigger role",
+    mix: "Moving into a bigger role",
     picks: [
       { number: "015", why: "Eyvonne moved into leadership and learned that being the only one who can fix it isn't the goal." },
       { number: "006", why: "Matt left on-call operations behind and still got to stay technical." },
@@ -103,6 +111,7 @@ export const SITUATIONS: Situation[] = [
   {
     id: "own-thing",
     label: "starting something of my own",
+    mix: "Starting something of your own",
     picks: [
       { number: "013", why: "Ray runs an IT company and a nonprofit that has donated over a million dollars in network gear." },
       { number: "024", why: "Dennis left investment banking to start companies. The first one didn't make it." },
@@ -112,6 +121,7 @@ export const SITUATIONS: Situation[] = [
   {
     id: "meeting-people",
     label: "trying to meet people in tech",
+    mix: "Meeting people in tech",
     picks: [
       { number: "018", why: "Kevin, Alexis and Melina compare notes on Cisco Live and how to get something out of a conference." },
       { number: "005", why: "AJ came over from aviation maintenance, and the people he met made the difference." },
